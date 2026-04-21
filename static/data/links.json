@@ -1,0 +1,3423 @@
+{
+  "list": [
+    {
+      "name": "课前准备",
+      "item": [
+        {
+          "siteName": "Get笔记",
+          "description": "日常记笔记，找笔记，转存零碎信息",
+          "siteLink": "https://www.biji.com/",
+          "siteLogo": "https://r2.edui123.com/2025/03/getbiji.jpeg"
+        },
+        {
+          "siteName": "AI教育实验室",
+          "description": "Get笔记知识库",
+          "siteLink": "https://biji.com/topic/oYpDwV6Y",
+          "siteLogo": "https://r2.edui123.com/2025/03/getbiji.jpeg"
+        },
+        {
+          "siteName": "ima 腾讯智能工作台",
+          "description": "个人专属知识库",
+          "siteLink": "https://ima.qq.com/",
+          "siteLogo": "https://r2.edui123.com/2025/03/ima.jpeg"
+        },
+        {
+          "siteName": "小学数学教材知识库",
+          "description": "支持人教、北师大、苏教版教材对比 By ima",
+          "siteLink": "",
+          "siteLogo": "https://r2.edui123.com/2025/03/ima.jpeg",
+          "siteImage": ""
+        },
+        {
+          "siteName": "小学数学教学设计",
+          "description": "教学设计知识库小程序 By ima",
+          "siteLink": "",
+          "siteLogo": "https://r2.edui123.com/2025/03/ima.jpeg",
+          "siteImage": ""
+        },
+        {
+          "siteName": "数学小升初习题知识库",
+          "description": "小学数学小升初知识库小程序 By ima",
+          "siteLink": "",
+          "siteLogo": "https://r2.edui123.com/2025/03/ima.jpeg",
+          "siteImage": ""
+        },
+        {
+          "siteName": "希沃AI备课",
+          "description": "当前最靠谱的备课，支持对话智能体",
+          "siteLink": "https://bloom.seewo.com/",
+          "siteLogo": "https://r2.edui123.com/2025/03/enbx.jpeg"
+        },
+        {
+          "siteName": "人教1上数学备课助手",
+          "description": "基于教师用书的豆包智能体",
+          "siteLink": "https://doubao.com/bot/nswmhmYP",
+          "siteLogo": "https://r2.edui123.com/2024/04/dou-bao.webp"
+        },
+        {
+          "siteName": "国家智慧教育平台",
+          "description": "拥有全年龄全年段全学科教学资源",
+          "siteLink": "https://www.smartedu.cn/",
+          "siteLogo": "https://r2.edui123.com/2025/03/gjzhpt.png"
+        },
+        {
+          "siteName": "教育学学科大模型",
+          "description": "华东师范大学，超过130 GB的私有教育教学语料",
+          "siteLink": "https://innospark.aiecnu.cn/",
+          "siteLogo": "https://r2.edui123.com/2025/03/jyxdmx.png"
+        },
+        {
+          "siteName": "人工智能学科大模型",
+          "description": "浙江大学，提供学习计划定制、习题生成、错题解析、教学大纲生成等",
+          "siteLink": "https://sanle.hep.com.cn/",
+          "siteLogo": "https://r2.edui123.com/2025/03/rgzndmx.png"
+        }
+      ]
+    },
+    {
+      "name": "课中互动",
+      "item": [
+        {
+          "siteName": "自制几何画板",
+          "description": "能画、能移、能转、能复制、能分割，能……的几何画板",
+          "siteLink": "https://txyjh.com/",
+          "siteLogo": "https://r2.edui123.com/2025/12/xw_20251227164914.png",
+          "siteSnip": "https://r2.edui123.com/2025/12/xw_20251227164914.png"
+        },
+        {
+          "siteName": "正方体画板",
+          "description": "支持动态插入旋转观察“组合正方体”",
+          "siteLink": "zfthb/",
+          "siteLogo": "https://r2.edui123.com/2026/03/xw_20260325204803.png.webp",
+          "siteSnip": "https://r2.edui123.com/2026/03/xw_20260325204803.png.webp"
+        },
+        {
+          "siteName": "乘法消消乐",
+          "description": "“三消”形式来玩的乘法口诀",
+          "siteLink": "cfxxl/",
+          "siteLogo": "https://r2.edui123.com/2025/12/cfxxl-1.png",
+          "siteSnip": "https://r2.edui123.com/2025/12/cfxxl-1.png"
+        },
+        {
+          "siteName": "数字华容道",
+          "description": "数字华容道游戏",
+          "siteLink": "szhrd/",
+          "siteLogo": "https://r2.edui123.com/2025/12/xw_20251227164825.png",
+          "siteSnip": "https://r2.edui123.com/2025/12/xw_20251227164825.png"
+        },
+        {
+          "siteName": "两点间的距离",
+          "description": "两点间线段最短",
+          "siteLink": "ldjl/",
+          "siteLogo": "https://r2.edui123.com/2025/12/ldjl.png",
+          "siteSnip": "https://r2.edui123.com/2025/12/ldjl.png"
+        },
+        {
+          "siteName": "喝果汁问题",
+          "description": "神奇眼镜，水和果汁分离不相融。",
+          "siteLink": "hgz/",
+          "siteLogo": "https://r2.edui123.com/2025/12/hgz.png",
+          "siteSnip": "https://r2.edui123.com/2025/12/hgz.png"
+        },
+        {
+          "siteName": "面积一定，谁的周长最短",
+          "description": "直观理解面积一定，圆的周长最短",
+          "siteLink": "mjyd/",
+          "siteLogo": "https://r2.edui123.com/2025/12/xw_20251227165240.png",
+          "siteSnip": "https://r2.edui123.com/2025/12/xw_20251227165240.png"
+        },
+        {
+          "siteName": "周长一定，谁的面积最大",
+          "description": "直观理解周长一定面积圆最大",
+          "siteLink": "zcyd/",
+          "siteLogo": "https://r2.edui123.com/2025/11/xw_20251129091351.png",
+          "siteSnip": "https://r2.edui123.com/2025/11/xw_20251129091351.png"
+        },
+        {
+          "siteName": "扫地机器人（圆绕长方形）",
+          "description": "互动演示“圆绕长方形”习题",
+          "siteLink": "sdjqr/",
+          "siteLogo": "https://r2.edui123.com/2025/12/xw_20251227165143.png",
+          "siteSnip": "https://r2.edui123.com/2025/12/xw_20251227165143.png"
+        },
+        {
+          "siteName": "圆绕方、绕圆、绕三角形",
+          "description": "圆绕图形形成轨迹的周长和面积",
+          "siteLink": "yuanrao/",
+          "siteLogo": "https://r2.edui123.com/2025/12/yuanrao.png",
+          "siteSnip": "https://r2.edui123.com/2025/12/yuanrao.png"
+        },
+        {
+          "siteName": "圆们的周长和面积",
+          "description": "大圆内分割为若干个小圆的周长和面积",
+          "siteLink": "yuanzy/",
+          "siteLogo": "https://r2.edui123.com/2025/12/yuanzy.png",
+          "siteSnip": "https://r2.edui123.com/2025/12/yuanzy.png"
+        },
+        {
+          "siteName": "有趣的平衡",
+          "description": "六下综合实践最后一个内容",
+          "siteLink": "yqdph/",
+          "siteLogo": "https://r2.edui123.com/2025/12/yqdph.png",
+          "siteSnip": "https://r2.edui123.com/2025/12/yqdph.png"
+        },
+        {
+          "siteName": "自行车里的数学",
+          "description": "自行车齿轮数和圈数",
+          "siteLink": "zxc/",
+          "siteLogo": "https://r2.edui123.com/2025/12/xw_20251227165349.png",
+          "siteSnip": "https://r2.edui123.com/2025/12/xw_20251227165349.png"
+        },
+        {
+          "siteName": "阴影部分的周长",
+          "description": "三角形内扇形阴影周长",
+          "siteLink": "yybfzc1/",
+          "siteLogo": "https://r2.edui123.com/2025/12/yybfzc1.png",
+          "siteSnip": "https://r2.edui123.com/2025/12/yybfzc1.png"
+        },
+        {
+          "siteName": "三角形旋转扫过的区域面积",
+          "description": "动态演示",
+          "siteLink": "sjxsg/",
+          "siteLogo": "https://r2.edui123.com/2026/02/xw_20260223201304.png",
+          "siteSnip": "https://r2.edui123.com/2026/02/xw_20260223201304.png"
+        },
+        {
+          "siteName": "长方体盒子剪开",
+          "description": "三上互动剪开长方体盒子",
+          "siteLink": "cfthz/",
+          "siteLogo": "https://r2.edui123.com/2025/11/xw_20251129092401.png",
+          "siteSnip": "https://r2.edui123.com/2025/11/xw_20251129092401.png"
+        },
+        {
+          "siteName": "数与形",
+          "description": "六上数学广角“数与形”，例1和例2",
+          "siteLink": "syx/",
+          "siteLogo": "https://r2.edui123.com/2025/11/xw_20251129091832.png",
+          "siteSnip": "https://r2.edui123.com/2025/11/xw_20251129091832.png"
+        },
+        {
+          "siteName": "确定起跑线",
+          "description": "互动演示“跑400米”",
+          "siteLink": "qpx/",
+          "siteLogo": "https://r2.edui123.com/2025/11/xw_20251129090959.png",
+          "siteSnip": "https://r2.edui123.com/2025/11/xw_20251129090959.png"
+        },
+        {
+          "siteName": "校园3D小导游",
+          "description": "学习“位置与方向”",
+          "siteLink": "xiaoyuan/",
+          "siteLogo": "https://r2.edui123.com/2025/11/xw_20251129090631.png",
+          "siteSnip": "https://r2.edui123.com/2025/11/xw_20251129090631.png"
+        },
+        {
+          "siteName": "虚拟天平秤",
+          "description": "五上“方程的意义” P62",
+          "siteLink": "tp/",
+          "siteLogo": "https://r2.edui123.com/2025/11/xw_20251129090345.png",
+          "siteSnip": "https://r2.edui123.com/2025/11/xw_20251129090345.png"
+        },
+        {
+          "siteName": "神秘的机器人",
+          "description": "“盲盒”输入输出导入“用字母表示数”",
+          "siteLink": "jqr/",
+          "siteLogo": "https://r2.edui123.com/2025/11/xw_20251129084101.png",
+          "siteSnip": "https://r2.edui123.com/2025/11/xw_20251129084101.png"
+        },
+        {
+          "siteName": "解码“身份证”",
+          "description": "数字编码之 “身份证解码大师”",
+          "siteLink": "szbm/",
+          "siteLogo": "https://r2.edui123.com/2025/11/xw_20251129090109.png",
+          "siteSnip": "https://r2.edui123.com/2025/11/xw_20251129090109.png"
+        },
+        {
+          "siteName": "“田忌赛马”策略实验室",
+          "description": "互动排兵布阵“田忌赛马”",
+          "siteLink": "tjsm/",
+          "siteLogo": "https://r2.edui123.com/2025/11/xw_20251129091157.png",
+          "siteSnip": "https://r2.edui123.com/2025/11/xw_20251129091157.png"
+        },
+        {
+          "siteName": "圆的认识",
+          "description": "圆，一中同长也",
+          "siteLink": "yztc/",
+          "siteLogo": "https://r2.edui123.com/2025/11/xw_20251129085622.png",
+          "siteSnip": "https://r2.edui123.com/2025/11/xw_20251129085622.png"
+        },
+        {
+          "siteName": "圆出于方",
+          "description": "圆出于方，化方为圆",
+          "siteLink": "hfwy/",
+          "siteLogo": "https://r2.edui123.com/2025/11/xw_20251129085850.png",
+          "siteSnip": "https://r2.edui123.com/2025/11/xw_20251129085850.png"
+        },
+        {
+          "siteName": "轮子为什么是圆的",
+          "description": "互动滚动演示轨迹",
+          "siteLink": "lunzi/",
+          "siteLogo": "https://r2.edui123.com/2025/11/xw_20251129083403.png",
+          "siteSnip": "https://r2.edui123.com/2025/11/xw_20251129083403.png"
+        },
+        {
+          "siteName": "圆内直径最长",
+          "description": "互动画圆内线段",
+          "siteLink": "zhijing/",
+          "siteLogo": "https://r2.edui123.com/2025/10/xw_20251019190546.png",
+          "siteSnip": "https://r2.edui123.com/2025/10/xw_20251019190546.png"
+        },
+        {
+          "siteName": "圆的周长测量（滚动法）",
+          "description": "互动演示",
+          "siteLink": "ygdf/",
+          "siteLogo": "https://r2.edui123.com/2025/11/xw_20251129091640.png",
+          "siteSnip": "https://r2.edui123.com/2025/11/xw_20251129091640.png"
+        },
+        {
+          "siteName": "两个半圆叠拼，涂色面积是多少",
+          "description": "六上“圆”P72练习十五，第16题",
+          "siteLink": "bydp/",
+          "siteLogo": "https://r2.edui123.com/2025/11/xw_20251129092240.png",
+          "siteSnip": "https://r2.edui123.com/2025/11/xw_20251129092240.png"
+        },
+        {
+          "siteName": "栓绳小狗活动面积",
+          "description": "六上“圆”P72练习十五，第17题",
+          "siteLink": "xiaogou/",
+          "siteLogo": "https://r2.edui123.com/2025/11/xw_20251129092008.png",
+          "siteSnip": "https://r2.edui123.com/2025/11/xw_20251129092008.png"
+        },
+        {
+          "siteName": "圆的面积",
+          "description": "圆面积公式推导",
+          "siteLink": "ymj/",
+          "siteLogo": "https://r2.edui123.com/2025/10/xw_20251019185720.png",
+          "siteSnip": "https://r2.edui123.com/2025/10/xw_20251019185720.png"
+        },
+        {
+          "siteName": "两条直线的位置关系",
+          "description": "四上平行与垂直",
+          "siteLink": "ltzx/",
+          "siteLogo": "https://r2.edui123.com/2025/11/xw_20251129084444.png",
+          "siteSnip": "https://r2.edui123.com/2025/11/xw_20251129084444.png"
+        },
+        {
+          "siteName": "垂直线段最短",
+          "description": "四上互动画线段比较",
+          "siteLink": "czxd/",
+          "siteLogo": "https://r2.edui123.com/2025/11/xw_20251128194314.png",
+          "siteSnip": "https://r2.edui123.com/2025/11/xw_20251128194314.png"
+        },
+        {
+          "siteName": "方向华容道",
+          "description": "方向与位置1",
+          "siteLink": "hrd/",
+          "siteLogo": "https://r2.edui123.com/2025/10/xw_20251019185638.png",
+          "siteSnip": "https://r2.edui123.com/2025/10/xw_20251019185638.png"
+        },
+        {
+          "siteName": "曹冲称象",
+          "description": "互动加水位线，搬石头",
+          "siteLink": "cccx/",
+          "siteLogo": "https://r2.edui123.com/2025/10/xw_20251019190627.png",
+          "siteSnip": "https://r2.edui123.com/2025/10/xw_20251019190627.png"
+        },
+        {
+          "siteName": "全班排队游戏",
+          "description": "认识质数和合数",
+          "siteLink": "zhishu/",
+          "siteLogo": "https://r2.edui123.com/2025/10/xw_20251019190359.png",
+          "siteSnip": "https://r2.edui123.com/2025/10/xw_20251019190359.png"
+        },
+        {
+          "siteName": "分橘子",
+          "description": "平均分",
+          "siteLink": "pjf/",
+          "siteLogo": "https://r2.edui123.com/2025/10/xw_20251019190124.png",
+          "siteSnip": "https://r2.edui123.com/2025/10/xw_20251019190124.png"
+        },
+        {
+          "siteName": "公顷和平方千米",
+          "description": "大面积单位的认识",
+          "siteLink": "gongqing/",
+          "siteLogo": "https://r2.edui123.com/2025/10/xw_20251019190102.png",
+          "siteSnip": "https://r2.edui123.com/2025/10/xw_20251019190102.png"
+        },
+        {
+          "siteName": "剪长方形",
+          "description": "9x9里面最多减去几个2x5的长方形",
+          "siteLink": "jcfx/",
+          "siteLogo": "https://r2.edui123.com/2025/10/xw_20251019185750.png",
+          "siteSnip": "https://r2.edui123.com/2025/10/xw_20251019185750.png"
+        },
+        {
+          "siteName": "分数墙",
+          "description": "可填色可调顺序的分数墙",
+          "siteLink": "fenshu/",
+          "siteLogo": "https://r2.edui123.com/2025/10/xw_20251019185946.png",
+          "siteSnip": "https://r2.edui123.com/2025/10/xw_20251019185946.png"
+        },
+        {
+          "siteName": "一副三角尺",
+          "description": "三角尺拼角",
+          "siteLink": "sjc/",
+          "siteLogo": "https://r2.edui123.com/2025/10/xw_20251019190029.png",
+          "siteSnip": "https://r2.edui123.com/2025/10/xw_20251019190029.png"
+        },
+        {
+          "siteName": "多边形面积",
+          "description": "多边形面积公式推导",
+          "siteLink": "dbx/",
+          "siteLogo": "https://r2.edui123.com/2025/10/xw_20251019185618.png",
+          "siteSnip": "https://r2.edui123.com/2025/10/xw_20251019185618.png"
+        },
+        {
+          "siteName": "不规则图形面积",
+          "description": "智能识别图案“有几个整格/半格”",
+          "siteLink": "znmj/",
+          "siteLogo": "https://r2.edui123.com/2026/02/xw_20260223201731.png",
+          "siteSnip": "https://r2.edui123.com/2026/02/xw_20260223201731.png"
+        },
+        {
+          "siteName": "正方形与三角形相遇问题",
+          "description": "互动演示“图形相遇面积问题”",
+          "siteLink": "zfsjyd/",
+          "siteLogo": "https://r2.edui123.com/2026/02/xw_20260223195020.png",
+          "siteSnip": "https://r2.edui123.com/2026/02/xw_20260223195020.png"
+        },
+        {
+          "siteName": "草坪里的两条小路",
+          "description": "去除两条小路后剩余面积仍是长方形",
+          "siteLink": "ltxl/",
+          "siteLogo": "https://r2.edui123.com/2025/12/xw_20251227164708.png",
+          "siteSnip": "https://r2.edui123.com/2025/12/xw_20251227164708.png"
+        },
+        {
+          "siteName": "小路面积",
+          "description": "动态演示“小路面积相等”",
+          "siteLink": "xlmj/",
+          "siteLogo": "https://r2.edui123.com/2026/02/xw_20260223200536.png",
+          "siteSnip": "https://r2.edui123.com/2026/02/xw_20260223200536.png"
+        },
+        {
+          "siteName": "长方体的认识",
+          "description": "点动成线、线动成面、面动成体",
+          "siteLink": "cft/",
+          "siteLogo": "https://r2.edui123.com/2025/10/xw_20251019185442.png",
+          "siteSnip": "https://r2.edui123.com/2025/10/xw_20251019185442.png"
+        },
+        {
+          "siteName": "长方体的认识（三维立体版）",
+          "description": "动态三维演示点动成线、线动成面、面动成体",
+          "siteLink": "rscft/",
+          "siteLogo": "https://r2.edui123.com/2026/03/xw_20260325204343.png.webp",
+          "siteSnip": "https://r2.edui123.com/2026/03/xw_20260325204343.png.webp"
+        },
+        {
+          "siteName": "平行四边形的认识",
+          "description": "长方形框架拖动“易变形”",
+          "siteLink": "pxsbx/",
+          "siteLogo": "https://r2.edui123.com/2025/11/xw_20251129085211.png",
+          "siteSnip": "https://r2.edui123.com/2025/11/xw_20251129085211.png"
+        },
+        {
+          "siteName": "第四点，在哪儿",
+          "description": "平行四边形/梯形的第四点",
+          "siteLink": "dsd/",
+          "siteLogo": "https://r2.edui123.com/2025/12/xw_20251227164743.png",
+          "siteSnip": "https://r2.edui123.com/2025/12/xw_20251227164743.png"
+        },
+        {
+          "siteName": "摸数比大小",
+          "description": "四上P31第4题",
+          "siteLink": "moshu/",
+          "siteLogo": "https://r2.edui123.com/2025/09/SCR-20250914-rxbx.png",
+          "siteSnip": "https://r2.edui123.com/2025/09/SCR-20250914-rxbx.png"
+        },
+        {
+          "siteName": "数对五子棋",
+          "description": "以数对来下五子棋",
+          "siteLink": "wzq/",
+          "siteLogo": "https://r2.edui123.com/2025/09/SCR-20250914-rwss.png",
+          "siteSnip": "https://r2.edui123.com/2025/09/SCR-20250914-rwss.png"
+        },
+        {
+          "siteName": "倒水问题",
+          "description": "五上P10思考题",
+          "siteLink": "shuitong/",
+          "siteLogo": "https://r2.edui123.com/2025/09/SCR-20250914-rwwr.png",
+          "siteSnip": "https://r2.edui123.com/2025/09/SCR-20250914-rwwr.png"
+        },
+        {
+          "siteName": "拆弹专家",
+          "description": "百以内猜数游戏，课前小互动",
+          "siteLink": "chaidan/",
+          "siteLogo": "https://r2.edui123.com/2025/09/SCR-20250914-rwun.png",
+          "siteSnip": "https://r2.edui123.com/2025/09/SCR-20250914-rwun.png"
+        },
+        {
+          "siteName": "长方体的体积",
+          "description": "为什么是长宽高的乘积",
+          "siteLink": "cfttj/",
+          "siteLogo": "https://r2.edui123.com/2026/03/xw_20260325201556.png.webp",
+          "siteSnip": "https://r2.edui123.com/2026/03/xw_20260325201556.png.webp"
+        },
+        {
+          "siteName": "相邻体积单位的进率",
+          "description": "相邻体积单位进率是1000",
+          "siteLink": "tjdw/",
+          "siteLogo": "https://r2.edui123.com/2026/03/xw_20260325192548.png",
+          "siteSnip": "https://r2.edui123.com/2026/03/xw_20260325192548.png"
+        },
+        {
+          "siteName": "无盖盒子容积",
+          "description": "动态演示“切掉4个角围成无盖盒子”",
+          "siteLink": "hzrj/",
+          "siteLogo": "https://r2.edui123.com/2026/02/xw_20260223200250.png",
+          "siteSnip": "https://r2.edui123.com/2026/02/xw_20260223200250.png"
+        },
+        {
+          "siteName": "圆柱的体积公式推导",
+          "description": "互动演示“圆柱转化为长方体”",
+          "siteLink": "ytj/",
+          "siteLogo": "https://r2.edui123.com/2026/02/xw_20260223194523.png",
+          "siteSnip": "https://r2.edui123.com/2026/02/xw_20260223194523.png"
+        },
+        {
+          "siteName": "圆柱的展开图",
+          "description": "演示“3种不同圆柱侧面展开收拢”",
+          "siteLink": "yzcm/",
+          "siteLogo": "https://r2.edui123.com/2026/03/xw_20260325202249.png.webp",
+          "siteSnip": "https://r2.edui123.com/2026/03/xw_20260325202249.png.webp"
+        },
+        {
+          "siteName": "平面图形旋转成体",
+          "description": "长方形、三角形、 梯形和半圆“旋转成体”",
+          "siteLink": "xzct/",
+          "siteLogo": "https://r2.edui123.com/2026/03/xw_20260325201739.png.webp",
+          "siteSnip": "https://r2.edui123.com/2026/03/xw_20260325201739.png.webp"
+        },
+        {
+          "siteName": "圆锥与圆柱的体积变化",
+          "description": "圆锥圆柱体积变化规律",
+          "siteLink": "yzyzbh/",
+          "siteLogo": "https://r2.edui123.com/2026/03/xw_20260325202027.png.webp",
+          "siteSnip": "https://r2.edui123.com/2026/03/xw_20260325202027.png.webp"
+        },
+        {
+          "siteName": "分与合",
+          "description": "互动演示1～10的分与合",
+          "siteLink": "fyh/",
+          "siteLogo": "https://r2.edui123.com/2025/08/SCR-20250824-lcfs.png",
+          "siteSnip": "https://r2.edui123.com/2025/08/SCR-20250824-lcfs.png"
+        },
+        {
+          "siteName": "十格阵",
+          "description": "一年级20以内加减法",
+          "siteLink": "shige/",
+          "siteLogo": "https://r2.edui123.com/2025/08/SCR-20250824-lcjo.png",
+          "siteSnip": "https://r2.edui123.com/2025/08/SCR-20250824-lcjo.png"
+        },
+        {
+          "siteName": "九宫格填数",
+          "description": "二下数学P68“万以内的加法和减法”的思考题",
+          "siteLink": "jgg/",
+          "siteLogo": "https://r2.edui123.com/2026/02/xw_20260223194213.png",
+          "siteSnip": "https://r2.edui123.com/2026/02/xw_20260223194213.png"
+        },
+        {
+          "siteName": "有余数除法",
+          "description": "圈选小棒会自动“围正方形或三角形”",
+          "siteLink": "yyscf/",
+          "siteLogo": "https://r2.edui123.com/2026/02/xw_20260223194353.png",
+          "siteSnip": "https://r2.edui123.com/2026/02/xw_20260223194353.png"
+        },
+        {
+          "siteName": "有余数除法各部分关系",
+          "description": "理解有余数除法里“为什么要被除数先减余数”",
+          "siteLink": "yysgx/",
+          "siteLogo": "https://r2.edui123.com/2026/03/xw_20260325202420.png.webp",
+          "siteSnip": "https://r2.edui123.com/2026/03/xw_20260325202420.png.webp"
+        },
+        {
+          "siteName": "探索因数的个数",
+          "description": "百以内因数的个数",
+          "siteLink": "yinshu/",
+          "siteLogo": "https://r2.edui123.com/2025/08/SCR-20250824-lcqf.png",
+          "siteSnip": "https://r2.edui123.com/2025/08/SCR-20250824-lcqf.png"
+        },
+        {
+          "siteName": "年月历",
+          "description": "快速查看“年月历”",
+          "siteLink": "nyr/",
+          "siteLogo": "https://r2.edui123.com/2025/11/xw_20251128183014.png",
+          "siteSnip": "https://r2.edui123.com/2025/11/xw_20251128183014.png"
+        },
+        {
+          "siteName": "鸡兔同笼",
+          "description": "列表法、假设法、抬腿法",
+          "siteLink": "jttl/",
+          "siteLogo": "https://r2.edui123.com/2025/12/xw_20251227164948.png",
+          "siteSnip": "https://r2.edui123.com/2025/12/xw_20251227164948.png"
+        },
+        {
+          "siteName": "3年有多长",
+          "description": "原来三年有近一亿秒！",
+          "siteLink": "dashu/",
+          "siteLogo": "https://r2.edui123.com/2025/09/SCR-20250914-rxus.png",
+          "siteSnip": "https://r2.edui123.com/2025/09/SCR-20250914-rxus.png"
+        },
+        {
+          "siteName": "可拖拽日历",
+          "description": "可拖拽日历",
+          "siteLink": "30/",
+          "siteLogo": "https://r2.edui123.com/2025/08/SCR-20250824-lcuu.png",
+          "siteSnip": "https://r2.edui123.com/2025/08/SCR-20250824-lcuu.png"
+        },
+        {
+          "siteName": "数数",
+          "description": "数（shù）源于数（shǔ）",
+          "siteLink": "shushu/",
+          "siteLogo": "https://r2.edui123.com/2025/08/SCR-20250725-ikxo.png",
+          "siteSnip": "https://r2.edui123.com/2025/08/SCR-20250725-ikxo.png"
+        },
+        {
+          "siteName": "玩转百数表",
+          "description": "以“百家姓”来玩转“百数表”",
+          "siteLink": "wzbsb/",
+          "siteLogo": "https://r2.edui123.com/2026/02/xw_20260223193515.png",
+          "siteSnip": "https://r2.edui123.com/2026/02/xw_20260223193515.png"
+        },
+        {
+          "siteName": "几个几",
+          "description": "乘法意义的其中一种可视化",
+          "siteLink": "jgj/",
+          "siteLogo": "https://r2.edui123.com/2025/08/SCR-20250725-juaj.png",
+          "siteSnip": "https://r2.edui123.com/2025/08/SCR-20250725-juaj.png"
+        },
+        {
+          "siteName": "千以内数的认识",
+          "description": "直观演示“一十百千”计数单位累计",
+          "siteLink": "ysbq/",
+          "siteLogo": "https://r2.edui123.com/2026/02/xw_20260223193234.png",
+          "siteSnip": "https://r2.edui123.com/2026/02/xw_20260223193234.png"
+        },
+        {
+          "siteName": "乘积最值问题",
+          "description": "数形结合学习“乘积最值问题”",
+          "siteLink": "cjwt/",
+          "siteLogo": "https://r2.edui123.com/2025/12/xw_20251227165058.png",
+          "siteSnip": "https://r2.edui123.com/2025/12/xw_20251227165058.png"
+        },
+        {
+          "siteName": "数字黑洞",
+          "description": "互动演算神奇的数字黑洞",
+          "siteLink": "szhd/",
+          "siteLogo": "https://r2.edui123.com/2025/08/SCR-20250725-jvvv.png",
+          "siteSnip": "https://r2.edui123.com/2025/08/SCR-20250725-jvvv.png"
+        },
+        {
+          "siteName": "麦粒棋盘问题",
+          "description": "沉浸式体验“麦粒棋盘问题”",
+          "siteLink": "mlqp/",
+          "siteLogo": "https://r2.edui123.com/2026/02/xw_20260223194902.png",
+          "siteSnip": "https://r2.edui123.com/2026/02/xw_20260223194902.png"
+        },
+        {
+          "siteName": "小数方格",
+          "description": "用方格表示十分位、百分位、千分位和万分位",
+          "siteLink": "xsfg/",
+          "siteLogo": "https://r2.edui123.com/2025/08/SCR-20250725-jwjh.png",
+          "siteSnip": "https://r2.edui123.com/2025/08/SCR-20250725-jwjh.png"
+        },
+        {
+          "siteName": "循环小数计算器",
+          "description": "能显示循环节的计算器",
+          "siteLink": "xhxs/",
+          "siteLogo": "https://r2.edui123.com/2025/08/SCR-20250725-jxmh.png",
+          "siteSnip": "https://r2.edui123.com/2025/08/SCR-20250725-jxmh.png"
+        },
+        {
+          "siteName": "数的转换",
+          "description": "分数、小数、百分数之间的转换",
+          "siteLink": "shugai/",
+          "siteLogo": "https://r2.edui123.com/2025/08/SCR-20250725-jymu.png",
+          "siteSnip": "https://r2.edui123.com/2025/08/SCR-20250725-jymu.png"
+        },
+        {
+          "siteName": "数一数，小正方体有几个",
+          "description": "互动圈选小正方体来“数一数”",
+          "siteLink": "sys/",
+          "siteLogo": "https://r2.edui123.com/2026/02/xw_20260223195340.png",
+          "siteSnip": "https://r2.edui123.com/2026/02/xw_20260223195340.png"
+        },
+        {
+          "siteName": "组合正方体",
+          "description": "观察物体（三），互动式三视图",
+          "siteLink": "3d/",
+          "siteLogo": "https://r2.edui123.com/2026/03/xw_20260301202059.png",
+          "siteSnip": "https://r2.edui123.com/2026/03/xw_20260301202059.png"
+        },
+        {
+          "siteName": "还原组合正方体",
+          "description": "根据三视图还原组合正方体",
+          "siteLink": "hyzft/",
+          "siteLogo": "https://r2.edui123.com/2025/08/SCR-20250725-krnz.png",
+          "siteSnip": "https://r2.edui123.com/2025/08/SCR-20250725-krnz.png"
+        },
+        {
+          "siteName": "摆正方体",
+          "description": "多个正方体透视图，出题利器，自动吸附对齐",
+          "siteLink": "bzft/",
+          "siteLogo": "https://r2.edui123.com/2025/08/SCR-20250725-ksbp.png",
+          "siteSnip": "https://r2.edui123.com/2025/08/SCR-20250725-ksbp.png"
+        },
+        {
+          "siteName": "围正方体",
+          "description": "动态判断并演示“6个正方形旋转成正方体”",
+          "siteLink": "wzft/",
+          "siteLogo": "https://r2.edui123.com/2026/02/xw_20260223200959.png",
+          "siteSnip": "https://r2.edui123.com/2026/02/xw_20260223200959.png"
+        },
+        {
+          "siteName": "简单格子",
+          "description": "认识面积可用，拖动小“正方形”自动吸附",
+          "siteLink": "gezi/",
+          "siteLogo": "https://r2.edui123.com/2025/08/SCR-20250725-kubm.png",
+          "siteSnip": "https://r2.edui123.com/2025/08/SCR-20250725-kubm.png"
+        },
+        {
+          "siteName": "烙饼问题",
+          "description": "可互动操作的烙饼问题",
+          "siteLink": "lbwt/",
+          "siteLogo": "https://r2.edui123.com/2025/08/SCR-20250725-laqf.png",
+          "siteSnip": "https://r2.edui123.com/2025/08/SCR-20250725-laqf.png"
+        },
+        {
+          "siteName": "口算卡片",
+          "description": "在线大屏口算出题答题",
+          "siteLink": "ks/",
+          "siteLogo": "https://r2.edui123.com/2025/08/SCR-20250725-lbxs.png",
+          "siteSnip": "https://r2.edui123.com/2025/08/SCR-20250725-lbxs.png"
+        },
+        {
+          "siteName": "简单时钟",
+          "description": "动态“化曲为直”来认识钟面",
+          "siteLink": "zhongmian/",
+          "siteLogo": "https://r2.edui123.com/2025/11/xw_20251129084822.png",
+          "siteSnip": "https://r2.edui123.com/2025/11/xw_20251129084822.png"
+        },
+        {
+          "siteName": "简单时钟",
+          "description": "可拖动可随机，还可以互动挑战的认识时间教学工具",
+          "siteLink": "clock/",
+          "siteLogo": "https://r2.edui123.com/2025/08/SCR-20250725-lcwb.png",
+          "siteSnip": "https://r2.edui123.com/2025/08/SCR-20250725-lcwb.png"
+        },
+        {
+          "siteName": "可打印时钟",
+          "description": "认识时间快速批量生成钟面",
+          "siteLink": "dyzm/",
+          "siteLogo": "https://r2.edui123.com/2025/08/SCR-20250725-ldsi.png",
+          "siteSnip": "https://r2.edui123.com/2025/08/SCR-20250725-ldsi.png"
+        },
+        {
+          "siteName": "百变百数表",
+          "description": "能玩的百数表",
+          "siteLink": "bai/",
+          "siteLogo": "https://r2.edui123.com/2025/08/SCR-20250725-lekn.png",
+          "siteSnip": "https://r2.edui123.com/2025/08/SCR-20250725-lekn.png"
+        },
+        {
+          "siteName": "3的倍数特征",
+          "description": "3的倍数，为什么要看各位上数的和",
+          "siteLink": "bs3/",
+          "siteLogo": "https://r2.edui123.com/2026/03/xw_20260325202958.png.webp",
+          "siteSnip": "https://r2.edui123.com/2026/03/xw_20260325202958.png.webp"
+        },
+        {
+          "siteName": "筛数表",
+          "description": "倍数、质数、平方数，一键筛选可视",
+          "siteLink": "shu/",
+          "siteLogo": "https://r2.edui123.com/2025/08/SCR-20250725-lewt.png",
+          "siteSnip": "https://r2.edui123.com/2025/08/SCR-20250725-lewt.png"
+        },
+        {
+          "siteName": "极简百数表",
+          "description": "支持“删”“圈”数来学“数”",
+          "siteLink": "bsb/",
+          "siteLogo": "https://r2.edui123.com/2026/03/xw_20260325204533.png.webp",
+          "siteSnip": "https://r2.edui123.com/2026/03/xw_20260325204533.png.webp"
+        },
+        {
+          "siteName": "数字碰碰乐",
+          "description": "小数碰大数来分解质因数",
+          "siteLink": "fjzys/",
+          "siteLogo": "https://r2.edui123.com/2026/03/xw_20260301202303.png",
+          "siteSnip": "https://r2.edui123.com/2026/03/xw_20260301202303.png"
+        },
+        {
+          "siteName": "圈圈小圆点",
+          "description": "圈个 100 试试？",
+          "siteLink": "quan/",
+          "siteLogo": "https://r2.edui123.com/2025/08/SCR-20250725-lfie.png",
+          "siteSnip": "https://r2.edui123.com/2025/08/SCR-20250725-lfie.png"
+        },
+        {
+          "siteName": "轴对称演示",
+          "description": "动态演示常见多边形“对折”",
+          "siteLink": "zdc/",
+          "siteLogo": "https://r2.edui123.com/2025/08/SCR-20250725-lfss.png",
+          "siteSnip": "https://r2.edui123.com/2025/08/SCR-20250725-lfss.png"
+        },
+        {
+          "siteName": "下面哪些图形是轴对称图形",
+          "description": "互动验证“轴对称图形”",
+          "siteLink": "zdctx/",
+          "siteLogo": "https://r2.edui123.com/2026/02/xw_20260223195153.png",
+          "siteSnip": "https://r2.edui123.com/2026/02/xw_20260223195153.png"
+        },
+        {
+          "siteName": "折线统计图",
+          "description": "交互演示“条形”到“折线”统计图",
+          "siteLink": "tjzx/",
+          "siteLogo": "https://r2.edui123.com/2025/08/SCR-20250725-lgse.png",
+          "siteSnip": "https://r2.edui123.com/2025/08/SCR-20250725-lgse.png"
+        },
+        {
+          "siteName": "条形变扇形统计图",
+          "description": "尝试勾联“条形和扇形统计图”之间关系",
+          "siteLink": "bsx/",
+          "siteLogo": "https://r2.edui123.com/2025/12/xw_20251227164855.png",
+          "siteSnip": "https://r2.edui123.com/2025/12/xw_20251227164855.png"
+        },
+        {
+          "siteName": "虚拟实验室“掷一掷”",
+          "description": "虚拟投掷2颗骰子",
+          "siteLink": "zyz/",
+          "siteLogo": "https://r2.edui123.com/2025/11/xw_20251129085418.png",
+          "siteSnip": "https://r2.edui123.com/2025/11/xw_20251129085418.png"
+        },
+        {
+          "siteName": "角度估算器",
+          "description": "随机生成指定角度，估一估",
+          "siteLink": "jiao/",
+          "siteLogo": "https://r2.edui123.com/2025/08/SCR-20250725-lhok.png",
+          "siteSnip": "https://r2.edui123.com/2025/08/SCR-20250725-lhok.png"
+        },
+        {
+          "siteName": "三角形三边关系",
+          "description": "能围成吗？",
+          "siteLink": "bian/",
+          "siteLogo": "https://r2.edui123.com/2025/08/SCR-20250725-lign.png",
+          "siteSnip": "https://r2.edui123.com/2025/08/SCR-20250725-lign.png"
+        },
+        {
+          "siteName": "围长方形",
+          "description": "周长不变，围长方形",
+          "siteLink": "zc/",
+          "siteLogo": "https://r2.edui123.com/2025/08/SCR-20250725-ljet.png",
+          "siteSnip": "https://r2.edui123.com/2025/08/SCR-20250725-ljet.png"
+        },
+        {
+          "siteName": "平移计算图形的面积",
+          "description": "利用“平移”解决面积问题",
+          "siteLink": "pymj/",
+          "siteLogo": "https://r2.edui123.com/2026/02/xw_20260223193808.png",
+          "siteSnip": "https://r2.edui123.com/2026/02/xw_20260223193808.png"
+        },
+        {
+          "siteName": "平移计算周长的周长",
+          "description": "利用“平移”解决周长问题",
+          "siteLink": "pyzc/",
+          "siteLogo": "https://r2.edui123.com/2026/02/xw_20260223193821.png",
+          "siteSnip": "https://r2.edui123.com/2026/02/xw_20260223193821.png"
+        },
+        {
+          "siteName": "一张纸连续对折3次",
+          "description": "动态演示“连续对折3次剪蝴蝶”",
+          "siteLink": "lxdz/",
+          "siteLogo": "https://r2.edui123.com/2026/02/xw_20260223194019.png",
+          "siteSnip": "https://r2.edui123.com/2026/02/xw_20260223194019.png"
+        },
+        {
+          "siteName": "最短路径",
+          "description": "动态演示两点间有多少条“最短路径”",
+          "siteLink": "lu/",
+          "siteLogo": "https://r2.edui123.com/2025/08/SCR-20250725-lkgv.png",
+          "siteSnip": "https://r2.edui123.com/2025/08/SCR-20250725-lkgv.png"
+        },
+        {
+          "siteName": "决战24点",
+          "description": "24点出题器",
+          "siteLink": "24/",
+          "siteLogo": "https://r2.edui123.com/2025/08/SCR-20250725-lkxr.png",
+          "siteSnip": "https://r2.edui123.com/2025/08/SCR-20250725-lkxr.png"
+        },
+        {
+          "siteName": "质数流水线",
+          "description": "快速分解质因数",
+          "siteLink": "zs/",
+          "siteLogo": "https://r2.edui123.com/2025/08/SCR-20250725-llvy.png",
+          "siteSnip": "https://r2.edui123.com/2025/08/SCR-20250725-llvy.png"
+        },
+        {
+          "siteName": "通分",
+          "description": "快速说出分母是几",
+          "siteLink": "tongfen/",
+          "siteLogo": "https://r2.edui123.com/2025/08/SCR-20250725-lmke.png",
+          "siteSnip": "https://r2.edui123.com/2025/08/SCR-20250725-lmke.png"
+        },
+        {
+          "siteName": "约分",
+          "description": "这是“最简分数”吗？",
+          "siteLink": "yuefen/",
+          "siteLogo": "https://r2.edui123.com/2025/08/SCR-20250725-lmyo.png",
+          "siteSnip": "https://r2.edui123.com/2025/08/SCR-20250725-lmyo.png"
+        },
+        {
+          "siteName": "判断乘积奇偶性",
+          "description": "随机显示2个整数，判断乘积的奇偶",
+          "siteLink": "ji/",
+          "siteLogo": "https://r2.edui123.com/2025/08/SCR-20250725-lnhi.png",
+          "siteSnip": "https://r2.edui123.com/2025/08/SCR-20250725-lnhi.png"
+        },
+        {
+          "siteName": "虚拟钉子板",
+          "description": "拉“橡皮筋”围多边形",
+          "siteLink": "dzb/",
+          "siteLogo": "https://r2.edui123.com/2026/02/xw_20260223195802.png",
+          "siteSnip": "https://r2.edui123.com/2026/02/xw_20260223195802.png"
+        },
+        {
+          "siteName": "数字顺序大对战",
+          "description": "可以玩的“数字顺序”在线小游戏",
+          "siteLink": "szsxddz/",
+          "siteLogo": "https://r2.edui123.com/2026/02/xw_20260223194704.png",
+          "siteSnip": "https://r2.edui123.com/2026/02/xw_20260223194704.png"
+        },
+        {
+          "siteName": "手绘点格棋",
+          "description": "可以玩的“手绘点格棋”",
+          "siteLink": "dgq/",
+          "siteLogo": "https://r2.edui123.com/2026/02/xw_20260223195634.png",
+          "siteSnip": "https://r2.edui123.com/2026/02/xw_20260223195634.png"
+        },
+        {
+          "siteName": "虚拟温度计",
+          "description": "虚拟互动温度计",
+          "siteLink": "wdj/",
+          "siteLogo": "https://r2.edui123.com/2025/10/xw_20251019190750.png",
+          "siteSnip": "https://r2.edui123.com/2025/10/xw_20251019190750.png"
+        },
+        {
+          "siteName": "水的沸腾",
+          "description": "教科版科学三上",
+          "siteLink": "feiteng/",
+          "siteLogo": "https://r2.edui123.com/2025/12/xw_20251227165322.png",
+          "siteSnip": "https://r2.edui123.com/2025/12/xw_20251227165322.png"
+        },
+        {
+          "siteName": "月相变化的规律",
+          "description": "模拟“月相变化规律”，教科版科学三下（原）",
+          "siteLink": "yxbh/",
+          "siteLogo": "https://r2.edui123.com/2025/12/xw_20251227165213.png",
+          "siteSnip": "https://r2.edui123.com/2025/12/xw_20251227165213.png"
+        },
+        {
+          "siteName": "组装台灯",
+          "description": "六年级信息科技“过程与控制”",
+          "siteLink": "zztd/",
+          "siteLogo": "https://r2.edui123.com/2025/12/xw_20251227164631.png",
+          "siteSnip": "https://r2.edui123.com/2025/12/xw_20251227164631.png"
+        },
+        {
+          "siteName": "双影积木",
+          "description": "在线设计双影积木艺术作品",
+          "siteLink": "https://sombras.app/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "生日条形统计图",
+          "description": "现场统计全班生日",
+          "siteLink": "tjsr/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "乘法分配律",
+          "description": "通过切割长方形的边来学习“乘法分配律”",
+          "siteLink": "https://apps.mathlearningcenter.org/partial-product-finder/",
+          "siteLogo": "https://r2.edui123.com/logo/bufenji.webp"
+        }
+      ]
+    },
+    {
+      "name": "课后深思",
+      "item": [
+        {
+          "siteName": "通义千问",
+          "description": "快速音视频逐字稿、提取课件等",
+          "siteLink": "https://tongyi.aliyun.com/",
+          "siteLogo": "https://r2.edui123.com/2024/04/tong-yi-qian-wen.webp"
+        },
+        {
+          "siteName": "飞书妙记",
+          "description": "音视频转文字，逐字稿同步查看",
+          "siteLink": "https://www.feishu.cn/product/minutes",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "飞书多维表格",
+          "description": "批量 DeepSeek 自动化表格",
+          "siteLink": "https://i0l33avgq1.feishu.cn/base/WhB4bh0pIadKR3sTkT1cJh5lntg",
+          "siteLogo": "https://r2.edui123.com/2025/03/feishu.jpeg"
+        },
+        {
+          "siteName": "秘塔 AI 搜索",
+          "description": "学术研究利器",
+          "siteLink": "https://metaso.cn/",
+          "siteLogo": "https://r2.edui123.com/2024/04/zhi-pu-qing-yan-1.webp"
+        }
+      ]
+    },
+    {
+      "name": "案例优选",
+      "item": [
+        {
+          "siteName": "AI对话一键转Word",
+          "description": "AI对话一键转Word，原样保留精美排版",
+          "siteLink": "word/",
+          "siteLogo": "https://r2.edui123.com/2025/08/SCR-20250824-lums.png",
+          "siteSnip": "https://r2.edui123.com/2025/08/SCR-20250824-lums.png"
+        },
+        {
+          "siteName": "自制“在线网页编辑器”",
+          "description": "告别手动修改 .txt --> .html",
+          "siteLink": "https://html.edui123.com/",
+          "siteLogo": "https://r2.edui123.com/2026/02/xw_20260223201507.png",
+          "siteSnip": "https://r2.edui123.com/2026/02/xw_20260223201507.png"
+        },
+        {
+          "siteName": "创意文字提示词生成",
+          "description": "点选字号、字体、材质等，生成创意文字提示词",
+          "siteLink": "jm/",
+          "siteLogo": "https://r2.edui123.com/2025/08/SCR-20250824-luiu.png",
+          "siteSnip": "https://r2.edui123.com/2025/08/SCR-20250824-luiu.png"
+        },
+        {
+          "siteName": "云朵字生成器",
+          "description": "在线生成云朵字，中英文拼音都行，板贴自由",
+          "siteLink": "ydz/",
+          "siteLogo": "https://r2.edui123.com/2025/08/SCR-20250824-ltqj.png",
+          "siteSnip": "https://r2.edui123.com/2025/08/SCR-20250824-ltqj.png"
+        },
+        {
+          "siteName": "作业登记表情包",
+          "description": "支持多作业同时登记统计，表情包模式",
+          "siteLink": "zy/",
+          "siteLogo": "https://r2.edui123.com/2025/08/SCR-20250824-ltxr.png",
+          "siteSnip": "https://r2.edui123.com/2025/08/SCR-20250824-ltxr.png"
+        },
+        {
+          "siteName": "幸运大转盘",
+          "description": "高样子，高自定义的大转盘",
+          "siteLink": "dzp/",
+          "siteLogo": "https://r2.edui123.com/2025/08/SCR-20250824-luap.png",
+          "siteSnip": "https://r2.edui123.com/2025/08/SCR-20250824-luap.png"
+        },
+        {
+          "siteName": "数学单元教学梳理",
+          "description": "小学数学单元教学梳理及互动工具",
+          "siteLink": "https://t6n7wbfcuv.feishu.cn/wiki/U4XywJkZLib860kN4yzckf7lnYd",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "五木严选",
+          "description": "个人公众号十分推荐",
+          "siteLink": "https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzI2MTM3NTU1NA==\\u0026action=getalbum\\u0026album_id=4136219878418022408#wechat_redirect",
+          "siteLogo": "https://r2.edui123.com/2025/06/edui123.jpg"
+        },
+        {
+          "siteName": "创意字体设计",
+          "description": "内置近百款优质文字提示词，可一键生成创意文字设计",
+          "siteLink": "https://www.coze.cn/s/3LXtmi5l8Nw/",
+          "siteLogo": "https://r2.edui123.com/2025/04/cyzt.jpg"
+        },
+        {
+          "siteName": "创意海报设计",
+          "description": "系统分析匹配多元风格，可一键生成创意海报设计",
+          "siteLink": "https://www.coze.cn/s/OIy70exSj1c/",
+          "siteLogo": "https://r2.edui123.com/2025/04/cyhb.jpg"
+        },
+        {
+          "siteName": "立体纸雕绘本",
+          "description": "快速生成立体纸雕绘本图片",
+          "siteLink": "https://www.coze.cn/s/p8FhD-yZey4/",
+          "siteLogo": "https://r2.edui123.com/2025/05/ltzd.jpg"
+        },
+        {
+          "siteName": "公式图片生成",
+          "description": "想要什么公式，直说就行，一键下载透明公式图片",
+          "siteLink": "https://doubao.com/bot/3YFsU45X",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "教师AI应用手册2.0",
+          "description": "深圳市福田区 AI 先锋队",
+          "siteLink": "https://docs.qq.com/doc/DSG9SWFpjVXl3aHZ1",
+          "siteLogo": ""
+        }
+      ]
+    },
+    {
+      "name": "公号推荐",
+      "item": [
+        {
+          "siteName": "五木瞎折腾",
+          "description": "本网站个人公众号",
+          "siteLink": "",
+          "siteLogo": "https://r2.edui123.com/2025/06/edui123.jpg",
+          "siteImage": ""
+        },
+        {
+          "siteName": "EduTech自留地",
+          "description": "华南师范大学焦建利教授的个人公众号",
+          "siteLink": "",
+          "siteLogo": "https://edui123.com/res/logos/ET2018A.jpg",
+          "siteImage": ""
+        },
+        {
+          "siteName": "课件老师",
+          "description": "主题为信息技术和学科教学融合应用，坚持每日一更，每一篇都很用心。",
+          "siteLink": "",
+          "siteLogo": "https://r2.edui123.com/2025/06/kejianlaoshi.png",
+          "siteImage": ""
+        },
+        {
+          "siteName": "学之源法",
+          "description": "技术狂热与编程爱好者，一线教师，AI时代为教师赋能提效",
+          "siteLink": "",
+          "siteLogo": "https://r2.edui123.com/2025/06/xuezhiyuanfa.jpeg",
+          "siteImage": ""
+        }
+      ]
+    },
+    {
+      "name": "更多收录",
+      "item": [
+        {
+          "siteName": "Trae AI",
+          "description": "字节跳动旗下 AI 编程软件",
+          "siteLink": "https://www.trae.com.cn/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "深度求索 DeepSeek",
+          "description": "深度求索",
+          "siteLink": "https://chat.deepseek.com/",
+          "siteLogo": "https://r2.edui123.com/2025/03/deepseek.jpeg"
+        },
+        {
+          "siteName": "豆包",
+          "description": "多模态、AI 云盘、AI 电脑",
+          "siteLink": "https://www.doubao.com/",
+          "siteLogo": "https://r2.edui123.com/2024/04/dou-bao.webp"
+        },
+        {
+          "siteName": "豆包爱学",
+          "description": "（APP）解题答疑、 作业批改和写作辅导",
+          "siteLink": "",
+          "siteLogo": "https://r2.edui123.com/2024/04/dou-bao.webp"
+        },
+        {
+          "siteName": "腾讯朱雀AI文本检测",
+          "description": "免费的在线AI检测助手",
+          "siteLink": "https://matrix.tencent.com/ai-detect/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "九章随时问",
+          "description": "像老师一样一步步引导学生思考， 听不懂时随时问。",
+          "siteLink": "https://www.mathgpt.com/",
+          "siteLogo": "https://r2.edui123.com/logo/xrs.png"
+        },
+        {
+          "siteName": "林间聊愈室",
+          "description": "懂你情绪的虚拟伙伴",
+          "siteLink": "https://xindaoapp.com.cn/",
+          "siteLogo": "https://r2.edui123.com/logo/ljlys.png"
+        },
+        {
+          "siteName": "沉浸式翻译",
+          "description": "网页翻译插件， 支持在线双语对照",
+          "siteLink": "https://immersivetranslate.com/zh-Hans/",
+          "siteLogo": "https://r2.edui123.com/logo/cjsfy.png"
+        },
+        {
+          "siteName": "微信输入法",
+          "description": "自带满血 DeepSeek",
+          "siteLink": "https://z.weixin.qq.com/",
+          "siteLogo": "https://r2.edui123.com/logo/wxsrf.png"
+        },
+        {
+          "siteName": "点点",
+          "description": "（APP）小红书旗下AI 搜索",
+          "siteLink": "",
+          "siteLogo": "https://r2.edui123.com/2025/03/diandian.webp"
+        },
+        {
+          "siteName": "元宝",
+          "description": "腾讯旗下可搜索微信公众号文章",
+          "siteLink": "https://yuanbao.tencent.com/",
+          "siteLogo": "https://r2.edui123.com/2025/03/hunyuan.jpeg"
+        },
+        {
+          "siteName": "MiniMax 语音",
+          "description": "文字转语音，去除音频中的背景噪音，获得清晰纯净的人声",
+          "siteLink": "https://www.minimaxi.com/audio",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "TTS Omni",
+          "description": "自然人声般的语音效果",
+          "siteLink": "https://www.ttsomni.com/zh",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "海螺语音",
+          "description": "文字转语音",
+          "siteLink": "https://hailuoai.com/audio",
+          "siteLogo": "https://r2.edui123.com/logo/hailuo.png"
+        },
+        {
+          "siteName": "即梦",
+          "description": "字节跳动旗下生图生视频",
+          "siteLink": "https://jimeng.jianying.com/",
+          "siteLogo": "https://r2.edui123.com/2025/03/jim.jpeg"
+        },
+        {
+          "siteName": "可灵",
+          "description": "一句话让照片动起来",
+          "siteLink": "https://app.klingai.com/cn/",
+          "siteLogo": "https://r2.edui123.com/logo/keling.jpeg"
+        },
+        {
+          "siteName": "腾讯智影云剪辑",
+          "description": "数字人播报、文本配音等",
+          "siteLink": "https://zenvideo.qq.com/",
+          "siteLogo": "https://r2.edui123.com/logo/zenvideo.ico"
+        },
+        {
+          "siteName": "Napkin AI",
+          "description": "文本可视化",
+          "siteLink": "https://app.napkin.ai/",
+          "siteLogo": "https://r2.edui123.com/2025/04/napkin.png"
+        },
+        {
+          "siteName": "3MinCard",
+          "description": "文章转个性化卡片",
+          "siteLink": "https://card.3min.top/new",
+          "siteLogo": "https://r2.edui123.com/2025/04/3min.png"
+        },
+        {
+          "siteName": "通往AGI之路",
+          "description": "免费在线 AI 社区",
+          "siteLink": "https://www.waytoagi.com/zh",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "AI工具集",
+          "description": "1000+ AI工具集合，国内外AI工具集导航大全",
+          "siteLink": "https://ai-bot.cn/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "扣子",
+          "description": "智能体开发",
+          "siteLink": "https://www.coze.cn/",
+          "siteLogo": "https://r2.edui123.com/2024/04/coze.webp"
+        }
+      ]
+    },
+    {
+      "name": "备用留存",
+      "item": [
+        {
+          "siteName": "智谱清言",
+          "description": "",
+          "siteLink": "https://chatglm.cn/main/detail",
+          "siteLogo": "https://r2.edui123.com/2024/04/zhi-pu-qing-yan.webp"
+        },
+        {
+          "siteName": "Kimi",
+          "description": "",
+          "siteLink": "https://kimi.moonshot.cn/",
+          "siteLogo": "https://r2.edui123.com/2024/04/kimi.webp"
+        },
+        {
+          "siteName": "文心一言",
+          "description": "",
+          "siteLink": "https://yiyan.baidu.com/",
+          "siteLogo": "https://r2.edui123.com/2024/04/wen-xin-yi-yan.webp"
+        },
+        {
+          "siteName": "混元",
+          "description": "",
+          "siteLink": "https://hunyuan.tencent.com/bot",
+          "siteLogo": "https://r2.edui123.com/2024/04/hun-yuan.webp"
+        },
+        {
+          "siteName": "星火",
+          "description": "",
+          "siteLink": "https://xinghuo.xfyun.cn/",
+          "siteLogo": "https://r2.edui123.com/2024/04/xing-huo.webp"
+        },
+        {
+          "siteName": "百川",
+          "description": "",
+          "siteLink": "https://www.baichuan-ai.com/",
+          "siteLogo": "https://r2.edui123.com/2024/04/bai-chuan.webp"
+        },
+        {
+          "siteName": "商量",
+          "description": "",
+          "siteLink": "https://chat.sensetime.com/",
+          "siteLogo": "https://r2.edui123.com/2024/04/shang-liang.webp"
+        },
+        {
+          "siteName": "跃问",
+          "description": "",
+          "siteLink": "https://stepchat.cn/",
+          "siteLogo": "https://r2.edui123.com/2024/04/yue-wen.webp"
+        },
+        {
+          "siteName": "万知",
+          "description": "",
+          "siteLink": "https://wanzhi.com/",
+          "siteLogo": "https://r2.edui123.com/2024/04/wan-zhi.webp"
+        },
+        {
+          "siteName": "Dify",
+          "description": "",
+          "siteLink": "https://dify.ai/",
+          "siteLogo": "https://r2.edui123.com/2024/04/dify.webp"
+        },
+        {
+          "siteName": "天工 AI",
+          "description": "",
+          "siteLink": "https://search.tiangong.cn/",
+          "siteLogo": "https://r2.edui123.com/2024/04/tian-gong-ai.webp"
+        }
+      ]
+    },
+    {
+      "name": "语言文学",
+      "item": [
+        {
+          "siteName": "中小学语文示范诵读库",
+          "description": "课文朗读",
+          "siteLink": "https://szyb.smartedu.cn/library/18cd1ab4-5560-472f-953a-85de88736aa2/catalog?defaultTag=81e17dbb-837d-43bf-9baa-7fac2c16725e",
+          "siteLogo": "https://r2.edui123.com/2025/03/gjzhpt.png"
+        },
+        {
+          "siteName": "认读小能手",
+          "description": "语文一上识字表 280 字过关",
+          "siteLink": "renzi/",
+          "siteLogo": "https://r2.edui123.com/logo/shizi.webp"
+        },
+        {
+          "siteName": "词语听写",
+          "description": "自动朗读语文书后“词语表”",
+          "siteLink": "tingxie/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "胡三元书法视频",
+          "description": "一上“写字表”书法视频课件",
+          "siteLink": "https://13.r302.cc/24epjWZ",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "淡墨水字帖",
+          "description": "语数英字帖在线生成下载",
+          "siteLink": "https://danmoshui.com/",
+          "siteLogo": "https://r2.edui123.com/logo/danmoshui.png"
+        },
+        {
+          "siteName": "字帖生成工具",
+          "description": "每个人都能写出一手漂亮的字",
+          "siteLink": "https://paper.z2h.cn/",
+          "siteLogo": "https://r2.edui123.com/logo/z2zt.png"
+        },
+        {
+          "siteName": "字帖生成器",
+          "description": "在线生成并打印描字帖、笔顺描写贴和常用字体模板",
+          "siteLink": "https://tool.lu/copybook/index.html",
+          "siteLogo": "https://edui123.com/res/logos/toollu.png"
+        },
+        {
+          "siteName": "纸由我",
+          "description": "自定义打印纸生成器",
+          "siteLink": "https://paperme.toolooz.com/",
+          "siteLogo": "https://r2.edui123.com/2025/04/zyw.webp"
+        },
+        {
+          "siteName": "儿童文学阅读",
+          "description": "小学生课外阅读书大全",
+          "siteLink": "https://www.ppzuowen.com/book/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "学笔画",
+          "description": "笔顺动画和练习",
+          "siteLink": "xuebihua/",
+          "siteLogo": "https://edui123.com/res/logos/xuebihua.png"
+        },
+        {
+          "siteName": "猜四字词语",
+          "description": "在线猜字，汉兜 Wordle",
+          "siteLink": "https://handle.antfu.me/",
+          "siteLogo": "https://r2.edui123.com/logo/handou.svg"
+        },
+        {
+          "siteName": "猜成语",
+          "description": "在线猜成语",
+          "siteLink": "chengyu/",
+          "siteLogo": "https://edui123.com/res/logos/chengyu-w.png"
+        },
+        {
+          "siteName": "古诗连词",
+          "description": "古诗连连看",
+          "siteLink": "https://poetrystrands.com/zh",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "字统网",
+          "description": "汉字源在线查询",
+          "siteLink": "https://zi.tools/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "汉典",
+          "description": "免费在线辞典",
+          "siteLink": "https://www.zdic.net/",
+          "siteLogo": "https://edui123.com/res/logos/zdic.png"
+        },
+        {
+          "siteName": "成语接龙机器人",
+          "description": "一次性生成一组成语接龙组合",
+          "siteLink": "https://www.xiaohui.com/chengyu/",
+          "siteLogo": "https://edui123.com/res/logos/chengyu.png"
+        },
+        {
+          "siteName": "深言达意",
+          "description": "根据简单的文字描述，推荐符合描述的词语",
+          "siteLink": "https://shenyandayi.com/",
+          "siteLogo": "https://r2.edui123.com/logo/sydy.webp"
+        },
+        {
+          "siteName": "九歌",
+          "description": "Ai诗歌创作，来自清华的人工智能",
+          "siteLink": "https://jiuge.thunlp.org/",
+          "siteLogo": "https://r2.edui123.com/2023/06/jiuge.png"
+        },
+        {
+          "siteName": "自动对对联",
+          "description": "用AI深度学自动对对联",
+          "siteLink": "https://ai.binwang.me/couplet/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "现代诗歌语料库",
+          "description": "五四至今的所有流派",
+          "siteLink": "https://www.chinese-poetry.org/",
+          "siteLogo": "https://r2.edui123.com/logo/poetry.ico"
+        },
+        {
+          "siteName": "搜韵网",
+          "description": "诗词狂热者创建的检索网站",
+          "siteLink": "https://sou-yun.cn/",
+          "siteLogo": "https://edui123.com/res/logos/souyun.png"
+        },
+        {
+          "siteName": "识典古籍",
+          "description": "检索和阅读古籍",
+          "siteLink": "https://www.shidianguji.com/",
+          "siteLogo": "https://r2.edui123.com/logo/sdgj.ico"
+        },
+        {
+          "siteName": "全球漢籍影像開放集成系統",
+          "description": "全球漢籍影像開放集成系統",
+          "siteLink": "https://guji.wenxianxue.cn/",
+          "siteLogo": "https://r2.edui123.com/logo/fwenxianxue.webp"
+        },
+        {
+          "siteName": "书格",
+          "description": "一个自由开放的在线古籍图书馆",
+          "siteLink": "https://new.shuge.org/",
+          "siteLogo": "https://edui123.com/res/logos/shuge.jpg"
+        },
+        {
+          "siteName": "‎读典籍",
+          "description": "句对齐文白对照读懂典籍",
+          "siteLink": "https://web.dudianji.com/",
+          "siteLogo": "https://r2.edui123.com/logo/dudianji.ico"
+        },
+        {
+          "siteName": "知识图谱",
+          "description": "古籍检索工具",
+          "siteLink": "https://cnkgraph.com/",
+          "siteLogo": "https://r2.edui123.com/logo/cnkgraph.webp"
+        },
+        {
+          "siteName": "汉语方言发音字典",
+          "description": "听一听不同地方的乡音吧",
+          "siteLink": "https://zh.voicedic.com/",
+          "siteLogo": "https://r2.edui123.com/logo/fanyufy.ico"
+        },
+        {
+          "siteName": "收录了全国多地的方言和民谣，可搜索查询预览，还内置游戏模式",
+          "description": "方言地图",
+          "siteLink": "https://dialect.quotemap.site/gallery",
+          "siteLogo": "https://r2.edui123.com/logo/fangyanditu.webp"
+        },
+        {
+          "siteName": "英语单词消消乐",
+          "description": "单词匹配网页小游戏，内置丰富的词库",
+          "siteLink": "https://englishxxl.cn/",
+          "siteLogo": ""
+        }
+      ]
+    },
+    {
+      "name": "数学思维",
+      "item": [
+        {
+          "siteName": "数字 1~10 描红练习",
+          "description": "2024新教材里1～10数字PDF",
+          "siteLink": "https://wwfi.lanzouj.com/ig3hU29b5x0b",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "口算题卡",
+          "description": "在线口算题卡生成",
+          "siteLink": "http://www.kebendashi.com/",
+          "siteLogo": "https://r2.edui123.com/logo/keben.ico"
+        },
+        {
+          "siteName": "计算器",
+          "description": "网页版计算器",
+          "siteLink": "calculator/",
+          "siteLogo": "https://edui123.com/res/logos/calculator.png"
+        },
+        {
+          "siteName": "数独酷",
+          "description": "界面精美、功能全面、开箱即玩的在线数独游戏。",
+          "siteLink": "https://sudoku.sinqi.tools/zh",
+          "siteLogo": "https://r2.edui123.com/logo/sudoku.png.webp"
+        },
+        {
+          "siteName": "数独",
+          "description": "在线数独练习",
+          "siteLink": "https://sudoku.com/zh",
+          "siteLogo": "https://edui123.com/res/logos/shudu.jpg"
+        },
+        {
+          "siteName": "扫雷",
+          "description": "扫雷 Win98 复古版",
+          "siteLink": "https://ohminesweeper.online/",
+          "siteLogo": "https://r2.edui123.com/logo/saolei.webp"
+        },
+        {
+          "siteName": "扫雷Online",
+          "description": "多种模式、专业教程的扫雷",
+          "siteLink": "https://minesweeper.online/cn/",
+          "siteLogo": "https://r2.edui123.com/logo/minesweeper.webp"
+        },
+        {
+          "siteName": "尺规作图",
+          "description": "在线玩欧式几何的乐趣",
+          "siteLink": "https://www.euclidea.xyz/en/game/packs",
+          "siteLogo": "https://r2.edui123.com/logo/chigui.webp"
+        },
+        {
+          "siteName": "Geogebar 数学画板",
+          "description": "在线计算画几何",
+          "siteLink": "https://www.geogebra.org/calculator",
+          "siteLogo": "https://r2.edui123.com/logo/geogebra.webp"
+        },
+        {
+          "siteName": "Desmos 数学画板",
+          "description": "在线计算、画几何",
+          "siteLink": "https://www.desmos.com/geometry-beta?lang=zh-CN",
+          "siteLogo": "https://r2.edui123.com/logo/desmos.ico"
+        },
+        {
+          "siteName": "微软数学求解器",
+          "description": "微软推出的在线数学求解器",
+          "siteLink": "https://mathsolver.microsoft.com/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "看见统计",
+          "description": "通过可视化的方式来学习统计学",
+          "siteLink": "https://seeing-theory.brown.edu/cn.html",
+          "siteLogo": "https://r2.edui123.com/logo/mathsolver.webp"
+        },
+        {
+          "siteName": "分形花园",
+          "description": "数学分形图",
+          "siteLink": "https://www.fractal.garden/",
+          "siteLogo": "https://r2.edui123.com/logo/fractal.webp"
+        },
+        {
+          "siteName": "七巧板",
+          "description": "在线游玩七巧板益智小游戏",
+          "siteLink": "https://blocks.ovh/",
+          "siteLogo": "https://r2.edui123.com/logo/blocks.webp"
+        },
+        {
+          "siteName": "猜猜我是几",
+          "description": "随机生成一个1到100之间的数。看你能否在更短的时间内猜出它。",
+          "siteLink": "caishu/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "画圆圈",
+          "description": "看谁能画个 100% 的圆",
+          "siteLink": "yuan/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "手绘一个圆",
+          "description": "手绘一个圆，创建属于你的完美无限值： π ！",
+          "siteLink": "pi/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "汉诺塔",
+          "description": "在线互动及自动演示",
+          "siteLink": "hnt/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "在线迷宫",
+          "description": "随机生成在线平面迷宫",
+          "siteLink": "https://maze.toys/",
+          "siteLogo": "https://r2.edui123.com/logo/maze.webp"
+        }
+      ]
+    },
+    {
+      "name": "信息科技",
+      "item": [
+        {
+          "siteName": "哪吒打字2025",
+          "description": "专业的在线打字练习平台",
+          "siteLink": "https://www.nezhadazi.com/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "打字鸭",
+          "description": "专业的在线打字练习平台",
+          "siteLink": "https://daziya.com/courses/",
+          "siteLogo": "https://r2.edui123.com/2025/04/dzy.webp"
+        },
+        {
+          "siteName": "习字丛林",
+          "description": "指法输入中文打字俱乐部",
+          "siteLink": "https://www.edclub.com/zh/library/%E4%B9%A0%E5%AD%97%E4%B8%9B%E6%9E%97",
+          "siteLogo": "https://r2.edui123.com/logo/edclub.webp"
+        },
+        {
+          "siteName": "MakerWorld 免费打印模型",
+          "description": "免费 3D 打印模型",
+          "siteLink": "https://makerworld.com/zh",
+          "siteLogo": "https://r2.edui123.com/logo/makerworld.webp"
+        },
+        {
+          "siteName": "科普中国网",
+          "description": "让科技知识在网上和生活中流行",
+          "siteLink": "https://www.kepuchina.cn/",
+          "siteLogo": "https://edui123.com/res/logos/kepu.png"
+        },
+        {
+          "siteName": "中国数字科技馆",
+          "description": "国家级公益性科普服务平台",
+          "siteLink": "https://www.cdstm.cn/",
+          "siteLogo": "https://edui123.com/res/logos/zgszkjg.png"
+        },
+        {
+          "siteName": "重现化学",
+          "description": "用视频捕捉化学反应中的缤纷色彩和微妙细节",
+          "siteLink": "https://www.envisioningchemistry.cn/",
+          "siteLogo": "https://r2.edui123.com/logo/cxhx.webp"
+        },
+        {
+          "siteName": "元素周期表Pro",
+          "description": "高颜值化学必备小工具",
+          "siteLink": "https://pt.ziziyi.com/",
+          "siteLogo": "https://r2.edui123.com/logo/ptysb.webp"
+        },
+        {
+          "siteName": "世界地震地图",
+          "description": "标识出了1980年后大于5.2级的地震",
+          "siteLink": "https://seismic-explorer.concord.org/",
+          "siteLogo": "https://r2.edui123.com/logo/sjdzdt.webp"
+        },
+        {
+          "siteName": "3D地球模型",
+          "description": "在线地球模型",
+          "siteLink": "https://3d-app.yunser.com/earth",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "我们省在哪里",
+          "description": "在地图中点击对应的省份",
+          "siteLink": "https://www.geoguessr.com/seterra/zh/vgp/3380",
+          "siteLogo": "https://r2.edui123.com/logo/geoguessr.webp"
+        },
+        {
+          "siteName": "月球地图",
+          "description": "嫦娥二号发布的全月影像图制作",
+          "siteLink": "https://ce2.greensea.org/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "唤醒食物",
+          "description": "食物营养成分与营养工具",
+          "siteLink": "https://www.foodwake.com/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "天空有多高",
+          "description": "用网页滚动形式展示了从地球到宇宙深空的距离",
+          "siteLink": "http://www.secaibi.com/howbigisspace/",
+          "siteLogo": "https://edui123.com/res/logos/tiankong.png"
+        },
+        {
+          "siteName": "Zoom Earth 天气",
+          "description": "直观查看全球天气状况的网站",
+          "siteLink": "https://earth.nullschool.net/zh-cn/",
+          "siteLogo": "https://r2.edui123.com/logo/nullschool.ico"
+        },
+        {
+          "siteName": "Earth 地球",
+          "description": "风、气象、海洋状况的全球气候地图",
+          "siteLink": "https://earth.nullschool.net/zh-cn/",
+          "siteLogo": "https://r2.edui123.com/logo/nullschool.ico"
+        },
+        {
+          "siteName": "我们省在哪里",
+          "description": "一个全国省份识记的小测验网站。根据随机显示的省份名，点击地图中对应位置。",
+          "siteLink": "https://edui123.com/shengfen/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "生物 3D 模型",
+          "description": "2000多种生物的 3D 模型。",
+          "siteLink": "https://sketchfab.com/ffishAsia-and-floraZia",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "中国人口实时统计",
+          "description": "实时动态显示当前中国人口",
+          "siteLink": "https://countrymeters.info/cn/China",
+          "siteLogo": "https://r2.edui123.com/logo/countrymeters.webp"
+        },
+        {
+          "siteName": "Starlink 卫星覆盖图",
+          "description": "实时显示 Starlink 卫星的位置，目前有4000多颗",
+          "siteLink": "https://satellitemap.space/",
+          "siteLogo": "https://r2.edui123.com/logo/starlink.webp"
+        }
+      ]
+    },
+    {
+      "name": "艺术历史",
+      "item": [
+        {
+          "siteName": "大唐营造",
+          "description": "唐代建筑线上特展",
+          "siteLink": "https://news.cgtn.com/event/2025/tang-architecture/index.html#/building-design",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "故宫博物院藏品",
+          "description": "故宫开放186万藏品的数据库",
+          "siteLink": "https://zm-digicol.dpm.org.cn/",
+          "siteLogo": "https://r2.edui123.com/logo/pano.webp"
+        },
+        {
+          "siteName": "全景故宫",
+          "description": "在线浏览全景3D故宫",
+          "siteLink": "https://pano.dpm.org.cn/",
+          "siteLogo": "https://r2.edui123.com/logo/pano.webp"
+        },
+        {
+          "siteName": "数字敦煌",
+          "description": "敦煌研究院出品",
+          "siteLink": "https://www.e-dunhuang.com/",
+          "siteLogo": "https://r2.edui123.com/logo/dunhuang.webp"
+        },
+        {
+          "siteName": "无水印世界名画",
+          "description": "超10万张无水印超高清世界名画免费下",
+          "siteLink": "https://www.nbfox.com/topics/world-famous-paintings/",
+          "siteLogo": "https://r2.edui123.com/logo/nbfox.webp"
+        },
+        {
+          "siteName": "皮影数字博物馆",
+          "description": "中国美术学院出品",
+          "siteLink": "http://shadow.caa.edu.cn/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "走进 3D 吉萨大金字塔",
+          "description": "用鼠标导航，一路在金字塔内部漫游",
+          "siteLink": "https://giza.mused.org/zh-hans/guided/335/da-jin-zi-ta-nei-bu",
+          "siteLogo": "https://r2.edui123.com/logo/mused.webp"
+        },
+        {
+          "siteName": "陕西博物馆实景浏览",
+          "description": "线上参观陕西博物馆，360度展示",
+          "siteLink": "https://720yun.com/vr/3e22dasfmlw",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "卢浮宫建筑群",
+          "description": "在线浏览卢浮宫",
+          "siteLink": "https://www.louvre.fr/zh-hans/tansuofaxian/lufugongjianzhuqun",
+          "siteLogo": "https://r2.edui123.com/logo/louvre.webp"
+        },
+        {
+          "siteName": "千亿像素看中国",
+          "description": "世界之美, 记录细节！",
+          "siteLink": "http://www.bigpixel.cn/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "天空之城",
+          "description": "全球航拍爱好者和专业摄影师的作品社区",
+          "siteLink": "https://www.skypixel.com/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "指尖上",
+          "description": "海量全面精美的VR全景旅游景点介绍",
+          "siteLink": "https://www.zhijianshang.com/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "云彩图片集",
+          "description": "全方位、多角度欣赏云彩",
+          "siteLink": "https://www.ianfisherart.com/gallery/painting",
+          "siteLogo": "https://r2.edui123.com/logo/ianfisherart.webp"
+        },
+        {
+          "siteName": "人物志",
+          "description": "权威的历史人物传记网站",
+          "siteLink": "https://renwuzhi.wiki/",
+          "siteLogo": "https://r2.edui123.com/logo/renwuzhi.ico"
+        },
+        {
+          "siteName": "历史气温数据查询",
+          "description": "提供全球城市历史气象数据、温度趋势分析和气温统计信息",
+          "siteLink": "https://historicaltemperature.org/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "全历史",
+          "description": "以AI知识图谱为核心引擎，展现历史内容",
+          "siteLink": "https://www.allhistory.com/",
+          "siteLogo": "https://edui123.com/res/logos/allhistory.png"
+        },
+        {
+          "siteName": "历朝代视频讲解",
+          "description": "点击具体的朝代，就能观看精选的讲解视频",
+          "siteLink": "https://historyline.19921014.xyz/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "中国家谱知识服务平台",
+          "description": "上海图书馆旗下家谱查询平台",
+          "siteLink": "https://jiapu.library.sh.cn/",
+          "siteLogo": ""
+        }
+      ]
+    },
+    {
+      "name": "综合百科",
+      "item": [
+        {
+          "siteName": "二十四节气",
+          "description": "当年节气查询",
+          "siteLink": "https://jieqi.51240.com/",
+          "siteLogo": "https://edui123.com/res/logos/jieqi.png"
+        },
+        {
+          "siteName": "世界各国国歌、国旗和国徽",
+          "description": "收录205个国家和地区的数据",
+          "siteLink": "https://guo.ge/",
+          "siteLogo": "https://r2.edui123.com/logo/guoge.webp"
+        },
+        {
+          "siteName": "中国铁路地图",
+          "description": "查看全国铁路的路线图",
+          "siteLink": "http://cnrail.geogv.org/zhcn/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "中国城市地铁可视化",
+          "description": "展示中国部分城市地铁线路的可视化应用",
+          "siteLink": "https://subway.cuvii.dev/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "折纸俱乐部",
+          "description": "看动画，学折纸艺术",
+          "siteLink": "http://cn.origami-club.com/",
+          "siteLogo": "https://r2.edui123.com/logo/origami-club.ico"
+        },
+        {
+          "siteName": "爱折纸网",
+          "description": "儿童折纸大全，分享手工折纸的乐趣",
+          "siteLink": "https://www.aizhezhi.com/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "纸飞机",
+          "description": "汇集了几十种纸飞机的折法，从简单到复杂，都有详细的步骤图",
+          "siteLink": "https://foldnfly.com/#/1-1-1-1-1-1-1-1-2",
+          "siteLogo": "https://edui123.com/res/logos/zfj.png"
+        }
+      ]
+    },
+    {
+      "name": "趣味互动",
+      "item": [
+        {
+          "siteName": "光学玩具",
+          "description": "视觉错觉 & 大脑扭曲",
+          "siteLink": "cuojue/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "丝绸（Silk）",
+          "description": "酷炫光影对称作图",
+          "siteLink": "silk/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "投胎模拟器",
+          "description": "根据中国公布的最新出生人口数据，计算出生在某地区的可能性。",
+          "siteLink": "https://toutai.cc/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "虚拟泡泡膜",
+          "description": "在线捏泡泡膜，听个响",
+          "siteLink": "nie/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "WIN画板",
+          "description": "经典怀旧 Windows 系统自带画板工具",
+          "siteLink": "https://jspaint.app/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "像素画",
+          "description": "优雅的像素画工具",
+          "siteLink": "pixxel/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "自由钢琴",
+          "description": "最美在线钢琴应用",
+          "siteLink": "https://www.autopiano.cn/",
+          "siteLogo": "https://edui123.com/res/logos/piano.jpg"
+        },
+        {
+          "siteName": "架子鼓",
+          "description": "敲打出你自己的旋律",
+          "siteLink": "http://guozhivip.com/jzg/",
+          "siteLogo": "https://edui123.com/res/logos/jzg.png"
+        },
+        {
+          "siteName": "智能简笔画",
+          "description": "神经网络能学会辨识涂鸦",
+          "siteLink": "https://www.autodraw.com/",
+          "siteLogo": "https://edui123.com/res/logos/autodraw.png"
+        },
+        {
+          "siteName": "快速涂鸦",
+          "description": "在线AI识别简笔画工具",
+          "siteLink": "https://quickdraw.withgoogle.com/",
+          "siteLogo": "https://edui123.com/res/logos/autodraw.png"
+        },
+        {
+          "siteName": "涂鸦扩散",
+          "description": "AI 把你的涂鸦变成精美的图像",
+          "siteLink": "https://scribblediffusion.com/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "3D魔方还原",
+          "description": "在线3D魔方还原",
+          "siteLink": "cube/",
+          "siteLogo": "https://edui123.com/res/logos/cube1.png"
+        },
+        {
+          "siteName": "扫清黑洞",
+          "description": "排除未知块背后的黑洞",
+          "siteLink": "https://proxx.app/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "井字棋",
+          "description": "会飞的井字棋",
+          "siteLink": "jing/",
+          "siteLogo": "https://edui123.com/res/logos/jingziqi.png"
+        },
+        {
+          "siteName": "黑白棋",
+          "description": "经典自制黑白棋",
+          "siteLink": "hbq/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "在线国际象棋",
+          "description": "免费、开源、没有广告、支持多语言的在线国际象棋游戏",
+          "siteLink": "https://lichess.org/",
+          "siteLogo": "https://edui123.com/res/logos/lichess.png"
+        },
+        {
+          "siteName": "连线 Play Lines",
+          "description": "把相同颜色的点都连接起来",
+          "siteLink": "https://lines.frvr.com/",
+          "siteLogo": "https://edui123.com/res/logos/lianxian.jpg"
+        },
+        {
+          "siteName": "俄罗斯方块",
+          "description": "在线版",
+          "siteLink": "tetris/",
+          "siteLogo": "https://edui123.com/res/logos/tetris.jpg"
+        },
+        {
+          "siteName": "贪吃蛇",
+          "description": "在线版",
+          "siteLink": "https://playsnake.org/",
+          "siteLogo": "https://edui123.com/res/logos/tanchishe.jpg"
+        },
+        {
+          "siteName": "Euclidea3 解法",
+          "description": "对应 Apple app store 里的 Euclidea3 游戏",
+          "siteLink": "euclidea/",
+          "siteLogo": "https://fastly.jsdelivr.net/gh/lmm214/Euclidea/v1/stylesheets/favicon.png"
+        },
+        {
+          "siteName": "在线养鱼",
+          "description": "可以投递饲料，吸引金鱼",
+          "siteLink": "https://goldfishies.com/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "萌猫弹琴",
+          "description": "",
+          "siteLink": "http://tool.mkblog.cn/bongocat/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "全球海底光缆",
+          "description": "互动式的地球，上面有全世界海底光缆",
+          "siteLink": "https://he.net/3d-map/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "波斯波利斯",
+          "description": "波斯波利斯是古代波斯帝国的首都",
+          "siteLink": "https://persepolis.getty.edu/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "中国空间站漫游",
+          "description": "第一视觉全景虚拟漫游太空站",
+          "siteLink": "https://roam.cdstm.cn/roam/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "城镇叠叠乐",
+          "description": "自由度极高的古城镇建造游戏",
+          "siteLink": "https://oskarstalberg.com/Townscaper/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "3D 俄罗斯方块",
+          "description": "在线挑战 3D 俄罗斯方块",
+          "siteLink": "https://project.threejs-tetris-react.rylan.cn/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "堆沙子游戏",
+          "description": "堆个沙子也是艺术家",
+          "siteLink": "https://thisissand.com/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "对称绘图",
+          "description": "自动进行对称绘图，发光线条非常科幻酷炫",
+          "siteLink": "http://weavesilk.com/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "Poki",
+          "description": "丰富的免费在线游戏，从单人休闲到多人合作",
+          "siteLink": "https://poki.com/zh",
+          "siteLogo": ""
+        }
+      ]
+    },
+    {
+      "name": "课堂管理",
+      "item": [
+        {
+          "siteName": "Drawnix 白板工具",
+          "description": "支持随便画画、画脑图、工作流程图",
+          "siteLink": "https://drawnix.com/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "白板1.0",
+          "description": "极简在线白板",
+          "siteLink": "bb/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "文件传输",
+          "description": "微信文件传输助手，手机电脑轻松互传文件。",
+          "siteLink": "https://filehelper.weixin.qq.com/",
+          "siteLogo": "https://edui123.com/res/logos/wx.png"
+        },
+        {
+          "siteName": "分秒计时器",
+          "description": "极简分秒计时器",
+          "siteLink": "time/",
+          "siteLogo": "https://edui123.com/res/logos/time.png"
+        },
+        {
+          "siteName": "每月重要节日",
+          "description": "每月重要节日",
+          "siteLink": "jieri/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "舒尔特方格",
+          "description": "随时随地打开，开启专注力训练",
+          "siteLink": "schulte/",
+          "siteLogo": "https://edui123.com/res/logos/schulte.png"
+        },
+        {
+          "siteName": "贾斯纳的猫",
+          "description": "适合3+岁的孩子发展逻辑语言技能",
+          "siteLink": "cat/",
+          "siteLogo": ""
+        }
+      ]
+    },
+    {
+      "name": "综合资源",
+      "item": [
+        {
+          "siteName": "国家智慧教育平台",
+          "description": "微课、教材一应俱全",
+          "siteLink": "https://www.zxx.edu.cn",
+          "siteLogo": "https://edui123.com/res/logos/zxxedu.png"
+        },
+        {
+          "siteName": "人教社中小学电子教材",
+          "description": "人教社中小学电子教材",
+          "siteLink": "https://jc.pep.com.cn/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "吾课网",
+          "description": "课件下载",
+          "siteLink": "https://www.wookey.cn/kjfl",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "语文课标2022",
+          "description": "2022年语文课程标准",
+          "siteLink": "https://edui123.com/ywkb/",
+          "siteLogo": "https://edui123.com/res/favicon.png"
+        },
+        {
+          "siteName": "数学课标2022",
+          "description": "2022年数学课程标准",
+          "siteLink": "https://edui123.com/sxkb/",
+          "siteLogo": "https://edui123.com/res/favicon.png"
+        },
+        {
+          "siteName": "英语课标2022",
+          "description": "2022年英语课程标准",
+          "siteLink": "https://edui123.com/yykb/",
+          "siteLogo": "https://edui123.com/res/favicon.png"
+        },
+        {
+          "siteName": "信息课标2022",
+          "description": "2022年信息技术课程标准",
+          "siteLink": "https://edui123.com/xxkb/",
+          "siteLogo": "https://edui123.com/res/favicon.png"
+        },
+        {
+          "siteName": "小学语文教学助手",
+          "description": "电子教材、课文朗读、生字视频等",
+          "siteLink": "https://edui123.com/ebook/xxyw/",
+          "siteLogo": "https://edui123.com/res/jiaocai.png"
+        },
+        {
+          "siteName": "小学数学教学助手",
+          "description": "电子教材、单元目标等。",
+          "siteLink": "https://edui123.com/ebook/xxsx/",
+          "siteLogo": "https://edui123.com/res/jiaocai.png"
+        },
+        {
+          "siteName": "浙江省学科要求（18门）",
+          "description": "浙江省义务教育阶段学科教学基本要求（2021版）",
+          "siteLink": "https://edui123.com/zjyq/",
+          "siteLogo": "https://edui123.com/res/jiaocai.png"
+        }
+      ]
+    },
+    {
+      "name": "移动在线",
+      "item": [
+        {
+          "siteName": "微课进行时",
+          "description": "微课制作相关软件和技术，传播微课制作理念。",
+          "siteLink": "",
+          "siteLogo": "https://edui123.com/res/logos/wkjxs2015.jpg",
+          "siteImage": ""
+        },
+        {
+          "siteName": "数字学习工具",
+          "description": "各学科优秀的数字化学习工具。",
+          "siteLink": "",
+          "siteLogo": "https://edui123.com/res/logos/elearningtools.jpg",
+          "siteImage": ""
+        },
+        {
+          "siteName": "吖吖识字",
+          "description": "一款简洁又好用，针对1-3岁小朋友的识字卡片小程序。",
+          "siteLink": "",
+          "siteLogo": "https://edui123.com/res/logos/yysz.jpg",
+          "siteImage": ""
+        },
+        {
+          "siteName": "数独之光",
+          "description": "数独小程序",
+          "siteLink": "",
+          "siteLogo": "https://edui123.com/res/logos/sdzg.png",
+          "siteImage": ""
+        },
+        {
+          "siteName": "DeepL ｜ 人工智能翻译网站",
+          "description": "准确度极高的人工智能翻译网站",
+          "siteLink": "https://www.deepl.com/translator",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "周报生成器",
+          "description": "简单描述工作内容帮你生成完整周报",
+          "siteLink": "https://weeklyreport.avemaria.fun/zh",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "Teach Anything",
+          "description": "AI 教你任何事",
+          "siteLink": "https://www.teach-anything.com/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "乐清小学数学",
+          "description": "微信公众号，学历案专辑",
+          "siteLink": "https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzA3NDM2MzgzOQ==\\u0026action=getalbum\\u0026album_id=2437227017952935937",
+          "siteLogo": ""
+        }
+      ]
+    },
+    {
+      "name": "线上课程",
+      "item": [
+        {
+          "siteName": "三维地图看世界",
+          "description": "B站:用三维地图，看美丽的蓝色星球！",
+          "siteLink": "https://space.bilibili.com/442603088/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "跟着书本去旅行",
+          "description": "以课本或经典名著为线索，在读万卷书的同时行万里路",
+          "siteLink": "https://tv.cctv.com/lm/gzsbqlx/",
+          "siteLogo": "https://edui123.com/res/logos/gzsbqlx.jpg"
+        },
+        {
+          "siteName": "万物30秒",
+          "description": "简单、粗暴、秒懂！",
+          "siteLink": "https://space.bilibili.com/357193460/video",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "星球研究所",
+          "description": "B站:解构世间万物，探索极致世界。《这里是中国》作者。",
+          "siteLink": "https://space.bilibili.com/326427334",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "8KRAW",
+          "description": "心里有梦，眼里有光，我们是摄影师",
+          "siteLink": "https://space.bilibili.com/21151219",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "《中科院科学公开课》",
+          "description": "来自中科院物理所",
+          "siteLink": "https://www.bilibili.com/video/BV13i4y1y7Q7/",
+          "siteLogo": "https://edui123.com/res/logos/bilibili.jpg"
+        },
+        {
+          "siteName": "《被数学选中的人》",
+          "description": "介绍数学作为最基础学科对于人类文明进程的意义",
+          "siteLink": "https://tv.cctv.com/2021/10/22/VIDA4gN1WkoTE5ffXVTFWVhN211022.shtml",
+          "siteLogo": "https://edui123.com/res/logos/bsxxzdr.jpg"
+        },
+        {
+          "siteName": "《历史那些事》",
+          "description": "一部“实验性”的历史文化纪录片",
+          "siteLink": "https://open.163.com/newview/movie/courseintro?newurl=MEK088GG1",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "TED精选演讲",
+          "description": "TED精选演讲视频",
+          "siteLink": "https://space.bilibili.com/405054588/video",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "一席",
+          "description": "中国TED演讲",
+          "siteLink": "https://yixi.tv/",
+          "siteLogo": "https://edui123.com/res/logos/yixi1.png"
+        },
+        {
+          "siteName": "TED演讲",
+          "description": "technology, entertainment, design",
+          "siteLink": "https://www.ted.com/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "译学馆",
+          "description": "分享国外有价值的学习资源",
+          "siteLink": "https://www.yxgapp.com/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "甬上云校",
+          "description": "集各大区县优质微课",
+          "siteLink": "https://live.nbedumall.com/nbedu/schoolIndex/2677",
+          "siteLogo": "https://edui123.com/res/logos/nbedu.png"
+        },
+        {
+          "siteName": "希沃学院",
+          "description": "教师专属信息化教学技能提升平台",
+          "siteLink": "https://study.seewoedu.cn/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "北京明远教育书院",
+          "description": "好课燎原",
+          "siteLink": "https://study.seewoedu.cn/zone/c09329acd1ef49048841690cf82ff9c8",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "天天公开课",
+          "description": "浙江教研网出品",
+          "siteLink": "http://ttgkk.zjjys.org/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "可汗学院",
+          "description": "翻转学习的创立者，大量优质微课和在线练习",
+          "siteLink": "https://zh.khanacademy.org/",
+          "siteLogo": "https://edui123.com/res/logos/khan.png"
+        },
+        {
+          "siteName": "ScratchCN 中国爱好者社区",
+          "description": "Scratch 第三方中文本地版本，访问保存速度大大提升。",
+          "siteLink": "https://www.scratch-cn.cn/",
+          "siteLogo": "https://edui123.com/res/logos/scratch.png"
+        },
+        {
+          "siteName": "计算机科学速成课",
+          "description": "共40集从“早期的计算”直到“奇点天网计算的未来”",
+          "siteLink": "https://www.bilibili.com/video/av21376839/",
+          "siteLogo": "https://edui123.com/res/logos/bilibili.jpg"
+        },
+        {
+          "siteName": "学音乐",
+          "description": "循序渐进的了解音乐知识，还可以自己创作",
+          "siteLink": "https://learningmusic.ableton.com/zh-Hans/",
+          "siteLogo": "https://edui123.com/res/logos/xyy.jpg"
+        },
+        {
+          "siteName": "国际乐谱库",
+          "description": "收集全世界公开领域的乐谱",
+          "siteLink": "https://imslp.org/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "网易公开课",
+          "description": "国内外名校公开课，涉及广泛的学科，名校老师认真讲解深度剖析",
+          "siteLink": "https://open.163.com/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "国家语言资源服务平台",
+          "description": "能下载全套方正字体",
+          "siteLink": "http://fw.ywky.edu.cn/#/service",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "RegexLearn",
+          "description": "游戏化思路学习正则",
+          "siteLink": "https://regexlearn.com/zh-cn",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "五子棋教学站",
+          "description": "一个五子棋学习资料站",
+          "siteLink": "https://ku10.com/",
+          "siteLogo": ""
+        }
+      ]
+    },
+    {
+      "name": "文字编辑",
+      "item": [
+        {
+          "siteName": "提词器",
+          "description": "在线提词器",
+          "siteLink": "https://cn.teleprompter-online.com",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "汉字转拼音",
+          "description": "对多音字有更好的支持",
+          "siteLink": "https://quanxin.org/hanzi-to-pinyin",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "评语生成",
+          "description": "多维度生成学生期末评语",
+          "siteLink": "https://class.acagrid.com/pc/comment",
+          "siteLogo": "https://edui123.com/res/logos/class.png"
+        },
+        {
+          "siteName": "文本去重工具",
+          "description": "找出多行文本中有重复的那些行",
+          "siteLink": "https://www.dute.org/text-remove-duplicates/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "澳声通拼音编辑器",
+          "description": "免费免安装，在线选音工具",
+          "siteLink": "https://toneoz.com/imez/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "PearOCR文字识别",
+          "description": "本地运算的文字识别，完全免费",
+          "siteLink": "https://pearocr.com/",
+          "siteLogo": "https://edui123.com/res/logos/pearocr.png"
+        },
+        {
+          "siteName": "白描",
+          "description": "高准确度的文字识别、表格识别转Excel",
+          "siteLink": "https://web.baimiaoapp.com/",
+          "siteLogo": "https://edui123.com/res/logos/baimiao.jpg"
+        },
+        {
+          "siteName": "图片在线翻译器",
+          "description": "将图片上的文本内容进行识别并翻译",
+          "siteLink": "https://translate.yandex.com/ocr",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "二维码识别",
+          "description": "PC在线识别二维码",
+          "siteLink": "https://toolight.cn/img/qrcode",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "TTSMaker 文本转语音",
+          "description": "免费的文本转语音工具",
+          "siteLink": "https://ttsmaker.com/zh-cn",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "Fish Audio 文本转语音",
+          "description": "没有AI腔的AI文本转语音",
+          "siteLink": "https://fish.audio/zh-CN/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "爱校对",
+          "description": "由清华大学出品的文字校对、纠错、错别字检查工具",
+          "siteLink": "https://www.ijiaodui.com/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "秘塔写作猫",
+          "description": "AI校对文档、全文翻译、智能排版。",
+          "siteLink": "https://xiezuocat.com/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "秀米",
+          "description": "微信公众号编辑必备",
+          "siteLink": "https://xiumi.us/user/invitation/1wYsH-8vtHX",
+          "siteLogo": "https://edui123.com/res/logos/xiumi.png"
+        },
+        {
+          "siteName": "文案狗",
+          "description": "给文案来点灵感！",
+          "siteLink": "http://www.wenangou.com/",
+          "siteLogo": "https://edui123.com/res/logos/wenan.png"
+        },
+        {
+          "siteName": "微词云",
+          "description": "非常实用简单的在线词云生成器",
+          "siteLink": "https://www.weiciyun.com/",
+          "siteLogo": "https://edui123.com/res/logos/wcy.png"
+        },
+        {
+          "siteName": "词云统计",
+          "description": "无广告、简单词云统计",
+          "siteLink": "http://cloud.niucodata.com/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "图之典",
+          "description": "制作和维护的数据可视化知识分享站点",
+          "siteLink": "http://www.tuzhidian.com/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "美寄词云",
+          "description": "文字云、照片墙在线生成器",
+          "siteLink": "https://www.moage.cn/",
+          "siteLogo": "https://edui123.com/res/logos/meiji.png"
+        },
+        {
+          "siteName": "字体家",
+          "description": "各种字体的高速免费下载",
+          "siteLink": "https://www.zitijia.com/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "字体搬运工",
+          "description": "免费商用字体下载",
+          "siteLink": "https://font.sucai999.com/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "字体天下",
+          "description": "各种字体的高速免费下载",
+          "siteLink": "http://www.fonts.net.cn/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "免费字体",
+          "description": "一个专门收集整理“免费商用字体",
+          "siteLink": "https://www.100font.com/",
+          "siteLogo": "https://edui123.com/res/logos/sicangziti.jpg"
+        },
+        {
+          "siteName": "论文狗",
+          "description": "论文狗免费论文查重系统",
+          "siteLink": "https://www.lunwengo.net/",
+          "siteLogo": ""
+        }
+      ]
+    },
+    {
+      "name": "图片处理",
+      "item": [
+        {
+          "siteName": "简单图片拼接",
+          "description": "极简本地图片拼接工具",
+          "siteLink": "pj/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "免费在线拼图工具",
+          "description": "一个免费全面的在线拼图工具",
+          "siteLink": "https://img.ops-coffee.cn/zh/app/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "3D图标",
+          "description": "可爱卡通 3D 图标免费下载",
+          "siteLink": "https://www.thiings.co/things",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "艺术二维码生成器",
+          "description": "参数化二维码生成器",
+          "siteLink": "https://qrbtf.com/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "佐糖",
+          "description": "免费在线AI抠图、去水印、修复老照片",
+          "siteLink": "https://picwish.cn/",
+          "siteLogo": "https://edui123.com/res/logos/zuotang.jpg"
+        },
+        {
+          "siteName": "去去去",
+          "description": "一键涂抹，无痕去除水印、杂物",
+          "siteLink": "https://quququ.cn/",
+          "siteLogo": "https://r2.edui123.com/logo/quququ.webp"
+        },
+        {
+          "siteName": "hama",
+          "description": "基于人工智能的图像编辑服务，专门用于删除图像中的物体",
+          "siteLink": "https://www.hama.app/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "删除图片元素",
+          "description": "几秒钟删除图片中你不需要的东西",
+          "siteLink": "https://www.magiceraser.io",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "Yandex 翻译",
+          "description": "上传图片直接翻译",
+          "siteLink": "https://translate.yandex.com/ocr",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "PhotoFunia",
+          "description": "雪地写字效果、百老汇广告牌效果",
+          "siteLink": "https://photofunia.com/cn/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "改图鸭",
+          "description": "各种图片处理",
+          "siteLink": "https://www.gaituya.com/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "改图宝",
+          "description": "各种图片处理，制作印章等",
+          "siteLink": "https://www.gaitubao.com/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "打码",
+          "description": "在线图片打马赛克工具",
+          "siteLink": "https://redacted.app/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "图片放大",
+          "description": "AI人工智能图片放大",
+          "siteLink": "https://bigjpg.com/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "图片放大2",
+          "description": "Smart PNG / JPG Image Upscaler",
+          "siteLink": "https://imgupscaler.com/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "http://Vectorizer.AI",
+          "description": "JPEG 和 PNG 位图转换为 SVG 矢量图",
+          "siteLink": "https://vectorizer.ai/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "remove.bg",
+          "description": "图片背景消除，快速AI自动抠图！",
+          "siteLink": "https://www.remove.bg/zh",
+          "siteLogo": "https://edui123.com/res/logos/remove.png"
+        },
+        {
+          "siteName": "稿定抠图",
+          "description": "在线删除图片背景",
+          "siteLink": "https://koutu.gaoding.com/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "图片压缩工具",
+          "description": "效果极佳的本地图片压缩工具",
+          "siteLink": "https://tool.tanpok.com",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "微图",
+          "description": "极速图片压缩工具。",
+          "siteLink": "https://devtool.tech/tiny-image",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "最优图像优化",
+          "description": "支持在线批量压缩图片",
+          "siteLink": "https://zh.recompressor.com/",
+          "siteLogo": "https://edui123.com/res/logos/recompressor.jpeg"
+        },
+        {
+          "siteName": "TinyPNG",
+          "description": "压缩PNG图片的同时保留透明度。",
+          "siteLink": "https://tinify.cn/",
+          "siteLogo": "https://edui123.com/res/logos/tinify.jpg"
+        },
+        {
+          "siteName": "条形码在线生成",
+          "description": "支持批量生成条形码",
+          "siteLink": "https://www.67tool.com/work/barcode",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "大众制图",
+          "description": "免费标注、分段设色、流向地图",
+          "siteLink": "https://g.dituhui.com/new/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "中国地图矢量图",
+          "description": "阿里云数据可视化平台",
+          "siteLink": "https://datav.aliyun.com/portal/school/atlas/area_selector",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "手绘定格动画",
+          "description": "把手绘图画转成 gif 定格动画",
+          "siteLink": "https://www.eatmy.art/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "封面提取",
+          "description": "微信公众号、B站视频封面提取",
+          "siteLink": "https://cover.h5551.com/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "朋友圈转发截图生成工具",
+          "description": "",
+          "siteLink": "https://akarin.dev/WechatMomentScreenshot/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "网格背景制作",
+          "description": "快速制作点、线、正方形、横线、六边形背景",
+          "siteLink": "wangge/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "地图PixelMap",
+          "description": "一个在线像素地图生成网站",
+          "siteLink": "https://pixelmap.amcharts.com/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "创客贴",
+          "description": "快速制作海报公众图",
+          "siteLink": "https://www.chuangkit.com/",
+          "siteLogo": "https://edui123.com/res/logos/chuangkit.png"
+        },
+        {
+          "siteName": "稿定设计",
+          "description": "做图做视频必备，在线设计神器",
+          "siteLink": "https://www.gaoding.com/",
+          "siteLogo": "https://edui123.com/res/logos/gaoding.png"
+        },
+        {
+          "siteName": "在线PS",
+          "description": "中文版本，免费在线PS",
+          "siteLink": "https://zaixianps.net/",
+          "siteLogo": "https://edui123.com/res/logos/psd.png"
+        },
+        {
+          "siteName": "免费在线PS",
+          "description": "免费在线PS",
+          "siteLink": "https://toolwa.com/ps/",
+          "siteLogo": "https://edui123.com/res/logos/psd.png"
+        },
+        {
+          "siteName": "在线PS",
+          "description": "稿定出品，在线PS",
+          "siteLink": "https://www.uupoop.com/",
+          "siteLogo": "https://edui123.com/res/logos/psd.png"
+        },
+        {
+          "siteName": "在线作图",
+          "description": "免费在线流程图思维导图",
+          "siteLink": "https://www.processon.com/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "镝数图表",
+          "description": "在线动态图表工具",
+          "siteLink": "https://dycharts.com/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "树状图",
+          "description": "在线制作树状流程图",
+          "siteLink": "https://c.p2hp.com/grapheditor/#/flow",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "Ai 思维导图",
+          "description": "在线制作思维导图、流程图",
+          "siteLink": "https://amymind.com/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "易制地图",
+          "description": "手绘地图制作",
+          "siteLink": "https://www.makeamap.cn/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "觅元素",
+          "description": "免扣素材下载，每天前5次免费",
+          "siteLink": "http://www.51yuansu.com/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "Pexels",
+          "description": "免费素材图片、视频",
+          "siteLink": "https://www.pexels.com/zh-cn/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "故宫壁纸",
+          "description": "将历史的精彩收集到自己的手中",
+          "siteLink": "https://www.dpm.org.cn/lights/royal.html",
+          "siteLogo": "https://edui123.com/res/logos/gugong.png"
+        },
+        {
+          "siteName": "Camarts",
+          "description": "优秀的个人摄影作品",
+          "siteLink": "https://camarts.app/",
+          "siteLogo": "https://edui123.com/res/logos/camarts.jpg"
+        },
+        {
+          "siteName": "手绘导图",
+          "description": "",
+          "siteLink": "https://excalidraw.com/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "tldraw",
+          "description": "简单易用的在线白板",
+          "siteLink": "https://www.tldraw.com/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "速写板",
+          "description": "一款免费的在线画画工具",
+          "siteLink": "https://suxieban.com/index.html",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "智能证件照",
+          "description": "上数百种证件照尺寸及底色，可生成各种尺寸",
+          "siteLink": "https://id.zhengzhaopai.com/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "ILoveIMG",
+          "description": "在线图片编辑器",
+          "siteLink": "https://www.iloveimg.com/zh-cn",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "腾讯抠图修复",
+          "description": "支持人像修复、抠图",
+          "siteLink": "https://arc.tencent.com/zh/ai-demos/humansegmentation",
+          "siteLogo": ""
+        }
+      ]
+    },
+    {
+      "name": "文档转换",
+      "item": [
+        {
+          "siteName": "第1PPT",
+          "description": "PPT背景图片，PPT模板免费下载",
+          "siteLink": "http://www.1ppt.com/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "优品PPT",
+          "description": "一个有情怀的免费PPT模板下载网站",
+          "siteLink": "http://www.ypppt.com/",
+          "siteLogo": "https://edui123.com/res/logos/ypppt.jpg"
+        },
+        {
+          "siteName": "站长之家PPT",
+          "description": "免费PPT模板下载",
+          "siteLink": "http://sc.chinaz.com/ppt/free.html",
+          "siteLogo": "https://edui123.com/res/logos/chinaz.jpg"
+        },
+        {
+          "siteName": "觅知网",
+          "description": "图片素材、PPT下载",
+          "siteLink": "https://www.51miz.com/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "PDF爱好者",
+          "description": "免费且易于使用的在线PDF工具",
+          "siteLink": "https://tools.pdf24.org/zh/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "PDF爱好者",
+          "description": "完全免费、易于使用、丰富的PDF处理工具",
+          "siteLink": "https://www.ilovepdf.com/zh-cn",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "Convertio — 文件转换器",
+          "description": "全能在线转换文件的简单工具",
+          "siteLink": "https://convertio.co/zh/",
+          "siteLogo": "https://edui123.com/res/logos/convertio1.png"
+        },
+        {
+          "siteName": "轻闪PDF",
+          "description": "轻松实现PDF转换为Word",
+          "siteLink": "https://lightpdf.cn/pdf-to-word",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "扫描 Look Scanned",
+          "description": "把 PDF 变成好像扫描过的样子",
+          "siteLink": "https://lookscanned.io/",
+          "siteLogo": "https://r2.edui123.com/logo/lookscanned.ico"
+        }
+      ]
+    },
+    {
+      "name": "影音解析",
+      "item": [
+        {
+          "siteName": "小红书无水印下载",
+          "description": "无需登录、能无水印下载小某书图片和视频的在线网页",
+          "siteLink": "https://xiaohongshu.day/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "music-dl",
+          "description": "下载各平台音乐",
+          "siteLink": "https://music.kukuqaq.com/music/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "网易云音乐无损解析",
+          "description": "解析网易云音乐链接",
+          "siteLink": "https://api.toubiec.cn/wyapi.html",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "无损音乐",
+          "description": "全网无损音乐免费下载",
+          "siteLink": "https://flac.life/",
+          "siteLogo": "https://r2.edui123.com/logo/flacyinyue.webp"
+        },
+        {
+          "siteName": "放屁音乐网",
+          "description": "在线播放音乐和免费下载",
+          "siteLink": "https://www.fangpi.net/",
+          "siteLogo": "https://r2.edui123.com/logo/fangpu.webp"
+        },
+        {
+          "siteName": "煎饼搜",
+          "description": "在线播放音乐和免费下载",
+          "siteLink": "https://www.jbsou.cn/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "声带去除和隔离",
+          "description": "在线去人声、分割、合并音乐等",
+          "siteLink": "https://vocalremover.org/ch/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "LALAL.AI",
+          "description": "从任何音频和视频中提取人声、伴奏和各种乐器",
+          "siteLink": "https://www.lalal.ai/zh-hans/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "AI音频降噪工具",
+          "description": "Adobe推出用于消除口语音频、录音中的噪音",
+          "siteLink": "https://podcast.adobe.com/enhance",
+          "siteLogo": "https://r2.edui123.com/logo/adobe.ico"
+        },
+        {
+          "siteName": "小森平的免费下载音效",
+          "description": "免费的约1800 种声音音效",
+          "siteLink": "https://taira-komori.jpn.org/freesoundcn.html",
+          "siteLogo": "https://r2.edui123.com/logo/freesoundcn.webp"
+        },
+        {
+          "siteName": "耳聆网",
+          "description": "免费的音效素材分享",
+          "siteLink": "https://www.ear0.com/",
+          "siteLogo": "https://r2.edui123.com/logo/erling.ico"
+        },
+        {
+          "siteName": "爱给网",
+          "description": "音效下载",
+          "siteLink": "http://www.aigei.com/",
+          "siteLogo": "https://edui123.com/res/logos/aigei.png"
+        },
+        {
+          "siteName": "蜜蜂去水印",
+          "description": "免费去掉各大短视频app水印工具",
+          "siteLink": "https://video.ciding.cc/",
+          "siteLogo": "https://r2.edui123.com/logo/ciding.ico"
+        },
+        {
+          "siteName": "无水印视频解析",
+          "description": "仅支持抖音/快手/微视/火山/西瓜视频/皮皮虾/知乎视频/微博/Bilibili无水印解析",
+          "siteLink": "https://imyshare.com/parsevideo/",
+          "siteLogo": "https://r2.edui123.com/logo/imyshare.png"
+        },
+        {
+          "siteName": "微博党",
+          "description": "视频在线下载微信、腾讯、优酷、头条等",
+          "siteLink": "http://weibodang.cn/videoextractor/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "抖音短视频下载",
+          "description": "抖音短视频无水印解析下载",
+          "siteLink": "http://tool.liumingye.cn/douyin/",
+          "siteLogo": "https://edui123.com/res/logos/douyin.jpg"
+        },
+        {
+          "siteName": "短视频解析下载",
+          "description": "短视频解析下载",
+          "siteLink": "https://bilibili.iiilab.com/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "短视频下载",
+          "description": "抖音、快手、小红书、蘑菇街、绿洲、哔哩哔哩视频下载",
+          "siteLink": "https://vtool.pro/",
+          "siteLogo": "https://edui123.com/res/logos/douyin.jpg"
+        },
+        {
+          "siteName": "FLVCD - 硕鼠",
+          "description": "视频网站下载",
+          "siteLink": "http://www.flvcd.com/",
+          "siteLogo": "https://edui123.com/res/logos/flvcd.jpg"
+        },
+        {
+          "siteName": "视频去背景",
+          "description": "",
+          "siteLink": "https://www.unscreen.com/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "影视飓风",
+          "description": "高清视频素材库",
+          "siteLink": "https://www.ysjf.com/materialLibrary",
+          "siteLogo": "https://r2.edui123.com/logo/ysjf.svg"
+        },
+        {
+          "siteName": "极影解析",
+          "description": "在线解析视频",
+          "siteLink": "https://movie.sitenav.cn/",
+          "siteLogo": ""
+        }
+      ]
+    },
+    {
+      "name": "网盘分享",
+      "item": [
+        {
+          "siteName": "小码短链接",
+          "description": "短链接生成器，简单易用可统计",
+          "siteLink": "https://xiaomark.com/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "MUSE",
+          "description": "文件传输，不限速高品质",
+          "siteLink": "https://musetransfer.com/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "钛盘",
+          "description": "临时文件分享",
+          "siteLink": "https://app.tmp.link/",
+          "siteLogo": "https://edui123.com/res/logos/tmplink.png"
+        },
+        {
+          "siteName": "蓝奏云",
+          "description": "不限速文件分享",
+          "siteLink": "https://www.lanzou.com/",
+          "siteLogo": "https://edui123.com/res/logos/lanzou.png"
+        },
+        {
+          "siteName": "文叔叔",
+          "description": "极速传文件给他人",
+          "siteLink": "https://www.wenshushu.cn/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "wormhole",
+          "description": "秒传 10G 大文件",
+          "siteLink": "https://wormhole.app/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "草船",
+          "description": "文件传输工具",
+          "siteLink": "https://2w.ma/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "Note.ms",
+          "description": "在线记事本，用于在你的各个设备之间传网址和大段文本",
+          "siteLink": "https://note.ms/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "网络剪贴板",
+          "description": "提供数据暂存和传送服务",
+          "siteLink": "https://netcut.cn/",
+          "siteLogo": ""
+        }
+      ]
+    },
+    {
+      "name": "实用软件",
+      "item": [
+        {
+          "siteName": "猫爪",
+          "description": "一个浏览器插件搞定 99% 在线音视频下载",
+          "siteLink": "https://o2bmm.gitbook.io/cat-catch",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "小旺AI截图",
+          "description": "首款接入DeepSeek的AI截图神器！轻巧、好用、免费、无广告！",
+          "siteLink": "https://www.xiaowang.com/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "水豚鼠标助手",
+          "description": "强大的屏幕演示工具",
+          "siteLink": "https://shuitunapp.com/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "抽奖系统",
+          "description": "一个简易的随机抽奖系统",
+          "siteLink": "choujiang/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "百度脑图",
+          "description": "在线思维导图制作与分享",
+          "siteLink": "https://naotu.baidu.com/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "Office Tool Plus",
+          "description": "一键部署新版本 Office 全家桶，免费！",
+          "siteLink": "https://otp.landian.vip/zh-cn/",
+          "siteLogo": "https://edui123.com/res/logos/otp.png"
+        },
+        {
+          "siteName": "KMS Cloud",
+          "description": "一键激活windows和office脚本",
+          "siteLink": "https://kms.cangshui.net/",
+          "siteLogo": "https://edui123.com/res/logos/kms.png"
+        },
+        {
+          "siteName": "Chrome扩展下载",
+          "description": "下载Chrome扩展插件Crx离线安装包",
+          "siteLink": "https://crxdl.com/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "APK Downloader",
+          "description": "APK Downloader 离线下载",
+          "siteLink": "https://apkcombo.com/downloader/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "希沃白板",
+          "description": "为互动教学而生的课件制作软件",
+          "siteLink": "https://easinote.seewo.com/",
+          "siteLogo": "https://edui123.com/res/logos/seewo.png"
+        },
+        {
+          "siteName": "希沃白板（网页版）",
+          "description": "开箱即用，无需下载软件！",
+          "siteLink": "https://enweb.seewo.com/",
+          "siteLogo": "https://edui123.com/res/logos/seewo.png"
+        },
+        {
+          "siteName": "班级优化大师",
+          "description": "用AI让班级管理更简单",
+          "siteLink": "https://care.seewo.com/",
+          "siteLogo": "https://edui123.com/res/logos/seewocare.png"
+        },
+        {
+          "siteName": "Everything",
+          "description": "Windows 本地搜索软件，极速定位文件和文件夹",
+          "siteLink": "https://www.voidtools.com/zh-cn/",
+          "siteLogo": "https://edui123.com/res/logos/everything.png"
+        },
+        {
+          "siteName": "Snipaste - 截图 + 贴图",
+          "description": "不仅可以截图，而且可以将截图作为便利贴，放到屏幕上作为提醒事项。",
+          "siteLink": "https://zh.snipaste.com/",
+          "siteLogo": "https://edui123.com/res/logos/snipaste.png"
+        },
+        {
+          "siteName": "万彩办公大师",
+          "description": "办公必备的小工具百宝箱",
+          "siteLink": "http://www.wofficebox.com/",
+          "siteLogo": "https://edui123.com/res/logos/wofficebox.png"
+        },
+        {
+          "siteName": "XnConvert",
+          "description": "跨平台的图片批处理软件",
+          "siteLink": "https://www.xnview.com/en/xnconvert/#downloads",
+          "siteLogo": "https://edui123.com/res/logos/xnconvert.png"
+        },
+        {
+          "siteName": "QQ影音",
+          "description": "本地无广告视频播放器",
+          "siteLink": "https://pc.qq.com/detail/8/detail_8.html",
+          "siteLogo": "https://edui123.com/res/logos/qqyy.png"
+        },
+        {
+          "siteName": "火绒安全",
+          "description": "杀防一体的安全软件",
+          "siteLink": "https://www.huorong.cn/person5.html",
+          "siteLogo": "https://edui123.com/res/logos/huorong.jpg"
+        },
+        {
+          "siteName": "ScreenToGif",
+          "description": "快速录制屏幕上的指定区域存为gif",
+          "siteLink": "https://www.screentogif.com/",
+          "siteLogo": "https://edui123.com/res/logos/stg.jpg"
+        },
+        {
+          "siteName": "WiFi Card",
+          "description": "打印一张带有 WiFi 详细信息的登录卡片",
+          "siteLink": "https://wificard.io/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "PortableApps",
+          "description": "免费便携版软件下载",
+          "siteLink": "https://portableapps.com/zh-cn",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "稀缺软件下载",
+          "description": "懒得勤快",
+          "siteLink": "https://masuit.com/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "科技爱好者周刊",
+          "description": "记录每周值得分享的科技内容",
+          "siteLink": "https://www.ruanyifeng.com/blog/weekly/",
+          "siteLogo": "https://edui123.com/res/logos/yuque.jpg"
+        },
+        {
+          "siteName": "小众软件",
+          "description": "分享免费、小巧、实用、有趣、绿色的软件",
+          "siteLink": "https://www.appinn.com/",
+          "siteLogo": "https://edui123.com/res/logos/appinn.png"
+        },
+        {
+          "siteName": "PDFgear",
+          "description": "一个内置ChatGPT的PDF阅读器，目前完全免费。",
+          "siteLink": "https://www.pdfgear.com/zh/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "123APPS",
+          "description": "视频、音频、文档等编辑转换创建",
+          "siteLink": "https://123apps.com/cn/",
+          "siteLogo": ""
+        }
+      ]
+    },
+    {
+      "name": "影视媒体",
+      "item": [
+        {
+          "siteName": "CCTV央视直播",
+          "description": "在线播放央视频道",
+          "siteLink": "http://tv.cctv.com/live/",
+          "siteLogo": "https://edui123.com/res/logos/cntv.png"
+        },
+        {
+          "siteName": "芒果TV",
+          "description": "大家都在看的在线视频网站",
+          "siteLink": "https://www.mgtv.com/",
+          "siteLogo": "https://edui123.com/res/logos/mangguo.jpg"
+        },
+        {
+          "siteName": "腾讯视频",
+          "description": "中国领先的在线视频媒体平台",
+          "siteLink": "https://v.qq.com/",
+          "siteLogo": "https://edui123.com/res/logos/vqq.jpg"
+        },
+        {
+          "siteName": "优酷",
+          "description": "这世界很酷",
+          "siteLink": "https://youku.com/",
+          "siteLogo": "https://edui123.com/res/logos/youku.jpg"
+        },
+        {
+          "siteName": "爱奇艺",
+          "description": "在线视频",
+          "siteLink": "https://www.iqiyi.com/",
+          "siteLogo": "https://edui123.com/res/logos/iqiyi.png"
+        }
+      ]
+    },
+    {
+      "name": "音乐阅读",
+      "item": [
+        {
+          "siteName": "微信读书",
+          "description": "提供极致阅读体验。",
+          "siteLink": "https://weread.qq.com/",
+          "siteLogo": "https://edui123.com/res/logos/wxyd.jpg"
+        },
+        {
+          "siteName": "无名图书",
+          "description": "",
+          "siteLink": "https://www.book123.info/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "Z-Library国内镜像",
+          "description": "免费下载全球最大的数字图书馆",
+          "siteLink": "https://www.ooopn.com/tool/zlibrary/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "自然声音",
+          "description": "在线聆听世界各地大自然声音",
+          "siteLink": "https://earth.fm/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "YesPlayMusic",
+          "description": "高颜值的第三方网易云播放器",
+          "siteLink": "https://music.qier222.com",
+          "siteLogo": "https://edui123.com/res/logos/music163.png"
+        },
+        {
+          "siteName": "QQ音乐",
+          "description": "千万正版音乐海量无损曲库",
+          "siteLink": "https://y.qq.com/",
+          "siteLogo": "https://edui123.com/res/logos/musicqq.jpg"
+        },
+        {
+          "siteName": "酷狗",
+          "description": "酷狗音乐-就是歌多",
+          "siteLink": "http://www.kugou.com/",
+          "siteLogo": "https://edui123.com/res/logos/kugo.png"
+        },
+        {
+          "siteName": "酷我",
+          "description": "无损音质正版在线试听网站",
+          "siteLink": "http://www.kuwo.cn/",
+          "siteLogo": "https://edui123.com/res/logos/kuwo.png"
+        }
+      ]
+    },
+    {
+      "name": "更多导航",
+      "item": [
+        {
+          "siteName": "Tool Ai",
+          "description": "收录了全球5000个 AI 网站",
+          "siteLink": "https://www.toolai.io/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "有趣网址之家",
+          "description": "收藏全球最有趣的网站",
+          "siteLink": "https://youquhome.com/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "帮小忙",
+          "description": "QQ浏览器出品线上工具宝",
+          "siteLink": "https://tool.browser.qq.com/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "工具邦",
+          "description": "记分板、时钟、抽签、在线直尺、量角器等",
+          "siteLink": "https://cn.piliapp.com/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "数字帝国",
+          "description": "强大的、开放的、免费的数学工具",
+          "siteLink": "https://zh.numberempire.com/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "即时工具",
+          "description": "数据图表、文本视频等在线工具",
+          "siteLink": "https://www.67tool.com/rank/new",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "UU在线工具",
+          "description": "314款在线工具",
+          "siteLink": "https://uutool.cn/",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "独特工具箱",
+          "description": "方便、快捷、免费的在线工具",
+          "siteLink": "https://www.dute.org",
+          "siteLogo": ""
+        },
+        {
+          "siteName": "Dochub 优质文档",
+          "description": "一站式优质文章和文档聚合站点",
+          "siteLink": "https://www.dochub.wiki/",
+          "siteLogo": ""
+        }
+      ]
+    }
+  ]
+}

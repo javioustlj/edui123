@@ -1,0 +1,3135 @@
+- entries:
+  - description: 日常记笔记，找笔记，转存零碎信息
+    logo: https://r2.edui123.com/2025/03/getbiji.jpeg
+    name: Get笔记
+    style: box2
+    url: https://www.biji.com/
+  - description: Get笔记知识库
+    logo: https://r2.edui123.com/2025/03/getbiji.jpeg
+    name: AI教育实验室
+    style: box2
+    url: https://biji.com/topic/oYpDwV6Y
+  - description: 个人专属知识库
+    logo: https://r2.edui123.com/2025/03/ima.jpeg
+    name: ima 腾讯智能工作台
+    style: box2
+    url: https://ima.qq.com/
+  - description: 支持人教、北师大、苏教版教材对比 By ima
+    logo: https://r2.edui123.com/2025/03/ima.jpeg
+    name: 小学数学教材知识库
+    style: box2
+    tooltip: <img src='https://r2.edui123.com/2025/04/ima-sxjc.jpeg' width='148'>
+    url: ''
+  - description: 教学设计知识库小程序 By ima
+    logo: https://r2.edui123.com/2025/03/ima.jpeg
+    name: 小学数学教学设计
+    style: box2
+    tooltip: <img src='https://r2.edui123.com/logo/math1.png' width='148'>
+    url: ''
+  - description: 小学数学小升初知识库小程序 By ima
+    logo: https://r2.edui123.com/2025/03/ima.jpeg
+    name: 数学小升初习题知识库
+    style: box2
+    tooltip: <img src='https://r2.edui123.com/2025/04/ima-sxby.jpeg' width='148'>
+    url: ''
+  - description: 当前最靠谱的备课，支持对话智能体
+    logo: https://r2.edui123.com/2025/03/enbx.jpeg
+    name: 希沃AI备课
+    style: box2
+    url: https://bloom.seewo.com/
+  - description: 基于教师用书的豆包智能体
+    logo: https://r2.edui123.com/2024/04/dou-bao.webp
+    name: 人教1上数学备课助手
+    style: box2
+    url: https://doubao.com/bot/nswmhmYP
+  - description: 拥有全年龄全年段全学科教学资源
+    logo: https://r2.edui123.com/2025/03/gjzhpt.png
+    name: 国家智慧教育平台
+    style: box2
+    url: https://www.smartedu.cn/
+  - description: 华东师范大学，超过130 GB的私有教育教学语料
+    logo: https://r2.edui123.com/2025/03/jyxdmx.png
+    name: 教育学学科大模型
+    style: box2
+    url: https://innospark.aiecnu.cn/
+  - description: 浙江大学，提供学习计划定制、习题生成、错题解析、教学大纲生成等
+    logo: https://r2.edui123.com/2025/03/rgzndmx.png
+    name: 人工智能学科大模型
+    style: box2
+    url: https://sanle.hep.com.cn/
+  has_filter: false
+  icon: icon-tag
+  id: 课前准备
+  name: 课前准备
+- entries:
+  - categories:
+    - txjh
+    description: 能画、能移、能转、能复制、能分割，能……的几何画板
+    logo: https://r2.edui123.com/2025/12/xw_20251227164914.png
+    name: 自制几何画板
+    style: card-style
+    url: https://txyjh.com/
+  - categories:
+    - txjh
+    - 5b
+    description: 支持动态插入旋转观察“组合正方体”
+    logo: https://r2.edui123.com/2026/03/xw_20260325204803.png.webp
+    name: 正方体画板
+    style: card-style
+    url: zfthb/
+  - categories:
+    - syds
+    description: “三消”形式来玩的乘法口诀
+    logo: https://r2.edui123.com/2025/12/cfxxl-1.png
+    name: 乘法消消乐
+    style: card-style
+    url: cfxxl/
+  - categories:
+    - syds
+    description: 数字华容道游戏
+    logo: https://r2.edui123.com/2025/12/xw_20251227164825.png
+    name: 数字华容道
+    style: card-style
+    url: szhrd/
+  - categories:
+    - txjh
+    - 3a
+    description: 两点间线段最短
+    logo: https://r2.edui123.com/2025/12/ldjl.png
+    name: 两点间的距离
+    style: card-style
+    url: ldjl/
+  - categories:
+    - syds
+    - 5b
+    description: 神奇眼镜，水和果汁分离不相融。
+    logo: https://r2.edui123.com/2025/12/hgz.png
+    name: 喝果汁问题
+    style: card-style
+    url: hgz/
+  - categories:
+    - txjh
+    - xiti
+    description: 直观理解面积一定，圆的周长最短
+    logo: https://r2.edui123.com/2025/12/xw_20251227165240.png
+    name: 面积一定，谁的周长最短
+    style: card-style
+    url: mjyd/
+  - categories:
+    - txjh
+    - 6a
+    description: 直观理解周长一定面积圆最大
+    logo: https://r2.edui123.com/2025/11/xw_20251129091351.png
+    name: 周长一定，谁的面积最大
+    style: card-style
+    url: zcyd/
+  - categories:
+    - txjh
+    - 6a
+    - xiti
+    description: 互动演示“圆绕长方形”习题
+    logo: https://r2.edui123.com/2025/12/xw_20251227165143.png
+    name: 扫地机器人（圆绕长方形）
+    style: card-style
+    url: sdjqr/
+  - categories:
+    - txjh
+    - 6a
+    - xiti
+    description: 圆绕图形形成轨迹的周长和面积
+    logo: https://r2.edui123.com/2025/12/yuanrao.png
+    name: 圆绕方、绕圆、绕三角形
+    style: card-style
+    url: yuanrao/
+  - categories:
+    - txjh
+    - 6a
+    - xiti
+    description: 大圆内分割为若干个小圆的周长和面积
+    logo: https://r2.edui123.com/2025/12/yuanzy.png
+    name: 圆们的周长和面积
+    style: card-style
+    url: yuanzy/
+  - categories:
+    - zhsj
+    - 6b
+    description: 六下综合实践最后一个内容
+    logo: https://r2.edui123.com/2025/12/yqdph.png
+    name: 有趣的平衡
+    style: card-style
+    url: yqdph/
+  - categories:
+    - zhsj
+    - 6b
+    description: 自行车齿轮数和圈数
+    logo: https://r2.edui123.com/2025/12/xw_20251227165349.png
+    name: 自行车里的数学
+    style: card-style
+    url: zxc/
+  - categories:
+    - txjh
+    - 6a
+    - xiti
+    description: 三角形内扇形阴影周长
+    logo: https://r2.edui123.com/2025/12/yybfzc1.png
+    name: 阴影部分的周长
+    style: card-style
+    url: yybfzc1/
+  - categories:
+    - txjh
+    - 6b
+    - xiti
+    description: 动态演示
+    logo: https://r2.edui123.com/2026/02/xw_20260223201304.png
+    name: 三角形旋转扫过的区域面积
+    style: card-style
+    url: sjxsg/
+  - categories:
+    - txjh
+    - 3a
+    description: 三上互动剪开长方体盒子
+    logo: https://r2.edui123.com/2025/11/xw_20251129092401.png
+    name: 长方体盒子剪开
+    style: card-style
+    url: cfthz/
+  - categories:
+    - zhsj
+    - 6a
+    description: 六上数学广角“数与形”，例1和例2
+    logo: https://r2.edui123.com/2025/11/xw_20251129091832.png
+    name: 数与形
+    style: card-style
+    url: syx/
+  - categories:
+    - zhsj
+    - 6a
+    description: 互动演示“跑400米”
+    logo: https://r2.edui123.com/2025/11/xw_20251129090959.png
+    name: 确定起跑线
+    style: card-style
+    url: qpx/
+  - categories:
+    - zhsj
+    - 3a
+    description: 学习“位置与方向”
+    logo: https://r2.edui123.com/2025/11/xw_20251129090631.png
+    name: 校园3D小导游
+    style: card-style
+    url: xiaoyuan/
+  - categories:
+    - syds
+    - 5a
+    description: 五上“方程的意义” P62
+    logo: https://r2.edui123.com/2025/11/xw_20251129090345.png
+    name: 虚拟天平秤
+    style: card-style
+    url: tp/
+  - categories:
+    - syds
+    - 5a
+    description: “盲盒”输入输出导入“用字母表示数”
+    logo: https://r2.edui123.com/2025/11/xw_20251129084101.png
+    name: 神秘的机器人
+    style: card-style
+    url: jqr/
+  - categories:
+    - zhsj
+    - 3a
+    description: 数字编码之 “身份证解码大师”
+    logo: https://r2.edui123.com/2025/11/xw_20251129090109.png
+    name: 解码“身份证”
+    style: card-style
+    url: szbm/
+  - categories:
+    - zhsj
+    - 4a
+    description: 互动排兵布阵“田忌赛马”
+    logo: https://r2.edui123.com/2025/11/xw_20251129091157.png
+    name: “田忌赛马”策略实验室
+    style: card-style
+    url: tjsm/
+  - categories:
+    - txjh
+    - 6a
+    description: 圆，一中同长也
+    logo: https://r2.edui123.com/2025/11/xw_20251129085622.png
+    name: 圆的认识
+    style: card-style
+    url: yztc/
+  - categories:
+    - txjh
+    - 6a
+    - xiti
+    description: 圆出于方，化方为圆
+    logo: https://r2.edui123.com/2025/11/xw_20251129085850.png
+    name: 圆出于方
+    style: card-style
+    url: hfwy/
+  - categories:
+    - txjh
+    - 6a
+    description: 互动滚动演示轨迹
+    logo: https://r2.edui123.com/2025/11/xw_20251129083403.png
+    name: 轮子为什么是圆的
+    style: card-style
+    url: lunzi/
+  - categories:
+    - txjh
+    - 6a
+    description: 互动画圆内线段
+    logo: https://r2.edui123.com/2025/10/xw_20251019190546.png
+    name: 圆内直径最长
+    style: card-style
+    url: zhijing/
+  - categories:
+    - txjh
+    - 6a
+    description: 互动演示
+    logo: https://r2.edui123.com/2025/11/xw_20251129091640.png
+    name: 圆的周长测量（滚动法）
+    style: card-style
+    url: ygdf/
+  - categories:
+    - txjh
+    - 6a
+    - xiti
+    description: 六上“圆”P72练习十五，第16题
+    logo: https://r2.edui123.com/2025/11/xw_20251129092240.png
+    name: 两个半圆叠拼，涂色面积是多少
+    style: card-style
+    url: bydp/
+  - categories:
+    - txjh
+    - 6a
+    - xiti
+    description: 六上“圆”P72练习十五，第17题
+    logo: https://r2.edui123.com/2025/11/xw_20251129092008.png
+    name: 栓绳小狗活动面积
+    style: card-style
+    url: xiaogou/
+  - categories:
+    - txjh
+    - 6a
+    description: 圆面积公式推导
+    logo: https://r2.edui123.com/2025/10/xw_20251019185720.png
+    name: 圆的面积
+    style: card-style
+    url: ymj/
+  - categories:
+    - txjh
+    - 4a
+    description: 四上平行与垂直
+    logo: https://r2.edui123.com/2025/11/xw_20251129084444.png
+    name: 两条直线的位置关系
+    style: card-style
+    url: ltzx/
+  - categories:
+    - txjh
+    - 4a
+    description: 四上互动画线段比较
+    logo: https://r2.edui123.com/2025/11/xw_20251128194314.png
+    name: 垂直线段最短
+    style: card-style
+    url: czxd/
+  - categories:
+    - txjh
+    - 3b
+    description: 方向与位置1
+    logo: https://r2.edui123.com/2025/10/xw_20251019185638.png
+    name: 方向华容道
+    style: card-style
+    url: hrd/
+  - categories:
+    - syds
+    - 3a
+    description: 互动加水位线，搬石头
+    logo: https://r2.edui123.com/2025/10/xw_20251019190627.png
+    name: 曹冲称象
+    style: card-style
+    url: cccx/
+  - categories:
+    - syds
+    - 5b
+    description: 认识质数和合数
+    logo: https://r2.edui123.com/2025/10/xw_20251019190359.png
+    name: 全班排队游戏
+    style: card-style
+    url: zhishu/
+  - categories:
+    - syds
+    description: 平均分
+    logo: https://r2.edui123.com/2025/10/xw_20251019190124.png
+    name: 分橘子
+    style: card-style
+    url: pjf/
+  - categories:
+    - txjh
+    - 4a
+    description: 大面积单位的认识
+    logo: https://r2.edui123.com/2025/10/xw_20251019190102.png
+    name: 公顷和平方千米
+    style: card-style
+    url: gongqing/
+  - categories:
+    - txjh
+    - xiti
+    description: 9x9里面最多减去几个2x5的长方形
+    logo: https://r2.edui123.com/2025/10/xw_20251019185750.png
+    name: 剪长方形
+    style: card-style
+    url: jcfx/
+  - categories:
+    - syds
+    - xiti
+    description: 可填色可调顺序的分数墙
+    logo: https://r2.edui123.com/2025/10/xw_20251019185946.png
+    name: 分数墙
+    style: card-style
+    url: fenshu/
+  - categories:
+    - txjh
+    - 4a
+    - xiti
+    description: 三角尺拼角
+    logo: https://r2.edui123.com/2025/10/xw_20251019190029.png
+    name: 一副三角尺
+    style: card-style
+    url: sjc/
+  - categories:
+    - txjh
+    - 5a
+    description: 多边形面积公式推导
+    logo: https://r2.edui123.com/2025/10/xw_20251019185618.png
+    name: 多边形面积
+    style: card-style
+    url: dbx/
+  - categories:
+    - txjh
+    - 5a
+    description: 智能识别图案“有几个整格/半格”
+    logo: https://r2.edui123.com/2026/02/xw_20260223201731.png
+    name: 不规则图形面积
+    style: card-style
+    url: znmj/
+  - categories:
+    - txjh
+    - 5a
+    - xiti
+    description: 互动演示“图形相遇面积问题”
+    logo: https://r2.edui123.com/2026/02/xw_20260223195020.png
+    name: 正方形与三角形相遇问题
+    style: card-style
+    url: zfsjyd/
+  - categories:
+    - txjh
+    - 5a
+    - xiti
+    description: 去除两条小路后剩余面积仍是长方形
+    logo: https://r2.edui123.com/2025/12/xw_20251227164708.png
+    name: 草坪里的两条小路
+    style: card-style
+    url: ltxl/
+  - categories:
+    - txjh
+    - 5a
+    - xiti
+    description: 动态演示“小路面积相等”
+    logo: https://r2.edui123.com/2026/02/xw_20260223200536.png
+    name: 小路面积
+    style: card-style
+    url: xlmj/
+  - categories:
+    - txjh
+    - 5b
+    description: 点动成线、线动成面、面动成体
+    logo: https://r2.edui123.com/2025/10/xw_20251019185442.png
+    name: 长方体的认识
+    style: card-style
+    url: cft/
+  - categories:
+    - txjh
+    - 5b
+    description: 动态三维演示点动成线、线动成面、面动成体
+    logo: https://r2.edui123.com/2026/03/xw_20260325204343.png.webp
+    name: 长方体的认识（三维立体版）
+    style: card-style
+    url: rscft/
+  - categories:
+    - txjh
+    - 4a
+    description: 长方形框架拖动“易变形”
+    logo: https://r2.edui123.com/2025/11/xw_20251129085211.png
+    name: 平行四边形的认识
+    style: card-style
+    url: pxsbx/
+  - categories:
+    - txjh
+    - 4a
+    - xiti
+    description: 平行四边形/梯形的第四点
+    logo: https://r2.edui123.com/2025/12/xw_20251227164743.png
+    name: 第四点，在哪儿
+    style: card-style
+    url: dsd/
+  - categories:
+    - syds
+    - 4a
+    - xiti
+    description: 四上P31第4题
+    logo: https://r2.edui123.com/2025/09/SCR-20250914-rxbx.png
+    name: 摸数比大小
+    style: card-style
+    url: moshu/
+  - categories:
+    - txjh
+    - 5a
+    description: 以数对来下五子棋
+    logo: https://r2.edui123.com/2025/09/SCR-20250914-rwss.png
+    name: 数对五子棋
+    style: card-style
+    url: wzq/
+  - categories:
+    - syds
+    - 5a
+    - xiti
+    description: 五上P10思考题
+    logo: https://r2.edui123.com/2025/09/SCR-20250914-rwwr.png
+    name: 倒水问题
+    style: card-style
+    url: shuitong/
+  - categories:
+    - syds
+    - houke
+    description: 百以内猜数游戏，课前小互动
+    logo: https://r2.edui123.com/2025/09/SCR-20250914-rwun.png
+    name: 拆弹专家
+    style: card-style
+    url: chaidan/
+  - categories:
+    - txjh
+    - 5b
+    description: 为什么是长宽高的乘积
+    logo: https://r2.edui123.com/2026/03/xw_20260325201556.png.webp
+    name: 长方体的体积
+    style: card-style
+    url: cfttj/
+  - categories:
+    - txjh
+    - 5b
+    description: 相邻体积单位进率是1000
+    logo: https://r2.edui123.com/2026/03/xw_20260325192548.png
+    name: 相邻体积单位的进率
+    style: card-style
+    url: tjdw/
+  - categories:
+    - txjh
+    - 5b
+    description: 动态演示“切掉4个角围成无盖盒子”
+    logo: https://r2.edui123.com/2026/02/xw_20260223200250.png
+    name: 无盖盒子容积
+    style: card-style
+    url: hzrj/
+  - categories:
+    - txjh
+    - 6b
+    description: 互动演示“圆柱转化为长方体”
+    logo: https://r2.edui123.com/2026/02/xw_20260223194523.png
+    name: 圆柱的体积公式推导
+    style: card-style
+    url: ytj/
+  - categories:
+    - txjh
+    - 6b
+    description: 演示“3种不同圆柱侧面展开收拢”
+    logo: https://r2.edui123.com/2026/03/xw_20260325202249.png.webp
+    name: 圆柱的展开图
+    style: card-style
+    url: yzcm/
+  - categories:
+    - txjh
+    - 6b
+    description: 长方形、三角形、 梯形和半圆“旋转成体”
+    logo: https://r2.edui123.com/2026/03/xw_20260325201739.png.webp
+    name: 平面图形旋转成体
+    style: card-style
+    url: xzct/
+  - categories:
+    - txjh
+    - 6b
+    description: 圆锥圆柱体积变化规律
+    logo: https://r2.edui123.com/2026/03/xw_20260325202027.png.webp
+    name: 圆锥与圆柱的体积变化
+    style: card-style
+    url: yzyzbh/
+  - categories:
+    - syds
+    - 1a
+    description: 互动演示1～10的分与合
+    logo: https://r2.edui123.com/2025/08/SCR-20250824-lcfs.png
+    name: 分与合
+    style: card-style
+    url: fyh/
+  - categories:
+    - syds
+    - 1b
+    - 2a
+    description: 一年级20以内加减法
+    logo: https://r2.edui123.com/2025/08/SCR-20250824-lcjo.png
+    name: 十格阵
+    style: card-style
+    url: shige/
+  - categories:
+    - syds
+    - 2b
+    description: 二下数学P68“万以内的加法和减法”的思考题
+    logo: https://r2.edui123.com/2026/02/xw_20260223194213.png
+    name: 九宫格填数
+    style: card-style
+    url: jgg/
+  - categories:
+    - syds
+    - 2b
+    description: 圈选小棒会自动“围正方形或三角形”
+    logo: https://r2.edui123.com/2026/02/xw_20260223194353.png
+    name: 有余数除法
+    style: card-style
+    url: yyscf/
+  - categories:
+    - syds
+    - 4b
+    description: 理解有余数除法里“为什么要被除数先减余数”
+    logo: https://r2.edui123.com/2026/03/xw_20260325202420.png.webp
+    name: 有余数除法各部分关系
+    style: card-style
+    url: yysgx/
+  - categories:
+    - syds
+    - 5b
+    description: 百以内因数的个数
+    logo: https://r2.edui123.com/2025/08/SCR-20250824-lcqf.png
+    name: 探索因数的个数
+    style: card-style
+    url: yinshu/
+  - categories:
+    - zhsj
+    - 3b
+    description: 快速查看“年月历”
+    logo: https://r2.edui123.com/2025/11/xw_20251128183014.png
+    name: 年月历
+    style: card-style
+    url: nyr/
+  - categories:
+    - zhsj
+    - 4b
+    description: 列表法、假设法、抬腿法
+    logo: https://r2.edui123.com/2025/12/xw_20251227164948.png
+    name: 鸡兔同笼
+    style: card-style
+    url: jttl/
+  - categories:
+    - syds
+    - 4a
+    description: 原来三年有近一亿秒！
+    logo: https://r2.edui123.com/2025/09/SCR-20250914-rxus.png
+    name: 3年有多长
+    style: card-style
+    url: dashu/
+  - categories:
+    - syds
+    - 3b
+    - xiti
+    description: 可拖拽日历
+    logo: https://r2.edui123.com/2025/08/SCR-20250824-lcuu.png
+    name: 可拖拽日历
+    style: card-style
+    url: 30/
+  - categories:
+    - syds
+    - 1a
+    description: 数（shù）源于数（shǔ）
+    logo: https://r2.edui123.com/2025/08/SCR-20250725-ikxo.png
+    name: 数数
+    style: card-style
+    url: shushu/
+  - categories:
+    - syds
+    - 1b
+    description: 以“百家姓”来玩转“百数表”
+    logo: https://r2.edui123.com/2026/02/xw_20260223193515.png
+    name: 玩转百数表
+    style: card-style
+    url: wzbsb/
+  - categories:
+    - syds
+    description: 乘法意义的其中一种可视化
+    logo: https://r2.edui123.com/2025/08/SCR-20250725-juaj.png
+    name: 几个几
+    style: card-style
+    url: jgj/
+  - categories:
+    - syds
+    - 2b
+    description: 直观演示“一十百千”计数单位累计
+    logo: https://r2.edui123.com/2026/02/xw_20260223193234.png
+    name: 千以内数的认识
+    style: card-style
+    url: ysbq/
+  - categories:
+    - syds
+    - 4a
+    description: 数形结合学习“乘积最值问题”
+    logo: https://r2.edui123.com/2025/12/xw_20251227165058.png
+    name: 乘积最值问题
+    style: card-style
+    url: cjwt/
+  - categories:
+    - syds
+    - xiti
+    description: 互动演算神奇的数字黑洞
+    logo: https://r2.edui123.com/2025/08/SCR-20250725-jvvv.png
+    name: 数字黑洞
+    style: card-style
+    url: szhd/
+  - categories:
+    - syds
+    description: 沉浸式体验“麦粒棋盘问题”
+    logo: https://r2.edui123.com/2026/02/xw_20260223194902.png
+    name: 麦粒棋盘问题
+    style: card-style
+    url: mlqp/
+  - categories:
+    - syds
+    - 4b
+    description: 用方格表示十分位、百分位、千分位和万分位
+    logo: https://r2.edui123.com/2025/08/SCR-20250725-jwjh.png
+    name: 小数方格
+    style: card-style
+    url: xsfg/
+  - categories:
+    - syds
+    - 5a
+    description: 能显示循环节的计算器
+    logo: https://r2.edui123.com/2025/08/SCR-20250725-jxmh.png
+    name: 循环小数计算器
+    style: card-style
+    url: xhxs/
+  - categories:
+    - syds
+    - 6b
+    - xiti
+    description: 分数、小数、百分数之间的转换
+    logo: https://r2.edui123.com/2025/08/SCR-20250725-jymu.png
+    name: 数的转换
+    style: card-style
+    url: shugai/
+  - categories:
+    - txjh
+    - 1b
+    description: 互动圈选小正方体来“数一数”
+    logo: https://r2.edui123.com/2026/02/xw_20260223195340.png
+    name: 数一数，小正方体有几个
+    style: card-style
+    url: sys/
+  - categories:
+    - txjh
+    - 5b
+    description: 观察物体（三），互动式三视图
+    logo: https://r2.edui123.com/2026/03/xw_20260301202059.png
+    name: 组合正方体
+    style: card-style
+    url: 3d/
+  - categories:
+    - txjh
+    - 5b
+    description: 根据三视图还原组合正方体
+    logo: https://r2.edui123.com/2025/08/SCR-20250725-krnz.png
+    name: 还原组合正方体
+    style: card-style
+    url: hyzft/
+  - categories:
+    - txjh
+    - 5b
+    description: 多个正方体透视图，出题利器，自动吸附对齐
+    logo: https://r2.edui123.com/2025/08/SCR-20250725-ksbp.png
+    name: 摆正方体
+    style: card-style
+    url: bzft/
+  - categories:
+    - txjh
+    - 5b
+    description: 动态判断并演示“6个正方形旋转成正方体”
+    logo: https://r2.edui123.com/2026/02/xw_20260223200959.png
+    name: 围正方体
+    style: card-style
+    url: wzft/
+  - categories:
+    - txjh
+    - 3b
+    description: 认识面积可用，拖动小“正方形”自动吸附
+    logo: https://r2.edui123.com/2025/08/SCR-20250725-kubm.png
+    name: 简单格子
+    style: card-style
+    url: gezi/
+  - categories:
+    - zhsj
+    - 4a
+    description: 可互动操作的烙饼问题
+    logo: https://r2.edui123.com/2025/08/SCR-20250725-laqf.png
+    name: 烙饼问题
+    style: card-style
+    url: lbwt/
+  - categories:
+    - syds
+    - houke
+    description: 在线大屏口算出题答题
+    logo: https://r2.edui123.com/2025/08/SCR-20250725-lbxs.png
+    name: 口算卡片
+    style: card-style
+    url: ks/
+  - categories:
+    - syds
+    - 3a
+    description: 动态“化曲为直”来认识钟面
+    logo: https://r2.edui123.com/2025/11/xw_20251129084822.png
+    name: 简单时钟
+    style: card-style
+    url: zhongmian/
+  - categories:
+    - syds
+    - 3a
+    description: 可拖动可随机，还可以互动挑战的认识时间教学工具
+    logo: https://r2.edui123.com/2025/08/SCR-20250725-lcwb.png
+    name: 简单时钟
+    style: card-style
+    url: clock/
+  - categories:
+    - syds
+    - 3a
+    - xiti
+    description: 认识时间快速批量生成钟面
+    logo: https://r2.edui123.com/2025/08/SCR-20250725-ldsi.png
+    name: 可打印时钟
+    style: card-style
+    url: dyzm/
+  - categories:
+    - syds
+    - 1b
+    description: 能玩的百数表
+    logo: https://r2.edui123.com/2025/08/SCR-20250725-lekn.png
+    name: 百变百数表
+    style: card-style
+    url: bai/
+  - categories:
+    - syds
+    - 5b
+    description: 3的倍数，为什么要看各位上数的和
+    logo: https://r2.edui123.com/2026/03/xw_20260325202958.png.webp
+    name: 3的倍数特征
+    style: card-style
+    url: bs3/
+  - categories:
+    - syds
+    - 5b
+    description: 倍数、质数、平方数，一键筛选可视
+    logo: https://r2.edui123.com/2025/08/SCR-20250725-lewt.png
+    name: 筛数表
+    style: card-style
+    url: shu/
+  - categories:
+    - syds
+    - 5b
+    description: 支持“删”“圈”数来学“数”
+    logo: https://r2.edui123.com/2026/03/xw_20260325204533.png.webp
+    name: 极简百数表
+    style: card-style
+    url: bsb/
+  - categories:
+    - syds
+    - 5b
+    description: 小数碰大数来分解质因数
+    logo: https://r2.edui123.com/2026/03/xw_20260301202303.png
+    name: 数字碰碰乐
+    style: card-style
+    url: fjzys/
+  - categories:
+    - syds
+    description: 圈个 100 试试？
+    logo: https://r2.edui123.com/2025/08/SCR-20250725-lfie.png
+    name: 圈圈小圆点
+    style: card-style
+    url: quan/
+  - categories:
+    - txjh
+    description: 动态演示常见多边形“对折”
+    logo: https://r2.edui123.com/2025/08/SCR-20250725-lfss.png
+    name: 轴对称演示
+    style: card-style
+    url: zdc/
+  - categories:
+    - txjh
+    - 3b
+    description: 互动验证“轴对称图形”
+    logo: https://r2.edui123.com/2026/02/xw_20260223195153.png
+    name: 下面哪些图形是轴对称图形
+    style: card-style
+    url: zdctx/
+  - categories:
+    - tjgl
+    - 5b
+    description: 交互演示“条形”到“折线”统计图
+    logo: https://r2.edui123.com/2025/08/SCR-20250725-lgse.png
+    name: 折线统计图
+    style: card-style
+    url: tjzx/
+  - categories:
+    - tjgl
+    - 6a
+    description: 尝试勾联“条形和扇形统计图”之间关系
+    logo: https://r2.edui123.com/2025/12/xw_20251227164855.png
+    name: 条形变扇形统计图
+    style: card-style
+    url: bsx/
+  - categories:
+    - tjgl
+    description: 虚拟投掷2颗骰子
+    logo: https://r2.edui123.com/2025/11/xw_20251129085418.png
+    name: 虚拟实验室“掷一掷”
+    style: card-style
+    url: zyz/
+  - categories:
+    - txjh
+    - 4a
+    description: 随机生成指定角度，估一估
+    logo: https://r2.edui123.com/2025/08/SCR-20250725-lhok.png
+    name: 角度估算器
+    style: card-style
+    url: jiao/
+  - categories:
+    - txjh
+    description: 能围成吗？
+    logo: https://r2.edui123.com/2025/08/SCR-20250725-lign.png
+    name: 三角形三边关系
+    style: card-style
+    url: bian/
+  - categories:
+    - txjh
+    description: 周长不变，围长方形
+    logo: https://r2.edui123.com/2025/08/SCR-20250725-ljet.png
+    name: 围长方形
+    style: card-style
+    url: zc/
+  - categories:
+    - txjh
+    - 4b
+    description: 利用“平移”解决面积问题
+    logo: https://r2.edui123.com/2026/02/xw_20260223193808.png
+    name: 平移计算图形的面积
+    style: card-style
+    url: pymj/
+  - categories:
+    - txjh
+    - 4b
+    description: 利用“平移”解决周长问题
+    logo: https://r2.edui123.com/2026/02/xw_20260223193821.png
+    name: 平移计算周长的周长
+    style: card-style
+    url: pyzc/
+  - categories:
+    - txjh
+    - 4b
+    description: 动态演示“连续对折3次剪蝴蝶”
+    logo: https://r2.edui123.com/2026/02/xw_20260223194019.png
+    name: 一张纸连续对折3次
+    style: card-style
+    url: lxdz/
+  - categories:
+    - txjh
+    - 3a
+    description: 动态演示两点间有多少条“最短路径”
+    logo: https://r2.edui123.com/2025/08/SCR-20250725-lkgv.png
+    name: 最短路径
+    style: card-style
+    url: lu/
+  - categories:
+    - syds
+    - houke
+    description: 24点出题器
+    logo: https://r2.edui123.com/2025/08/SCR-20250725-lkxr.png
+    name: 决战24点
+    style: card-style
+    url: 24/
+  - categories:
+    - syds
+    - 5b
+    description: 快速分解质因数
+    logo: https://r2.edui123.com/2025/08/SCR-20250725-llvy.png
+    name: 质数流水线
+    style: card-style
+    url: zs/
+  - categories:
+    - syds
+    - 5b
+    description: 快速说出分母是几
+    logo: https://r2.edui123.com/2025/08/SCR-20250725-lmke.png
+    name: 通分
+    style: card-style
+    url: tongfen/
+  - categories:
+    - syds
+    - 5b
+    description: 这是“最简分数”吗？
+    logo: https://r2.edui123.com/2025/08/SCR-20250725-lmyo.png
+    name: 约分
+    style: card-style
+    url: yuefen/
+  - categories:
+    - syds
+    description: 随机显示2个整数，判断乘积的奇偶
+    logo: https://r2.edui123.com/2025/08/SCR-20250725-lnhi.png
+    name: 判断乘积奇偶性
+    style: card-style
+    url: ji/
+  - categories:
+    - txjh
+    - 1b
+    description: 拉“橡皮筋”围多边形
+    logo: https://r2.edui123.com/2026/02/xw_20260223195802.png
+    name: 虚拟钉子板
+    style: card-style
+    url: dzb/
+  - categories:
+    - syds
+    description: 可以玩的“数字顺序”在线小游戏
+    logo: https://r2.edui123.com/2026/02/xw_20260223194704.png
+    name: 数字顺序大对战
+    style: card-style
+    url: szsxddz/
+  - categories:
+    - syds
+    description: 可以玩的“手绘点格棋”
+    logo: https://r2.edui123.com/2026/02/xw_20260223195634.png
+    name: 手绘点格棋
+    style: card-style
+    url: dgq/
+  - categories:
+    - other
+    description: 虚拟互动温度计
+    logo: https://r2.edui123.com/2025/10/xw_20251019190750.png
+    name: 虚拟温度计
+    style: card-style
+    url: wdj/
+  - categories:
+    - other
+    description: 教科版科学三上
+    logo: https://r2.edui123.com/2025/12/xw_20251227165322.png
+    name: 水的沸腾
+    style: card-style
+    url: feiteng/
+  - categories:
+    - other
+    description: 模拟“月相变化规律”，教科版科学三下（原）
+    logo: https://r2.edui123.com/2025/12/xw_20251227165213.png
+    name: 月相变化的规律
+    style: card-style
+    url: yxbh/
+  - categories:
+    - other
+    description: 六年级信息科技“过程与控制”
+    logo: https://r2.edui123.com/2025/12/xw_20251227164631.png
+    name: 组装台灯
+    style: card-style
+    url: zztd/
+  - description: 在线设计双影积木艺术作品
+    logo: ''
+    name: 双影积木
+    style: box2
+    url: https://sombras.app/
+  - description: 现场统计全班生日
+    logo: ''
+    name: 生日条形统计图
+    style: box2
+    url: tjsr/
+  - description: 通过切割长方形的边来学习“乘法分配律”
+    logo: https://r2.edui123.com/logo/bufenji.webp
+    name: 乘法分配律
+    style: box2
+    url: https://apps.mathlearningcenter.org/partial-product-finder/
+  has_filter: true
+  icon: icon-tag
+  id: 课中互动
+  name: 课中互动
+- entries:
+  - description: 快速音视频逐字稿、提取课件等
+    logo: https://r2.edui123.com/2024/04/tong-yi-qian-wen.webp
+    name: 通义千问
+    style: box2
+    url: https://tongyi.aliyun.com/
+  - description: 音视频转文字，逐字稿同步查看
+    logo: ''
+    name: 飞书妙记
+    style: box2
+    url: https://www.feishu.cn/product/minutes
+  - description: 批量 DeepSeek 自动化表格
+    logo: https://r2.edui123.com/2025/03/feishu.jpeg
+    name: 飞书多维表格
+    style: box2
+    url: https://i0l33avgq1.feishu.cn/base/WhB4bh0pIadKR3sTkT1cJh5lntg
+  - description: 学术研究利器
+    logo: https://r2.edui123.com/2024/04/zhi-pu-qing-yan-1.webp
+    name: 秘塔 AI 搜索
+    style: box2
+    url: https://metaso.cn/
+  has_filter: false
+  icon: icon-tag
+  id: 课后深思
+  name: 课后深思
+- entries:
+  - description: AI对话一键转Word，原样保留精美排版
+    logo: https://r2.edui123.com/2025/08/SCR-20250824-lums.png
+    name: AI对话一键转Word
+    style: card-style
+    url: word/
+  - description: 告别手动修改 .txt --> .html
+    logo: https://r2.edui123.com/2026/02/xw_20260223201507.png
+    name: 自制“在线网页编辑器”
+    style: card-style
+    url: https://html.edui123.com/
+  - description: 点选字号、字体、材质等，生成创意文字提示词
+    logo: https://r2.edui123.com/2025/08/SCR-20250824-luiu.png
+    name: 创意文字提示词生成
+    style: card-style
+    url: jm/
+  - description: 在线生成云朵字，中英文拼音都行，板贴自由
+    logo: https://r2.edui123.com/2025/08/SCR-20250824-ltqj.png
+    name: 云朵字生成器
+    style: card-style
+    url: ydz/
+  - description: 支持多作业同时登记统计，表情包模式
+    logo: https://r2.edui123.com/2025/08/SCR-20250824-ltxr.png
+    name: 作业登记表情包
+    style: card-style
+    url: zy/
+  - description: 高样子，高自定义的大转盘
+    logo: https://r2.edui123.com/2025/08/SCR-20250824-luap.png
+    name: 幸运大转盘
+    style: card-style
+    url: dzp/
+  - description: 小学数学单元教学梳理及互动工具
+    logo: ''
+    name: 数学单元教学梳理
+    style: box2
+    url: https://t6n7wbfcuv.feishu.cn/wiki/U4XywJkZLib860kN4yzckf7lnYd
+  - description: 个人公众号十分推荐
+    logo: https://r2.edui123.com/2025/06/edui123.jpg
+    name: 五木严选
+    style: box2
+    tooltip: https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzI2MTM3NTU1NA==&action=getalbum&album_id=4136219878418022408#wechat_redirect
+    url: https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzI2MTM3NTU1NA==\u0026action=getalbum\u0026album_id=4136219878418022408#wechat_redirect
+  - description: 内置近百款优质文字提示词，可一键生成创意文字设计
+    logo: https://r2.edui123.com/2025/04/cyzt.jpg
+    name: 创意字体设计
+    style: box2
+    url: https://www.coze.cn/s/3LXtmi5l8Nw/
+  - description: 系统分析匹配多元风格，可一键生成创意海报设计
+    logo: https://r2.edui123.com/2025/04/cyhb.jpg
+    name: 创意海报设计
+    style: box2
+    url: https://www.coze.cn/s/OIy70exSj1c/
+  - description: 快速生成立体纸雕绘本图片
+    logo: https://r2.edui123.com/2025/05/ltzd.jpg
+    name: 立体纸雕绘本
+    style: box2
+    url: https://www.coze.cn/s/p8FhD-yZey4/
+  - description: 想要什么公式，直说就行，一键下载透明公式图片
+    logo: ''
+    name: 公式图片生成
+    style: box2
+    url: https://doubao.com/bot/3YFsU45X
+  - description: 深圳市福田区 AI 先锋队
+    logo: ''
+    name: 教师AI应用手册2.0
+    style: box2
+    url: https://docs.qq.com/doc/DSG9SWFpjVXl3aHZ1
+  has_filter: false
+  icon: icon-tag
+  id: 案例优选
+  name: 案例优选
+- entries:
+  - description: 本网站个人公众号
+    logo: https://r2.edui123.com/2025/06/edui123.jpg
+    name: 五木瞎折腾
+    style: box2
+    tooltip: <img src='https://r2.edui123.com/2025/06/edui123.jpg' width='148'>
+    url: ''
+  - description: 华南师范大学焦建利教授的个人公众号
+    logo: https://edui123.com/res/logos/ET2018A.jpg
+    name: EduTech自留地
+    style: box2
+    tooltip: <img src='https://edui123.com/res/logos/ET2018A.jpg' width='148'>
+    url: ''
+  - description: 主题为信息技术和学科教学融合应用，坚持每日一更，每一篇都很用心。
+    logo: https://r2.edui123.com/2025/06/kejianlaoshi.png
+    name: 课件老师
+    style: box2
+    tooltip: <img src='https://r2.edui123.com/2025/06/kejianlaoshi.png' width='148'>
+    url: ''
+  - description: 技术狂热与编程爱好者，一线教师，AI时代为教师赋能提效
+    logo: https://r2.edui123.com/2025/06/xuezhiyuanfa.jpeg
+    name: 学之源法
+    style: box2
+    tooltip: <img src='https://r2.edui123.com/2025/06/xuezhiyuanfa.jpeg' width='148'>
+    url: ''
+  has_filter: false
+  icon: icon-tag
+  id: 公号推荐
+  name: 公号推荐
+- entries:
+  - description: 字节跳动旗下 AI 编程软件
+    logo: ''
+    name: Trae AI
+    style: box2
+    url: https://www.trae.com.cn/
+  - description: 深度求索
+    logo: https://r2.edui123.com/2025/03/deepseek.jpeg
+    name: 深度求索 DeepSeek
+    style: box2
+    url: https://chat.deepseek.com/
+  - description: 多模态、AI 云盘、AI 电脑
+    logo: https://r2.edui123.com/2024/04/dou-bao.webp
+    name: 豆包
+    style: box2
+    url: https://www.doubao.com/
+  - description: （APP）解题答疑、 作业批改和写作辅导
+    logo: https://r2.edui123.com/2024/04/dou-bao.webp
+    name: 豆包爱学
+    style: box2
+    url: ''
+  - description: 免费的在线AI检测助手
+    logo: ''
+    name: 腾讯朱雀AI文本检测
+    style: box2
+    url: https://matrix.tencent.com/ai-detect/
+  - description: 像老师一样一步步引导学生思考， 听不懂时随时问。
+    logo: https://r2.edui123.com/logo/xrs.png
+    name: 九章随时问
+    style: box2
+    url: https://www.mathgpt.com/
+  - description: 懂你情绪的虚拟伙伴
+    logo: https://r2.edui123.com/logo/ljlys.png
+    name: 林间聊愈室
+    style: box2
+    url: https://xindaoapp.com.cn/
+  - description: 网页翻译插件， 支持在线双语对照
+    logo: https://r2.edui123.com/logo/cjsfy.png
+    name: 沉浸式翻译
+    style: box2
+    url: https://immersivetranslate.com/zh-Hans/
+  - description: 自带满血 DeepSeek
+    logo: https://r2.edui123.com/logo/wxsrf.png
+    name: 微信输入法
+    style: box2
+    url: https://z.weixin.qq.com/
+  - description: （APP）小红书旗下AI 搜索
+    logo: https://r2.edui123.com/2025/03/diandian.webp
+    name: 点点
+    style: box2
+    url: ''
+  - description: 腾讯旗下可搜索微信公众号文章
+    logo: https://r2.edui123.com/2025/03/hunyuan.jpeg
+    name: 元宝
+    style: box2
+    url: https://yuanbao.tencent.com/
+  - description: 文字转语音，去除音频中的背景噪音，获得清晰纯净的人声
+    logo: ''
+    name: MiniMax 语音
+    style: box2
+    url: https://www.minimaxi.com/audio
+  - description: 自然人声般的语音效果
+    logo: ''
+    name: TTS Omni
+    style: box2
+    url: https://www.ttsomni.com/zh
+  - description: 文字转语音
+    logo: https://r2.edui123.com/logo/hailuo.png
+    name: 海螺语音
+    style: box2
+    url: https://hailuoai.com/audio
+  - description: 字节跳动旗下生图生视频
+    logo: https://r2.edui123.com/2025/03/jim.jpeg
+    name: 即梦
+    style: box2
+    url: https://jimeng.jianying.com/
+  - description: 一句话让照片动起来
+    logo: https://r2.edui123.com/logo/keling.jpeg
+    name: 可灵
+    style: box2
+    url: https://app.klingai.com/cn/
+  - description: 数字人播报、文本配音等
+    logo: https://r2.edui123.com/logo/zenvideo.ico
+    name: 腾讯智影云剪辑
+    style: box2
+    url: https://zenvideo.qq.com/
+  - description: 文本可视化
+    logo: https://r2.edui123.com/2025/04/napkin.png
+    name: Napkin AI
+    style: box2
+    url: https://app.napkin.ai/
+  - description: 文章转个性化卡片
+    logo: https://r2.edui123.com/2025/04/3min.png
+    name: 3MinCard
+    style: box2
+    url: https://card.3min.top/new
+  - description: 免费在线 AI 社区
+    logo: ''
+    name: 通往AGI之路
+    style: box2
+    url: https://www.waytoagi.com/zh
+  - description: 1000+ AI工具集合，国内外AI工具集导航大全
+    logo: ''
+    name: AI工具集
+    style: box2
+    url: https://ai-bot.cn/
+  - description: 智能体开发
+    logo: https://r2.edui123.com/2024/04/coze.webp
+    name: 扣子
+    style: box2
+    url: https://www.coze.cn/
+  has_filter: false
+  icon: icon-tag
+  id: 更多收录
+  name: 更多收录
+- entries:
+  - description: ''
+    logo: https://r2.edui123.com/2024/04/zhi-pu-qing-yan.webp
+    name: 智谱清言
+    style: box2
+    url: https://chatglm.cn/main/detail
+  - description: ''
+    logo: https://r2.edui123.com/2024/04/kimi.webp
+    name: Kimi
+    style: box2
+    url: https://kimi.moonshot.cn/
+  - description: ''
+    logo: https://r2.edui123.com/2024/04/wen-xin-yi-yan.webp
+    name: 文心一言
+    style: box2
+    url: https://yiyan.baidu.com/
+  - description: ''
+    logo: https://r2.edui123.com/2024/04/hun-yuan.webp
+    name: 混元
+    style: box2
+    url: https://hunyuan.tencent.com/bot
+  - description: ''
+    logo: https://r2.edui123.com/2024/04/xing-huo.webp
+    name: 星火
+    style: box2
+    url: https://xinghuo.xfyun.cn/
+  - description: ''
+    logo: https://r2.edui123.com/2024/04/bai-chuan.webp
+    name: 百川
+    style: box2
+    url: https://www.baichuan-ai.com/
+  - description: ''
+    logo: https://r2.edui123.com/2024/04/shang-liang.webp
+    name: 商量
+    style: box2
+    url: https://chat.sensetime.com/
+  - description: ''
+    logo: https://r2.edui123.com/2024/04/yue-wen.webp
+    name: 跃问
+    style: box2
+    url: https://stepchat.cn/
+  - description: ''
+    logo: https://r2.edui123.com/2024/04/wan-zhi.webp
+    name: 万知
+    style: box2
+    url: https://wanzhi.com/
+  - description: ''
+    logo: https://r2.edui123.com/2024/04/dify.webp
+    name: Dify
+    style: box2
+    url: https://dify.ai/
+  - description: ''
+    logo: https://r2.edui123.com/2024/04/tian-gong-ai.webp
+    name: 天工 AI
+    style: box2
+    url: https://search.tiangong.cn/
+  has_filter: false
+  icon: icon-tag
+  id: 备用留存
+  name: 备用留存
+- entries:
+  - description: 课文朗读
+    logo: https://r2.edui123.com/2025/03/gjzhpt.png
+    name: 中小学语文示范诵读库
+    style: box2
+    url: https://szyb.smartedu.cn/library/18cd1ab4-5560-472f-953a-85de88736aa2/catalog?defaultTag=81e17dbb-837d-43bf-9baa-7fac2c16725e
+  - description: 语文一上识字表 280 字过关
+    logo: https://r2.edui123.com/logo/shizi.webp
+    name: 认读小能手
+    style: box2
+    url: renzi/
+  - description: 自动朗读语文书后“词语表”
+    logo: ''
+    name: 词语听写
+    style: box2
+    url: tingxie/
+  - description: 一上“写字表”书法视频课件
+    logo: ''
+    name: 胡三元书法视频
+    style: box2
+    url: https://13.r302.cc/24epjWZ
+  - description: 语数英字帖在线生成下载
+    logo: https://r2.edui123.com/logo/danmoshui.png
+    name: 淡墨水字帖
+    style: box2
+    url: https://danmoshui.com/
+  - description: 每个人都能写出一手漂亮的字
+    logo: https://r2.edui123.com/logo/z2zt.png
+    name: 字帖生成工具
+    style: box2
+    url: https://paper.z2h.cn/
+  - description: 在线生成并打印描字帖、笔顺描写贴和常用字体模板
+    logo: https://edui123.com/res/logos/toollu.png
+    name: 字帖生成器
+    style: box2
+    url: https://tool.lu/copybook/index.html
+  - description: 自定义打印纸生成器
+    logo: https://r2.edui123.com/2025/04/zyw.webp
+    name: 纸由我
+    style: box2
+    url: https://paperme.toolooz.com/
+  - description: 小学生课外阅读书大全
+    logo: ''
+    name: 儿童文学阅读
+    style: box2
+    url: https://www.ppzuowen.com/book/
+  - description: 笔顺动画和练习
+    logo: https://edui123.com/res/logos/xuebihua.png
+    name: 学笔画
+    style: box2
+    url: xuebihua/
+  - description: 在线猜字，汉兜 Wordle
+    logo: https://r2.edui123.com/logo/handou.svg
+    name: 猜四字词语
+    style: box2
+    url: https://handle.antfu.me/
+  - description: 在线猜成语
+    logo: https://edui123.com/res/logos/chengyu-w.png
+    name: 猜成语
+    style: box2
+    url: chengyu/
+  - description: 古诗连连看
+    logo: ''
+    name: 古诗连词
+    style: box2
+    url: https://poetrystrands.com/zh
+  - description: 汉字源在线查询
+    logo: ''
+    name: 字统网
+    style: box2
+    url: https://zi.tools/
+  - description: 免费在线辞典
+    logo: https://edui123.com/res/logos/zdic.png
+    name: 汉典
+    style: box2
+    url: https://www.zdic.net/
+  - description: 一次性生成一组成语接龙组合
+    logo: https://edui123.com/res/logos/chengyu.png
+    name: 成语接龙机器人
+    style: box2
+    url: https://www.xiaohui.com/chengyu/
+  - description: 根据简单的文字描述，推荐符合描述的词语
+    logo: https://r2.edui123.com/logo/sydy.webp
+    name: 深言达意
+    style: box2
+    url: https://shenyandayi.com/
+  - description: Ai诗歌创作，来自清华的人工智能
+    logo: https://r2.edui123.com/2023/06/jiuge.png
+    name: 九歌
+    style: box2
+    url: https://jiuge.thunlp.org/
+  - description: 用AI深度学自动对对联
+    logo: ''
+    name: 自动对对联
+    style: box2
+    url: https://ai.binwang.me/couplet/
+  - description: 五四至今的所有流派
+    logo: https://r2.edui123.com/logo/poetry.ico
+    name: 现代诗歌语料库
+    style: box2
+    url: https://www.chinese-poetry.org/
+  - description: 诗词狂热者创建的检索网站
+    logo: https://edui123.com/res/logos/souyun.png
+    name: 搜韵网
+    style: box2
+    url: https://sou-yun.cn/
+  - description: 检索和阅读古籍
+    logo: https://r2.edui123.com/logo/sdgj.ico
+    name: 识典古籍
+    style: box2
+    url: https://www.shidianguji.com/
+  - description: 全球漢籍影像開放集成系統
+    logo: https://r2.edui123.com/logo/fwenxianxue.webp
+    name: 全球漢籍影像開放集成系統
+    style: box2
+    url: https://guji.wenxianxue.cn/
+  - description: 一个自由开放的在线古籍图书馆
+    logo: https://edui123.com/res/logos/shuge.jpg
+    name: 书格
+    style: box2
+    url: https://new.shuge.org/
+  - description: 句对齐文白对照读懂典籍
+    logo: https://r2.edui123.com/logo/dudianji.ico
+    name: ‎读典籍
+    style: box2
+    url: https://web.dudianji.com/
+  - description: 古籍检索工具
+    logo: https://r2.edui123.com/logo/cnkgraph.webp
+    name: 知识图谱
+    style: box2
+    url: https://cnkgraph.com/
+  - description: 听一听不同地方的乡音吧
+    logo: https://r2.edui123.com/logo/fanyufy.ico
+    name: 汉语方言发音字典
+    style: box2
+    url: https://zh.voicedic.com/
+  - description: 方言地图
+    logo: https://r2.edui123.com/logo/fangyanditu.webp
+    name: 收录了全国多地的方言和民谣，可搜索查询预览，还内置游戏模式
+    style: box2
+    url: https://dialect.quotemap.site/gallery
+  - description: 单词匹配网页小游戏，内置丰富的词库
+    logo: ''
+    name: 英语单词消消乐
+    style: box2
+    url: https://englishxxl.cn/
+  has_filter: false
+  icon: icon-tag
+  id: 语言文学
+  name: 语言文学
+- entries:
+  - description: 2024新教材里1～10数字PDF
+    logo: ''
+    name: 数字 1~10 描红练习
+    style: box2
+    url: https://wwfi.lanzouj.com/ig3hU29b5x0b
+  - description: 在线口算题卡生成
+    logo: https://r2.edui123.com/logo/keben.ico
+    name: 口算题卡
+    style: box2
+    url: http://www.kebendashi.com/
+  - description: 网页版计算器
+    logo: https://edui123.com/res/logos/calculator.png
+    name: 计算器
+    style: box2
+    url: calculator/
+  - description: 界面精美、功能全面、开箱即玩的在线数独游戏。
+    logo: https://r2.edui123.com/logo/sudoku.png.webp
+    name: 数独酷
+    style: box2
+    url: https://sudoku.sinqi.tools/zh
+  - description: 在线数独练习
+    logo: https://edui123.com/res/logos/shudu.jpg
+    name: 数独
+    style: box2
+    url: https://sudoku.com/zh
+  - description: 扫雷 Win98 复古版
+    logo: https://r2.edui123.com/logo/saolei.webp
+    name: 扫雷
+    style: box2
+    url: https://ohminesweeper.online/
+  - description: 多种模式、专业教程的扫雷
+    logo: https://r2.edui123.com/logo/minesweeper.webp
+    name: 扫雷Online
+    style: box2
+    url: https://minesweeper.online/cn/
+  - description: 在线玩欧式几何的乐趣
+    logo: https://r2.edui123.com/logo/chigui.webp
+    name: 尺规作图
+    style: box2
+    url: https://www.euclidea.xyz/en/game/packs
+  - description: 在线计算画几何
+    logo: https://r2.edui123.com/logo/geogebra.webp
+    name: Geogebar 数学画板
+    style: box2
+    url: https://www.geogebra.org/calculator
+  - description: 在线计算、画几何
+    logo: https://r2.edui123.com/logo/desmos.ico
+    name: Desmos 数学画板
+    style: box2
+    url: https://www.desmos.com/geometry-beta?lang=zh-CN
+  - description: 微软推出的在线数学求解器
+    logo: ''
+    name: 微软数学求解器
+    style: box2
+    url: https://mathsolver.microsoft.com/
+  - description: 通过可视化的方式来学习统计学
+    logo: https://r2.edui123.com/logo/mathsolver.webp
+    name: 看见统计
+    style: box2
+    url: https://seeing-theory.brown.edu/cn.html
+  - description: 数学分形图
+    logo: https://r2.edui123.com/logo/fractal.webp
+    name: 分形花园
+    style: box2
+    url: https://www.fractal.garden/
+  - description: 在线游玩七巧板益智小游戏
+    logo: https://r2.edui123.com/logo/blocks.webp
+    name: 七巧板
+    style: box2
+    url: https://blocks.ovh/
+  - description: 随机生成一个1到100之间的数。看你能否在更短的时间内猜出它。
+    logo: ''
+    name: 猜猜我是几
+    style: box2
+    url: caishu/
+  - description: 看谁能画个 100% 的圆
+    logo: ''
+    name: 画圆圈
+    style: box2
+    url: yuan/
+  - description: 手绘一个圆，创建属于你的完美无限值： π ！
+    logo: ''
+    name: 手绘一个圆
+    style: box2
+    url: pi/
+  - description: 在线互动及自动演示
+    logo: ''
+    name: 汉诺塔
+    style: box2
+    url: hnt/
+  - description: 随机生成在线平面迷宫
+    logo: https://r2.edui123.com/logo/maze.webp
+    name: 在线迷宫
+    style: box2
+    url: https://maze.toys/
+  has_filter: false
+  icon: icon-tag
+  id: 数学思维
+  name: 数学思维
+- entries:
+  - description: 专业的在线打字练习平台
+    logo: ''
+    name: 哪吒打字2025
+    style: box2
+    url: https://www.nezhadazi.com/
+  - description: 专业的在线打字练习平台
+    logo: https://r2.edui123.com/2025/04/dzy.webp
+    name: 打字鸭
+    style: box2
+    url: https://daziya.com/courses/
+  - description: 指法输入中文打字俱乐部
+    logo: https://r2.edui123.com/logo/edclub.webp
+    name: 习字丛林
+    style: box2
+    url: https://www.edclub.com/zh/library/%E4%B9%A0%E5%AD%97%E4%B8%9B%E6%9E%97
+  - description: 免费 3D 打印模型
+    logo: https://r2.edui123.com/logo/makerworld.webp
+    name: MakerWorld 免费打印模型
+    style: box2
+    url: https://makerworld.com/zh
+  - description: 让科技知识在网上和生活中流行
+    logo: https://edui123.com/res/logos/kepu.png
+    name: 科普中国网
+    style: box2
+    url: https://www.kepuchina.cn/
+  - description: 国家级公益性科普服务平台
+    logo: https://edui123.com/res/logos/zgszkjg.png
+    name: 中国数字科技馆
+    style: box2
+    url: https://www.cdstm.cn/
+  - description: 用视频捕捉化学反应中的缤纷色彩和微妙细节
+    logo: https://r2.edui123.com/logo/cxhx.webp
+    name: 重现化学
+    style: box2
+    url: https://www.envisioningchemistry.cn/
+  - description: 高颜值化学必备小工具
+    logo: https://r2.edui123.com/logo/ptysb.webp
+    name: 元素周期表Pro
+    style: box2
+    url: https://pt.ziziyi.com/
+  - description: 标识出了1980年后大于5.2级的地震
+    logo: https://r2.edui123.com/logo/sjdzdt.webp
+    name: 世界地震地图
+    style: box2
+    url: https://seismic-explorer.concord.org/
+  - description: 在线地球模型
+    logo: ''
+    name: 3D地球模型
+    style: box2
+    url: https://3d-app.yunser.com/earth
+  - description: 在地图中点击对应的省份
+    logo: https://r2.edui123.com/logo/geoguessr.webp
+    name: 我们省在哪里
+    style: box2
+    url: https://www.geoguessr.com/seterra/zh/vgp/3380
+  - description: 嫦娥二号发布的全月影像图制作
+    logo: ''
+    name: 月球地图
+    style: box2
+    url: https://ce2.greensea.org/
+  - description: 食物营养成分与营养工具
+    logo: ''
+    name: 唤醒食物
+    style: box2
+    url: https://www.foodwake.com/
+  - description: 用网页滚动形式展示了从地球到宇宙深空的距离
+    logo: https://edui123.com/res/logos/tiankong.png
+    name: 天空有多高
+    style: box2
+    url: http://www.secaibi.com/howbigisspace/
+  - description: 直观查看全球天气状况的网站
+    logo: https://r2.edui123.com/logo/nullschool.ico
+    name: Zoom Earth 天气
+    style: box2
+    url: https://earth.nullschool.net/zh-cn/
+  - description: 风、气象、海洋状况的全球气候地图
+    logo: https://r2.edui123.com/logo/nullschool.ico
+    name: Earth 地球
+    style: box2
+    url: https://earth.nullschool.net/zh-cn/
+  - description: 一个全国省份识记的小测验网站。根据随机显示的省份名，点击地图中对应位置。
+    logo: ''
+    name: 我们省在哪里
+    style: box2
+    url: https://edui123.com/shengfen/
+  - description: 2000多种生物的 3D 模型。
+    logo: ''
+    name: 生物 3D 模型
+    style: box2
+    url: https://sketchfab.com/ffishAsia-and-floraZia
+  - description: 实时动态显示当前中国人口
+    logo: https://r2.edui123.com/logo/countrymeters.webp
+    name: 中国人口实时统计
+    style: box2
+    url: https://countrymeters.info/cn/China
+  - description: 实时显示 Starlink 卫星的位置，目前有4000多颗
+    logo: https://r2.edui123.com/logo/starlink.webp
+    name: Starlink 卫星覆盖图
+    style: box2
+    url: https://satellitemap.space/
+  has_filter: false
+  icon: icon-tag
+  id: 信息科技
+  name: 信息科技
+- entries:
+  - description: 唐代建筑线上特展
+    logo: ''
+    name: 大唐营造
+    style: box2
+    url: https://news.cgtn.com/event/2025/tang-architecture/index.html#/building-design
+  - description: 故宫开放186万藏品的数据库
+    logo: https://r2.edui123.com/logo/pano.webp
+    name: 故宫博物院藏品
+    style: box2
+    url: https://zm-digicol.dpm.org.cn/
+  - description: 在线浏览全景3D故宫
+    logo: https://r2.edui123.com/logo/pano.webp
+    name: 全景故宫
+    style: box2
+    url: https://pano.dpm.org.cn/
+  - description: 敦煌研究院出品
+    logo: https://r2.edui123.com/logo/dunhuang.webp
+    name: 数字敦煌
+    style: box2
+    url: https://www.e-dunhuang.com/
+  - description: 超10万张无水印超高清世界名画免费下
+    logo: https://r2.edui123.com/logo/nbfox.webp
+    name: 无水印世界名画
+    style: box2
+    url: https://www.nbfox.com/topics/world-famous-paintings/
+  - description: 中国美术学院出品
+    logo: ''
+    name: 皮影数字博物馆
+    style: box2
+    url: http://shadow.caa.edu.cn/
+  - description: 用鼠标导航，一路在金字塔内部漫游
+    logo: https://r2.edui123.com/logo/mused.webp
+    name: 走进 3D 吉萨大金字塔
+    style: box2
+    url: https://giza.mused.org/zh-hans/guided/335/da-jin-zi-ta-nei-bu
+  - description: 线上参观陕西博物馆，360度展示
+    logo: ''
+    name: 陕西博物馆实景浏览
+    style: box2
+    url: https://720yun.com/vr/3e22dasfmlw
+  - description: 在线浏览卢浮宫
+    logo: https://r2.edui123.com/logo/louvre.webp
+    name: 卢浮宫建筑群
+    style: box2
+    url: https://www.louvre.fr/zh-hans/tansuofaxian/lufugongjianzhuqun
+  - description: 世界之美, 记录细节！
+    logo: ''
+    name: 千亿像素看中国
+    style: box2
+    url: http://www.bigpixel.cn/
+  - description: 全球航拍爱好者和专业摄影师的作品社区
+    logo: ''
+    name: 天空之城
+    style: box2
+    url: https://www.skypixel.com/
+  - description: 海量全面精美的VR全景旅游景点介绍
+    logo: ''
+    name: 指尖上
+    style: box2
+    url: https://www.zhijianshang.com/
+  - description: 全方位、多角度欣赏云彩
+    logo: https://r2.edui123.com/logo/ianfisherart.webp
+    name: 云彩图片集
+    style: box2
+    url: https://www.ianfisherart.com/gallery/painting
+  - description: 权威的历史人物传记网站
+    logo: https://r2.edui123.com/logo/renwuzhi.ico
+    name: 人物志
+    style: box2
+    url: https://renwuzhi.wiki/
+  - description: 提供全球城市历史气象数据、温度趋势分析和气温统计信息
+    logo: ''
+    name: 历史气温数据查询
+    style: box2
+    url: https://historicaltemperature.org/
+  - description: 以AI知识图谱为核心引擎，展现历史内容
+    logo: https://edui123.com/res/logos/allhistory.png
+    name: 全历史
+    style: box2
+    url: https://www.allhistory.com/
+  - description: 点击具体的朝代，就能观看精选的讲解视频
+    logo: ''
+    name: 历朝代视频讲解
+    style: box2
+    url: https://historyline.19921014.xyz/
+  - description: 上海图书馆旗下家谱查询平台
+    logo: ''
+    name: 中国家谱知识服务平台
+    style: box2
+    url: https://jiapu.library.sh.cn/
+  has_filter: false
+  icon: icon-tag
+  id: 艺术历史
+  name: 艺术历史
+- entries:
+  - description: 当年节气查询
+    logo: https://edui123.com/res/logos/jieqi.png
+    name: 二十四节气
+    style: box2
+    url: https://jieqi.51240.com/
+  - description: 收录205个国家和地区的数据
+    logo: https://r2.edui123.com/logo/guoge.webp
+    name: 世界各国国歌、国旗和国徽
+    style: box2
+    url: https://guo.ge/
+  - description: 查看全国铁路的路线图
+    logo: ''
+    name: 中国铁路地图
+    style: box2
+    url: http://cnrail.geogv.org/zhcn/
+  - description: 展示中国部分城市地铁线路的可视化应用
+    logo: ''
+    name: 中国城市地铁可视化
+    style: box2
+    url: https://subway.cuvii.dev/
+  - description: 看动画，学折纸艺术
+    logo: https://r2.edui123.com/logo/origami-club.ico
+    name: 折纸俱乐部
+    style: box2
+    url: http://cn.origami-club.com/
+  - description: 儿童折纸大全，分享手工折纸的乐趣
+    logo: ''
+    name: 爱折纸网
+    style: box2
+    url: https://www.aizhezhi.com/
+  - description: 汇集了几十种纸飞机的折法，从简单到复杂，都有详细的步骤图
+    logo: https://edui123.com/res/logos/zfj.png
+    name: 纸飞机
+    style: box2
+    url: https://foldnfly.com/#/1-1-1-1-1-1-1-1-2
+  has_filter: false
+  icon: icon-tag
+  id: 综合百科
+  name: 综合百科
+- entries:
+  - description: 视觉错觉 & 大脑扭曲
+    logo: ''
+    name: 光学玩具
+    style: box2
+    url: cuojue/
+  - description: 酷炫光影对称作图
+    logo: ''
+    name: 丝绸（Silk）
+    style: box2
+    url: silk/
+  - description: 根据中国公布的最新出生人口数据，计算出生在某地区的可能性。
+    logo: ''
+    name: 投胎模拟器
+    style: box2
+    url: https://toutai.cc/
+  - description: 在线捏泡泡膜，听个响
+    logo: ''
+    name: 虚拟泡泡膜
+    style: box2
+    url: nie/
+  - description: 经典怀旧 Windows 系统自带画板工具
+    logo: ''
+    name: WIN画板
+    style: box2
+    url: https://jspaint.app/
+  - description: 优雅的像素画工具
+    logo: ''
+    name: 像素画
+    style: box2
+    url: pixxel/
+  - description: 最美在线钢琴应用
+    logo: https://edui123.com/res/logos/piano.jpg
+    name: 自由钢琴
+    style: box2
+    url: https://www.autopiano.cn/
+  - description: 敲打出你自己的旋律
+    logo: https://edui123.com/res/logos/jzg.png
+    name: 架子鼓
+    style: box2
+    url: http://guozhivip.com/jzg/
+  - description: 神经网络能学会辨识涂鸦
+    logo: https://edui123.com/res/logos/autodraw.png
+    name: 智能简笔画
+    style: box2
+    url: https://www.autodraw.com/
+  - description: 在线AI识别简笔画工具
+    logo: https://edui123.com/res/logos/autodraw.png
+    name: 快速涂鸦
+    style: box2
+    url: https://quickdraw.withgoogle.com/
+  - description: AI 把你的涂鸦变成精美的图像
+    logo: ''
+    name: 涂鸦扩散
+    style: box2
+    url: https://scribblediffusion.com/
+  - description: 在线3D魔方还原
+    logo: https://edui123.com/res/logos/cube1.png
+    name: 3D魔方还原
+    style: box2
+    url: cube/
+  - description: 排除未知块背后的黑洞
+    logo: ''
+    name: 扫清黑洞
+    style: box2
+    url: https://proxx.app/
+  - description: 会飞的井字棋
+    logo: https://edui123.com/res/logos/jingziqi.png
+    name: 井字棋
+    style: box2
+    url: jing/
+  - description: 经典自制黑白棋
+    logo: ''
+    name: 黑白棋
+    style: box2
+    url: hbq/
+  - description: 免费、开源、没有广告、支持多语言的在线国际象棋游戏
+    logo: https://edui123.com/res/logos/lichess.png
+    name: 在线国际象棋
+    style: box2
+    url: https://lichess.org/
+  - description: 把相同颜色的点都连接起来
+    logo: https://edui123.com/res/logos/lianxian.jpg
+    name: 连线 Play Lines
+    style: box2
+    url: https://lines.frvr.com/
+  - description: 在线版
+    logo: https://edui123.com/res/logos/tetris.jpg
+    name: 俄罗斯方块
+    style: box2
+    url: tetris/
+  - description: 在线版
+    logo: https://edui123.com/res/logos/tanchishe.jpg
+    name: 贪吃蛇
+    style: box2
+    url: https://playsnake.org/
+  - description: 对应 Apple app store 里的 Euclidea3 游戏
+    logo: https://fastly.jsdelivr.net/gh/lmm214/Euclidea/v1/stylesheets/favicon.png
+    name: Euclidea3 解法
+    style: box2
+    url: euclidea/
+  - description: 可以投递饲料，吸引金鱼
+    logo: ''
+    name: 在线养鱼
+    style: box2
+    url: https://goldfishies.com/
+  - description: ''
+    logo: ''
+    name: 萌猫弹琴
+    style: box2
+    url: http://tool.mkblog.cn/bongocat/
+  - description: 互动式的地球，上面有全世界海底光缆
+    logo: ''
+    name: 全球海底光缆
+    style: box2
+    url: https://he.net/3d-map/
+  - description: 波斯波利斯是古代波斯帝国的首都
+    logo: ''
+    name: 波斯波利斯
+    style: box2
+    url: https://persepolis.getty.edu/
+  - description: 第一视觉全景虚拟漫游太空站
+    logo: ''
+    name: 中国空间站漫游
+    style: box2
+    url: https://roam.cdstm.cn/roam/
+  - description: 自由度极高的古城镇建造游戏
+    logo: ''
+    name: 城镇叠叠乐
+    style: box2
+    url: https://oskarstalberg.com/Townscaper/
+  - description: 在线挑战 3D 俄罗斯方块
+    logo: ''
+    name: 3D 俄罗斯方块
+    style: box2
+    url: https://project.threejs-tetris-react.rylan.cn/
+  - description: 堆个沙子也是艺术家
+    logo: ''
+    name: 堆沙子游戏
+    style: box2
+    url: https://thisissand.com/
+  - description: 自动进行对称绘图，发光线条非常科幻酷炫
+    logo: ''
+    name: 对称绘图
+    style: box2
+    url: http://weavesilk.com/
+  - description: 丰富的免费在线游戏，从单人休闲到多人合作
+    logo: ''
+    name: Poki
+    style: box2
+    url: https://poki.com/zh
+  has_filter: false
+  icon: icon-tag
+  id: 趣味互动
+  name: 趣味互动
+- entries:
+  - description: 支持随便画画、画脑图、工作流程图
+    logo: ''
+    name: Drawnix 白板工具
+    style: box2
+    url: https://drawnix.com/
+  - description: 极简在线白板
+    logo: ''
+    name: 白板1.0
+    style: box2
+    url: bb/
+  - description: 微信文件传输助手，手机电脑轻松互传文件。
+    logo: https://edui123.com/res/logos/wx.png
+    name: 文件传输
+    style: box2
+    url: https://filehelper.weixin.qq.com/
+  - description: 极简分秒计时器
+    logo: https://edui123.com/res/logos/time.png
+    name: 分秒计时器
+    style: box2
+    url: time/
+  - description: 每月重要节日
+    logo: ''
+    name: 每月重要节日
+    style: box2
+    url: jieri/
+  - description: 随时随地打开，开启专注力训练
+    logo: https://edui123.com/res/logos/schulte.png
+    name: 舒尔特方格
+    style: box2
+    url: schulte/
+  - description: 适合3+岁的孩子发展逻辑语言技能
+    logo: ''
+    name: 贾斯纳的猫
+    style: box2
+    url: cat/
+  has_filter: false
+  icon: icon-tag
+  id: 课堂管理
+  name: 课堂管理
+- entries:
+  - description: 微课、教材一应俱全
+    logo: https://edui123.com/res/logos/zxxedu.png
+    name: 国家智慧教育平台
+    style: box2
+    url: https://www.zxx.edu.cn
+  - description: 人教社中小学电子教材
+    logo: ''
+    name: 人教社中小学电子教材
+    style: box2
+    url: https://jc.pep.com.cn/
+  - description: 课件下载
+    logo: ''
+    name: 吾课网
+    style: box2
+    url: https://www.wookey.cn/kjfl
+  - description: 2022年语文课程标准
+    logo: https://edui123.com/res/favicon.png
+    name: 语文课标2022
+    style: box2
+    url: https://edui123.com/ywkb/
+  - description: 2022年数学课程标准
+    logo: https://edui123.com/res/favicon.png
+    name: 数学课标2022
+    style: box2
+    url: https://edui123.com/sxkb/
+  - description: 2022年英语课程标准
+    logo: https://edui123.com/res/favicon.png
+    name: 英语课标2022
+    style: box2
+    url: https://edui123.com/yykb/
+  - description: 2022年信息技术课程标准
+    logo: https://edui123.com/res/favicon.png
+    name: 信息课标2022
+    style: box2
+    url: https://edui123.com/xxkb/
+  - description: 电子教材、课文朗读、生字视频等
+    logo: https://edui123.com/res/jiaocai.png
+    name: 小学语文教学助手
+    style: box2
+    url: https://edui123.com/ebook/xxyw/
+  - description: 电子教材、单元目标等。
+    logo: https://edui123.com/res/jiaocai.png
+    name: 小学数学教学助手
+    style: box2
+    url: https://edui123.com/ebook/xxsx/
+  - description: 浙江省义务教育阶段学科教学基本要求（2021版）
+    logo: https://edui123.com/res/jiaocai.png
+    name: 浙江省学科要求（18门）
+    style: box2
+    url: https://edui123.com/zjyq/
+  has_filter: false
+  icon: icon-tag
+  id: 综合资源
+  name: 综合资源
+- entries:
+  - description: 微课制作相关软件和技术，传播微课制作理念。
+    logo: https://edui123.com/res/logos/wkjxs2015.jpg
+    name: 微课进行时
+    style: box2
+    tooltip: <img src='https://edui123.com/res/logos/wkjxs2015.jpg' width='148'>
+    url: ''
+  - description: 各学科优秀的数字化学习工具。
+    logo: https://edui123.com/res/logos/elearningtools.jpg
+    name: 数字学习工具
+    style: box2
+    tooltip: <img src='https://edui123.com/res/logos/elearningtools.jpg' width='148'>
+    url: ''
+  - description: 一款简洁又好用，针对1-3岁小朋友的识字卡片小程序。
+    logo: https://edui123.com/res/logos/yysz.jpg
+    name: 吖吖识字
+    style: box2
+    tooltip: <img src='https://edui123.com/res/logos/yysz-1.jpg' width='148'>
+    url: ''
+  - description: 数独小程序
+    logo: https://edui123.com/res/logos/sdzg.png
+    name: 数独之光
+    style: box2
+    tooltip: <img src='https://edui123.com/res/logos/sdzg.png' width='148'>
+    url: ''
+  - description: 准确度极高的人工智能翻译网站
+    logo: ''
+    name: DeepL ｜ 人工智能翻译网站
+    style: box2
+    url: https://www.deepl.com/translator
+  - description: 简单描述工作内容帮你生成完整周报
+    logo: ''
+    name: 周报生成器
+    style: box2
+    url: https://weeklyreport.avemaria.fun/zh
+  - description: AI 教你任何事
+    logo: ''
+    name: Teach Anything
+    style: box2
+    url: https://www.teach-anything.com/
+  - description: 微信公众号，学历案专辑
+    logo: ''
+    name: 乐清小学数学
+    style: box2
+    tooltip: https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzA3NDM2MzgzOQ==&action=getalbum&album_id=2437227017952935937
+    url: https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzA3NDM2MzgzOQ==\u0026action=getalbum\u0026album_id=2437227017952935937
+  has_filter: false
+  icon: icon-tag
+  id: 移动在线
+  name: 移动在线
+- entries:
+  - description: B站:用三维地图，看美丽的蓝色星球！
+    logo: ''
+    name: 三维地图看世界
+    style: box2
+    url: https://space.bilibili.com/442603088/
+  - description: 以课本或经典名著为线索，在读万卷书的同时行万里路
+    logo: https://edui123.com/res/logos/gzsbqlx.jpg
+    name: 跟着书本去旅行
+    style: box2
+    url: https://tv.cctv.com/lm/gzsbqlx/
+  - description: 简单、粗暴、秒懂！
+    logo: ''
+    name: 万物30秒
+    style: box2
+    url: https://space.bilibili.com/357193460/video
+  - description: B站:解构世间万物，探索极致世界。《这里是中国》作者。
+    logo: ''
+    name: 星球研究所
+    style: box2
+    url: https://space.bilibili.com/326427334
+  - description: 心里有梦，眼里有光，我们是摄影师
+    logo: ''
+    name: 8KRAW
+    style: box2
+    url: https://space.bilibili.com/21151219
+  - description: 来自中科院物理所
+    logo: https://edui123.com/res/logos/bilibili.jpg
+    name: 《中科院科学公开课》
+    style: box2
+    url: https://www.bilibili.com/video/BV13i4y1y7Q7/
+  - description: 介绍数学作为最基础学科对于人类文明进程的意义
+    logo: https://edui123.com/res/logos/bsxxzdr.jpg
+    name: 《被数学选中的人》
+    style: box2
+    url: https://tv.cctv.com/2021/10/22/VIDA4gN1WkoTE5ffXVTFWVhN211022.shtml
+  - description: 一部“实验性”的历史文化纪录片
+    logo: ''
+    name: 《历史那些事》
+    style: box2
+    url: https://open.163.com/newview/movie/courseintro?newurl=MEK088GG1
+  - description: TED精选演讲视频
+    logo: ''
+    name: TED精选演讲
+    style: box2
+    url: https://space.bilibili.com/405054588/video
+  - description: 中国TED演讲
+    logo: https://edui123.com/res/logos/yixi1.png
+    name: 一席
+    style: box2
+    url: https://yixi.tv/
+  - description: technology, entertainment, design
+    logo: ''
+    name: TED演讲
+    style: box2
+    url: https://www.ted.com/
+  - description: 分享国外有价值的学习资源
+    logo: ''
+    name: 译学馆
+    style: box2
+    url: https://www.yxgapp.com/
+  - description: 集各大区县优质微课
+    logo: https://edui123.com/res/logos/nbedu.png
+    name: 甬上云校
+    style: box2
+    url: https://live.nbedumall.com/nbedu/schoolIndex/2677
+  - description: 教师专属信息化教学技能提升平台
+    logo: ''
+    name: 希沃学院
+    style: box2
+    url: https://study.seewoedu.cn/
+  - description: 好课燎原
+    logo: ''
+    name: 北京明远教育书院
+    style: box2
+    url: https://study.seewoedu.cn/zone/c09329acd1ef49048841690cf82ff9c8
+  - description: 浙江教研网出品
+    logo: ''
+    name: 天天公开课
+    style: box2
+    url: http://ttgkk.zjjys.org/
+  - description: 翻转学习的创立者，大量优质微课和在线练习
+    logo: https://edui123.com/res/logos/khan.png
+    name: 可汗学院
+    style: box2
+    url: https://zh.khanacademy.org/
+  - description: Scratch 第三方中文本地版本，访问保存速度大大提升。
+    logo: https://edui123.com/res/logos/scratch.png
+    name: ScratchCN 中国爱好者社区
+    style: box2
+    url: https://www.scratch-cn.cn/
+  - description: 共40集从“早期的计算”直到“奇点天网计算的未来”
+    logo: https://edui123.com/res/logos/bilibili.jpg
+    name: 计算机科学速成课
+    style: box2
+    url: https://www.bilibili.com/video/av21376839/
+  - description: 循序渐进的了解音乐知识，还可以自己创作
+    logo: https://edui123.com/res/logos/xyy.jpg
+    name: 学音乐
+    style: box2
+    url: https://learningmusic.ableton.com/zh-Hans/
+  - description: 收集全世界公开领域的乐谱
+    logo: ''
+    name: 国际乐谱库
+    style: box2
+    url: https://imslp.org/
+  - description: 国内外名校公开课，涉及广泛的学科，名校老师认真讲解深度剖析
+    logo: ''
+    name: 网易公开课
+    style: box2
+    url: https://open.163.com/
+  - description: 能下载全套方正字体
+    logo: ''
+    name: 国家语言资源服务平台
+    style: box2
+    url: http://fw.ywky.edu.cn/#/service
+  - description: 游戏化思路学习正则
+    logo: ''
+    name: RegexLearn
+    style: box2
+    url: https://regexlearn.com/zh-cn
+  - description: 一个五子棋学习资料站
+    logo: ''
+    name: 五子棋教学站
+    style: box2
+    url: https://ku10.com/
+  has_filter: false
+  icon: icon-tag
+  id: 线上课程
+  name: 线上课程
+- entries:
+  - description: 在线提词器
+    logo: ''
+    name: 提词器
+    style: box2
+    url: https://cn.teleprompter-online.com
+  - description: 对多音字有更好的支持
+    logo: ''
+    name: 汉字转拼音
+    style: box2
+    url: https://quanxin.org/hanzi-to-pinyin
+  - description: 多维度生成学生期末评语
+    logo: https://edui123.com/res/logos/class.png
+    name: 评语生成
+    style: box2
+    url: https://class.acagrid.com/pc/comment
+  - description: 找出多行文本中有重复的那些行
+    logo: ''
+    name: 文本去重工具
+    style: box2
+    url: https://www.dute.org/text-remove-duplicates/
+  - description: 免费免安装，在线选音工具
+    logo: ''
+    name: 澳声通拼音编辑器
+    style: box2
+    url: https://toneoz.com/imez/
+  - description: 本地运算的文字识别，完全免费
+    logo: https://edui123.com/res/logos/pearocr.png
+    name: PearOCR文字识别
+    style: box2
+    url: https://pearocr.com/
+  - description: 高准确度的文字识别、表格识别转Excel
+    logo: https://edui123.com/res/logos/baimiao.jpg
+    name: 白描
+    style: box2
+    url: https://web.baimiaoapp.com/
+  - description: 将图片上的文本内容进行识别并翻译
+    logo: ''
+    name: 图片在线翻译器
+    style: box2
+    url: https://translate.yandex.com/ocr
+  - description: PC在线识别二维码
+    logo: ''
+    name: 二维码识别
+    style: box2
+    url: https://toolight.cn/img/qrcode
+  - description: 免费的文本转语音工具
+    logo: ''
+    name: TTSMaker 文本转语音
+    style: box2
+    url: https://ttsmaker.com/zh-cn
+  - description: 没有AI腔的AI文本转语音
+    logo: ''
+    name: Fish Audio 文本转语音
+    style: box2
+    url: https://fish.audio/zh-CN/
+  - description: 由清华大学出品的文字校对、纠错、错别字检查工具
+    logo: ''
+    name: 爱校对
+    style: box2
+    url: https://www.ijiaodui.com/
+  - description: AI校对文档、全文翻译、智能排版。
+    logo: ''
+    name: 秘塔写作猫
+    style: box2
+    url: https://xiezuocat.com/
+  - description: 微信公众号编辑必备
+    logo: https://edui123.com/res/logos/xiumi.png
+    name: 秀米
+    style: box2
+    url: https://xiumi.us/user/invitation/1wYsH-8vtHX
+  - description: 给文案来点灵感！
+    logo: https://edui123.com/res/logos/wenan.png
+    name: 文案狗
+    style: box2
+    url: http://www.wenangou.com/
+  - description: 非常实用简单的在线词云生成器
+    logo: https://edui123.com/res/logos/wcy.png
+    name: 微词云
+    style: box2
+    url: https://www.weiciyun.com/
+  - description: 无广告、简单词云统计
+    logo: ''
+    name: 词云统计
+    style: box2
+    url: http://cloud.niucodata.com/
+  - description: 制作和维护的数据可视化知识分享站点
+    logo: ''
+    name: 图之典
+    style: box2
+    url: http://www.tuzhidian.com/
+  - description: 文字云、照片墙在线生成器
+    logo: https://edui123.com/res/logos/meiji.png
+    name: 美寄词云
+    style: box2
+    url: https://www.moage.cn/
+  - description: 各种字体的高速免费下载
+    logo: ''
+    name: 字体家
+    style: box2
+    url: https://www.zitijia.com/
+  - description: 免费商用字体下载
+    logo: ''
+    name: 字体搬运工
+    style: box2
+    url: https://font.sucai999.com/
+  - description: 各种字体的高速免费下载
+    logo: ''
+    name: 字体天下
+    style: box2
+    url: http://www.fonts.net.cn/
+  - description: 一个专门收集整理“免费商用字体
+    logo: https://edui123.com/res/logos/sicangziti.jpg
+    name: 免费字体
+    style: box2
+    url: https://www.100font.com/
+  - description: 论文狗免费论文查重系统
+    logo: ''
+    name: 论文狗
+    style: box2
+    url: https://www.lunwengo.net/
+  has_filter: false
+  icon: icon-tag
+  id: 文字编辑
+  name: 文字编辑
+- entries:
+  - description: 极简本地图片拼接工具
+    logo: ''
+    name: 简单图片拼接
+    style: box2
+    url: pj/
+  - description: 一个免费全面的在线拼图工具
+    logo: ''
+    name: 免费在线拼图工具
+    style: box2
+    url: https://img.ops-coffee.cn/zh/app/
+  - description: 可爱卡通 3D 图标免费下载
+    logo: ''
+    name: 3D图标
+    style: box2
+    url: https://www.thiings.co/things
+  - description: 参数化二维码生成器
+    logo: ''
+    name: 艺术二维码生成器
+    style: box2
+    url: https://qrbtf.com/
+  - description: 免费在线AI抠图、去水印、修复老照片
+    logo: https://edui123.com/res/logos/zuotang.jpg
+    name: 佐糖
+    style: box2
+    url: https://picwish.cn/
+  - description: 一键涂抹，无痕去除水印、杂物
+    logo: https://r2.edui123.com/logo/quququ.webp
+    name: 去去去
+    style: box2
+    url: https://quququ.cn/
+  - description: 基于人工智能的图像编辑服务，专门用于删除图像中的物体
+    logo: ''
+    name: hama
+    style: box2
+    url: https://www.hama.app/
+  - description: 几秒钟删除图片中你不需要的东西
+    logo: ''
+    name: 删除图片元素
+    style: box2
+    url: https://www.magiceraser.io
+  - description: 上传图片直接翻译
+    logo: ''
+    name: Yandex 翻译
+    style: box2
+    url: https://translate.yandex.com/ocr
+  - description: 雪地写字效果、百老汇广告牌效果
+    logo: ''
+    name: PhotoFunia
+    style: box2
+    url: https://photofunia.com/cn/
+  - description: 各种图片处理
+    logo: ''
+    name: 改图鸭
+    style: box2
+    url: https://www.gaituya.com/
+  - description: 各种图片处理，制作印章等
+    logo: ''
+    name: 改图宝
+    style: box2
+    url: https://www.gaitubao.com/
+  - description: 在线图片打马赛克工具
+    logo: ''
+    name: 打码
+    style: box2
+    url: https://redacted.app/
+  - description: AI人工智能图片放大
+    logo: ''
+    name: 图片放大
+    style: box2
+    url: https://bigjpg.com/
+  - description: Smart PNG / JPG Image Upscaler
+    logo: ''
+    name: 图片放大2
+    style: box2
+    url: https://imgupscaler.com/
+  - description: JPEG 和 PNG 位图转换为 SVG 矢量图
+    logo: ''
+    name: http://Vectorizer.AI
+    style: box2
+    url: https://vectorizer.ai/
+  - description: 图片背景消除，快速AI自动抠图！
+    logo: https://edui123.com/res/logos/remove.png
+    name: remove.bg
+    style: box2
+    url: https://www.remove.bg/zh
+  - description: 在线删除图片背景
+    logo: ''
+    name: 稿定抠图
+    style: box2
+    url: https://koutu.gaoding.com/
+  - description: 效果极佳的本地图片压缩工具
+    logo: ''
+    name: 图片压缩工具
+    style: box2
+    url: https://tool.tanpok.com
+  - description: 极速图片压缩工具。
+    logo: ''
+    name: 微图
+    style: box2
+    url: https://devtool.tech/tiny-image
+  - description: 支持在线批量压缩图片
+    logo: https://edui123.com/res/logos/recompressor.jpeg
+    name: 最优图像优化
+    style: box2
+    url: https://zh.recompressor.com/
+  - description: 压缩PNG图片的同时保留透明度。
+    logo: https://edui123.com/res/logos/tinify.jpg
+    name: TinyPNG
+    style: box2
+    url: https://tinify.cn/
+  - description: 支持批量生成条形码
+    logo: ''
+    name: 条形码在线生成
+    style: box2
+    url: https://www.67tool.com/work/barcode
+  - description: 免费标注、分段设色、流向地图
+    logo: ''
+    name: 大众制图
+    style: box2
+    url: https://g.dituhui.com/new/
+  - description: 阿里云数据可视化平台
+    logo: ''
+    name: 中国地图矢量图
+    style: box2
+    url: https://datav.aliyun.com/portal/school/atlas/area_selector
+  - description: 把手绘图画转成 gif 定格动画
+    logo: ''
+    name: 手绘定格动画
+    style: box2
+    url: https://www.eatmy.art/
+  - description: 微信公众号、B站视频封面提取
+    logo: ''
+    name: 封面提取
+    style: box2
+    url: https://cover.h5551.com/
+  - description: ''
+    logo: ''
+    name: 朋友圈转发截图生成工具
+    style: box2
+    url: https://akarin.dev/WechatMomentScreenshot/
+  - description: 快速制作点、线、正方形、横线、六边形背景
+    logo: ''
+    name: 网格背景制作
+    style: box2
+    url: wangge/
+  - description: 一个在线像素地图生成网站
+    logo: ''
+    name: 地图PixelMap
+    style: box2
+    url: https://pixelmap.amcharts.com/
+  - description: 快速制作海报公众图
+    logo: https://edui123.com/res/logos/chuangkit.png
+    name: 创客贴
+    style: box2
+    url: https://www.chuangkit.com/
+  - description: 做图做视频必备，在线设计神器
+    logo: https://edui123.com/res/logos/gaoding.png
+    name: 稿定设计
+    style: box2
+    url: https://www.gaoding.com/
+  - description: 中文版本，免费在线PS
+    logo: https://edui123.com/res/logos/psd.png
+    name: 在线PS
+    style: box2
+    url: https://zaixianps.net/
+  - description: 免费在线PS
+    logo: https://edui123.com/res/logos/psd.png
+    name: 免费在线PS
+    style: box2
+    url: https://toolwa.com/ps/
+  - description: 稿定出品，在线PS
+    logo: https://edui123.com/res/logos/psd.png
+    name: 在线PS
+    style: box2
+    url: https://www.uupoop.com/
+  - description: 免费在线流程图思维导图
+    logo: ''
+    name: 在线作图
+    style: box2
+    url: https://www.processon.com/
+  - description: 在线动态图表工具
+    logo: ''
+    name: 镝数图表
+    style: box2
+    url: https://dycharts.com/
+  - description: 在线制作树状流程图
+    logo: ''
+    name: 树状图
+    style: box2
+    url: https://c.p2hp.com/grapheditor/#/flow
+  - description: 在线制作思维导图、流程图
+    logo: ''
+    name: Ai 思维导图
+    style: box2
+    url: https://amymind.com/
+  - description: 手绘地图制作
+    logo: ''
+    name: 易制地图
+    style: box2
+    url: https://www.makeamap.cn/
+  - description: 免扣素材下载，每天前5次免费
+    logo: ''
+    name: 觅元素
+    style: box2
+    url: http://www.51yuansu.com/
+  - description: 免费素材图片、视频
+    logo: ''
+    name: Pexels
+    style: box2
+    url: https://www.pexels.com/zh-cn/
+  - description: 将历史的精彩收集到自己的手中
+    logo: https://edui123.com/res/logos/gugong.png
+    name: 故宫壁纸
+    style: box2
+    url: https://www.dpm.org.cn/lights/royal.html
+  - description: 优秀的个人摄影作品
+    logo: https://edui123.com/res/logos/camarts.jpg
+    name: Camarts
+    style: box2
+    url: https://camarts.app/
+  - description: ''
+    logo: ''
+    name: 手绘导图
+    style: box2
+    url: https://excalidraw.com/
+  - description: 简单易用的在线白板
+    logo: ''
+    name: tldraw
+    style: box2
+    url: https://www.tldraw.com/
+  - description: 一款免费的在线画画工具
+    logo: ''
+    name: 速写板
+    style: box2
+    url: https://suxieban.com/index.html
+  - description: 上数百种证件照尺寸及底色，可生成各种尺寸
+    logo: ''
+    name: 智能证件照
+    style: box2
+    url: https://id.zhengzhaopai.com/
+  - description: 在线图片编辑器
+    logo: ''
+    name: ILoveIMG
+    style: box2
+    url: https://www.iloveimg.com/zh-cn
+  - description: 支持人像修复、抠图
+    logo: ''
+    name: 腾讯抠图修复
+    style: box2
+    url: https://arc.tencent.com/zh/ai-demos/humansegmentation
+  has_filter: false
+  icon: icon-tag
+  id: 图片处理
+  name: 图片处理
+- entries:
+  - description: PPT背景图片，PPT模板免费下载
+    logo: ''
+    name: 第1PPT
+    style: box2
+    url: http://www.1ppt.com/
+  - description: 一个有情怀的免费PPT模板下载网站
+    logo: https://edui123.com/res/logos/ypppt.jpg
+    name: 优品PPT
+    style: box2
+    url: http://www.ypppt.com/
+  - description: 免费PPT模板下载
+    logo: https://edui123.com/res/logos/chinaz.jpg
+    name: 站长之家PPT
+    style: box2
+    url: http://sc.chinaz.com/ppt/free.html
+  - description: 图片素材、PPT下载
+    logo: ''
+    name: 觅知网
+    style: box2
+    url: https://www.51miz.com/
+  - description: 免费且易于使用的在线PDF工具
+    logo: ''
+    name: PDF爱好者
+    style: box2
+    url: https://tools.pdf24.org/zh/
+  - description: 完全免费、易于使用、丰富的PDF处理工具
+    logo: ''
+    name: PDF爱好者
+    style: box2
+    url: https://www.ilovepdf.com/zh-cn
+  - description: 全能在线转换文件的简单工具
+    logo: https://edui123.com/res/logos/convertio1.png
+    name: Convertio — 文件转换器
+    style: box2
+    url: https://convertio.co/zh/
+  - description: 轻松实现PDF转换为Word
+    logo: ''
+    name: 轻闪PDF
+    style: box2
+    url: https://lightpdf.cn/pdf-to-word
+  - description: 把 PDF 变成好像扫描过的样子
+    logo: https://r2.edui123.com/logo/lookscanned.ico
+    name: 扫描 Look Scanned
+    style: box2
+    url: https://lookscanned.io/
+  has_filter: false
+  icon: icon-tag
+  id: 文档转换
+  name: 文档转换
+- entries:
+  - description: 无需登录、能无水印下载小某书图片和视频的在线网页
+    logo: ''
+    name: 小红书无水印下载
+    style: box2
+    url: https://xiaohongshu.day/
+  - description: 下载各平台音乐
+    logo: ''
+    name: music-dl
+    style: box2
+    url: https://music.kukuqaq.com/music/
+  - description: 解析网易云音乐链接
+    logo: ''
+    name: 网易云音乐无损解析
+    style: box2
+    url: https://api.toubiec.cn/wyapi.html
+  - description: 全网无损音乐免费下载
+    logo: https://r2.edui123.com/logo/flacyinyue.webp
+    name: 无损音乐
+    style: box2
+    url: https://flac.life/
+  - description: 在线播放音乐和免费下载
+    logo: https://r2.edui123.com/logo/fangpu.webp
+    name: 放屁音乐网
+    style: box2
+    url: https://www.fangpi.net/
+  - description: 在线播放音乐和免费下载
+    logo: ''
+    name: 煎饼搜
+    style: box2
+    url: https://www.jbsou.cn/
+  - description: 在线去人声、分割、合并音乐等
+    logo: ''
+    name: 声带去除和隔离
+    style: box2
+    url: https://vocalremover.org/ch/
+  - description: 从任何音频和视频中提取人声、伴奏和各种乐器
+    logo: ''
+    name: LALAL.AI
+    style: box2
+    url: https://www.lalal.ai/zh-hans/
+  - description: Adobe推出用于消除口语音频、录音中的噪音
+    logo: https://r2.edui123.com/logo/adobe.ico
+    name: AI音频降噪工具
+    style: box2
+    url: https://podcast.adobe.com/enhance
+  - description: 免费的约1800 种声音音效
+    logo: https://r2.edui123.com/logo/freesoundcn.webp
+    name: 小森平的免费下载音效
+    style: box2
+    url: https://taira-komori.jpn.org/freesoundcn.html
+  - description: 免费的音效素材分享
+    logo: https://r2.edui123.com/logo/erling.ico
+    name: 耳聆网
+    style: box2
+    url: https://www.ear0.com/
+  - description: 音效下载
+    logo: https://edui123.com/res/logos/aigei.png
+    name: 爱给网
+    style: box2
+    url: http://www.aigei.com/
+  - description: 免费去掉各大短视频app水印工具
+    logo: https://r2.edui123.com/logo/ciding.ico
+    name: 蜜蜂去水印
+    style: box2
+    url: https://video.ciding.cc/
+  - description: 仅支持抖音/快手/微视/火山/西瓜视频/皮皮虾/知乎视频/微博/Bilibili无水印解析
+    logo: https://r2.edui123.com/logo/imyshare.png
+    name: 无水印视频解析
+    style: box2
+    url: https://imyshare.com/parsevideo/
+  - description: 视频在线下载微信、腾讯、优酷、头条等
+    logo: ''
+    name: 微博党
+    style: box2
+    url: http://weibodang.cn/videoextractor/
+  - description: 抖音短视频无水印解析下载
+    logo: https://edui123.com/res/logos/douyin.jpg
+    name: 抖音短视频下载
+    style: box2
+    url: http://tool.liumingye.cn/douyin/
+  - description: 短视频解析下载
+    logo: ''
+    name: 短视频解析下载
+    style: box2
+    url: https://bilibili.iiilab.com/
+  - description: 抖音、快手、小红书、蘑菇街、绿洲、哔哩哔哩视频下载
+    logo: https://edui123.com/res/logos/douyin.jpg
+    name: 短视频下载
+    style: box2
+    url: https://vtool.pro/
+  - description: 视频网站下载
+    logo: https://edui123.com/res/logos/flvcd.jpg
+    name: FLVCD - 硕鼠
+    style: box2
+    url: http://www.flvcd.com/
+  - description: ''
+    logo: ''
+    name: 视频去背景
+    style: box2
+    url: https://www.unscreen.com/
+  - description: 高清视频素材库
+    logo: https://r2.edui123.com/logo/ysjf.svg
+    name: 影视飓风
+    style: box2
+    url: https://www.ysjf.com/materialLibrary
+  - description: 在线解析视频
+    logo: ''
+    name: 极影解析
+    style: box2
+    url: https://movie.sitenav.cn/
+  has_filter: false
+  icon: icon-tag
+  id: 影音解析
+  name: 影音解析
+- entries:
+  - description: 短链接生成器，简单易用可统计
+    logo: ''
+    name: 小码短链接
+    style: box2
+    url: https://xiaomark.com/
+  - description: 文件传输，不限速高品质
+    logo: ''
+    name: MUSE
+    style: box2
+    url: https://musetransfer.com/
+  - description: 临时文件分享
+    logo: https://edui123.com/res/logos/tmplink.png
+    name: 钛盘
+    style: box2
+    url: https://app.tmp.link/
+  - description: 不限速文件分享
+    logo: https://edui123.com/res/logos/lanzou.png
+    name: 蓝奏云
+    style: box2
+    url: https://www.lanzou.com/
+  - description: 极速传文件给他人
+    logo: ''
+    name: 文叔叔
+    style: box2
+    url: https://www.wenshushu.cn/
+  - description: 秒传 10G 大文件
+    logo: ''
+    name: wormhole
+    style: box2
+    url: https://wormhole.app/
+  - description: 文件传输工具
+    logo: ''
+    name: 草船
+    style: box2
+    url: https://2w.ma/
+  - description: 在线记事本，用于在你的各个设备之间传网址和大段文本
+    logo: ''
+    name: Note.ms
+    style: box2
+    url: https://note.ms/
+  - description: 提供数据暂存和传送服务
+    logo: ''
+    name: 网络剪贴板
+    style: box2
+    url: https://netcut.cn/
+  has_filter: false
+  icon: icon-tag
+  id: 网盘分享
+  name: 网盘分享
+- entries:
+  - description: 一个浏览器插件搞定 99% 在线音视频下载
+    logo: ''
+    name: 猫爪
+    style: box2
+    url: https://o2bmm.gitbook.io/cat-catch
+  - description: 首款接入DeepSeek的AI截图神器！轻巧、好用、免费、无广告！
+    logo: ''
+    name: 小旺AI截图
+    style: box2
+    url: https://www.xiaowang.com/
+  - description: 强大的屏幕演示工具
+    logo: ''
+    name: 水豚鼠标助手
+    style: box2
+    url: https://shuitunapp.com/
+  - description: 一个简易的随机抽奖系统
+    logo: ''
+    name: 抽奖系统
+    style: box2
+    url: choujiang/
+  - description: 在线思维导图制作与分享
+    logo: ''
+    name: 百度脑图
+    style: box2
+    url: https://naotu.baidu.com/
+  - description: 一键部署新版本 Office 全家桶，免费！
+    logo: https://edui123.com/res/logos/otp.png
+    name: Office Tool Plus
+    style: box2
+    url: https://otp.landian.vip/zh-cn/
+  - description: 一键激活windows和office脚本
+    logo: https://edui123.com/res/logos/kms.png
+    name: KMS Cloud
+    style: box2
+    url: https://kms.cangshui.net/
+  - description: 下载Chrome扩展插件Crx离线安装包
+    logo: ''
+    name: Chrome扩展下载
+    style: box2
+    url: https://crxdl.com/
+  - description: APK Downloader 离线下载
+    logo: ''
+    name: APK Downloader
+    style: box2
+    url: https://apkcombo.com/downloader/
+  - description: 为互动教学而生的课件制作软件
+    logo: https://edui123.com/res/logos/seewo.png
+    name: 希沃白板
+    style: box2
+    url: https://easinote.seewo.com/
+  - description: 开箱即用，无需下载软件！
+    logo: https://edui123.com/res/logos/seewo.png
+    name: 希沃白板（网页版）
+    style: box2
+    url: https://enweb.seewo.com/
+  - description: 用AI让班级管理更简单
+    logo: https://edui123.com/res/logos/seewocare.png
+    name: 班级优化大师
+    style: box2
+    url: https://care.seewo.com/
+  - description: Windows 本地搜索软件，极速定位文件和文件夹
+    logo: https://edui123.com/res/logos/everything.png
+    name: Everything
+    style: box2
+    url: https://www.voidtools.com/zh-cn/
+  - description: 不仅可以截图，而且可以将截图作为便利贴，放到屏幕上作为提醒事项。
+    logo: https://edui123.com/res/logos/snipaste.png
+    name: Snipaste - 截图 + 贴图
+    style: box2
+    url: https://zh.snipaste.com/
+  - description: 办公必备的小工具百宝箱
+    logo: https://edui123.com/res/logos/wofficebox.png
+    name: 万彩办公大师
+    style: box2
+    url: http://www.wofficebox.com/
+  - description: 跨平台的图片批处理软件
+    logo: https://edui123.com/res/logos/xnconvert.png
+    name: XnConvert
+    style: box2
+    url: https://www.xnview.com/en/xnconvert/#downloads
+  - description: 本地无广告视频播放器
+    logo: https://edui123.com/res/logos/qqyy.png
+    name: QQ影音
+    style: box2
+    url: https://pc.qq.com/detail/8/detail_8.html
+  - description: 杀防一体的安全软件
+    logo: https://edui123.com/res/logos/huorong.jpg
+    name: 火绒安全
+    style: box2
+    url: https://www.huorong.cn/person5.html
+  - description: 快速录制屏幕上的指定区域存为gif
+    logo: https://edui123.com/res/logos/stg.jpg
+    name: ScreenToGif
+    style: box2
+    url: https://www.screentogif.com/
+  - description: 打印一张带有 WiFi 详细信息的登录卡片
+    logo: ''
+    name: WiFi Card
+    style: box2
+    url: https://wificard.io/
+  - description: 免费便携版软件下载
+    logo: ''
+    name: PortableApps
+    style: box2
+    url: https://portableapps.com/zh-cn
+  - description: 懒得勤快
+    logo: ''
+    name: 稀缺软件下载
+    style: box2
+    url: https://masuit.com/
+  - description: 记录每周值得分享的科技内容
+    logo: https://edui123.com/res/logos/yuque.jpg
+    name: 科技爱好者周刊
+    style: box2
+    url: https://www.ruanyifeng.com/blog/weekly/
+  - description: 分享免费、小巧、实用、有趣、绿色的软件
+    logo: https://edui123.com/res/logos/appinn.png
+    name: 小众软件
+    style: box2
+    url: https://www.appinn.com/
+  - description: 一个内置ChatGPT的PDF阅读器，目前完全免费。
+    logo: ''
+    name: PDFgear
+    style: box2
+    url: https://www.pdfgear.com/zh/
+  - description: 视频、音频、文档等编辑转换创建
+    logo: ''
+    name: 123APPS
+    style: box2
+    url: https://123apps.com/cn/
+  has_filter: false
+  icon: icon-tag
+  id: 实用软件
+  name: 实用软件
+- entries:
+  - description: 在线播放央视频道
+    logo: https://edui123.com/res/logos/cntv.png
+    name: CCTV央视直播
+    style: box2
+    url: http://tv.cctv.com/live/
+  - description: 大家都在看的在线视频网站
+    logo: https://edui123.com/res/logos/mangguo.jpg
+    name: 芒果TV
+    style: box2
+    url: https://www.mgtv.com/
+  - description: 中国领先的在线视频媒体平台
+    logo: https://edui123.com/res/logos/vqq.jpg
+    name: 腾讯视频
+    style: box2
+    url: https://v.qq.com/
+  - description: 这世界很酷
+    logo: https://edui123.com/res/logos/youku.jpg
+    name: 优酷
+    style: box2
+    url: https://youku.com/
+  - description: 在线视频
+    logo: https://edui123.com/res/logos/iqiyi.png
+    name: 爱奇艺
+    style: box2
+    url: https://www.iqiyi.com/
+  has_filter: false
+  icon: icon-tag
+  id: 影视媒体
+  name: 影视媒体
+- entries:
+  - description: 提供极致阅读体验。
+    logo: https://edui123.com/res/logos/wxyd.jpg
+    name: 微信读书
+    style: box2
+    url: https://weread.qq.com/
+  - description: ''
+    logo: ''
+    name: 无名图书
+    style: box2
+    url: https://www.book123.info/
+  - description: 免费下载全球最大的数字图书馆
+    logo: ''
+    name: Z-Library国内镜像
+    style: box2
+    url: https://www.ooopn.com/tool/zlibrary/
+  - description: 在线聆听世界各地大自然声音
+    logo: ''
+    name: 自然声音
+    style: box2
+    url: https://earth.fm/
+  - description: 高颜值的第三方网易云播放器
+    logo: https://edui123.com/res/logos/music163.png
+    name: YesPlayMusic
+    style: box2
+    url: https://music.qier222.com
+  - description: 千万正版音乐海量无损曲库
+    logo: https://edui123.com/res/logos/musicqq.jpg
+    name: QQ音乐
+    style: box2
+    url: https://y.qq.com/
+  - description: 酷狗音乐-就是歌多
+    logo: https://edui123.com/res/logos/kugo.png
+    name: 酷狗
+    style: box2
+    url: http://www.kugou.com/
+  - description: 无损音质正版在线试听网站
+    logo: https://edui123.com/res/logos/kuwo.png
+    name: 酷我
+    style: box2
+    url: http://www.kuwo.cn/
+  has_filter: false
+  icon: icon-tag
+  id: 音乐阅读
+  name: 音乐阅读
+- entries:
+  - description: 收录了全球5000个 AI 网站
+    logo: ''
+    name: Tool Ai
+    style: box2
+    url: https://www.toolai.io/
+  - description: 收藏全球最有趣的网站
+    logo: ''
+    name: 有趣网址之家
+    style: box2
+    url: https://youquhome.com/
+  - description: QQ浏览器出品线上工具宝
+    logo: ''
+    name: 帮小忙
+    style: box2
+    url: https://tool.browser.qq.com/
+  - description: 记分板、时钟、抽签、在线直尺、量角器等
+    logo: ''
+    name: 工具邦
+    style: box2
+    url: https://cn.piliapp.com/
+  - description: 强大的、开放的、免费的数学工具
+    logo: ''
+    name: 数字帝国
+    style: box2
+    url: https://zh.numberempire.com/
+  - description: 数据图表、文本视频等在线工具
+    logo: ''
+    name: 即时工具
+    style: box2
+    url: https://www.67tool.com/rank/new
+  - description: 314款在线工具
+    logo: ''
+    name: UU在线工具
+    style: box2
+    url: https://uutool.cn/
+  - description: 方便、快捷、免费的在线工具
+    logo: ''
+    name: 独特工具箱
+    style: box2
+    url: https://www.dute.org
+  - description: 一站式优质文章和文档聚合站点
+    logo: ''
+    name: Dochub 优质文档
+    style: box2
+    url: https://www.dochub.wiki/
+  has_filter: false
+  icon: icon-database
+  id: 更多导航
+  name: 更多导航

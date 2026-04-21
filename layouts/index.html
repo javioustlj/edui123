@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="zh">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="referrer" content="no-referrer">
+    <title>{{ .Site.Title }}</title>
+    <meta name="description" content="{{ .Site.Params.description }}">
+    <link rel="apple-touch-icon" href="{{ "apple-touch-icon.png" | relURL }}">
+    <link rel="icon" href="{{ "favicon-32x32.png" | relURL }}" type="image/png" sizes="32x32">
+    <link rel="icon" href="{{ "favicon-16x16.png" | relURL }}" type="image/png" sizes="16x16">
+    <link rel="manifest" href="{{ "site.webmanifest" | relURL }}">
+    <link rel="stylesheet" href="{{ "css/icomoon.css" | relURL }}">
+    <link rel="stylesheet" href="{{ "css/style-lmm.css" | relURL }}">
+</head>
+
+<body class="page-body home">
+
+    <div class="page-container">
+        <div class="sidebar-menu toggle-others fixed">
+            <div class="sidebar-menu-inner">
+                <header class="logo-env">
+
+                    <div class="logo">
+                        <a href="{{ .Site.Params.siteURL | default "/" }}" class="logo-expanded">
+                            <img src="{{ "images/logoedui.png" | relURL }}" style="width:280px" alt="{{ .Site.Title }}" />
+                        </a>
+                        <a href="{{ .Site.Params.siteURL | default "/" }}" class="logo-collapsed">
+                            <img src="{{ "pwa-192x192.png" | relURL }}" width="60" alt="{{ .Site.Title }}" />
+                        </a>
+                    </div>
+                    <div class="mobile-menu-toggle visible-xs">
+                        <a href="javascript:void 0;" data-toggle="mobile-menu">
+                            <i class="icon-bar"></i>
+                        </a>
+                    </div>
+                </header>
+                <ul id="main-menu" class="main-menu">
+                    {{ range .Site.Data.menu }}
+                    {{ if .sub }}
+                    <li class="has-sub">
+                        <a>
+                            <i class="{{ .icon }}"></i>
+                            <span class="title">{{ .name }}</span>
+                        </a>
+                        <ul>
+                            {{ range .sub }}
+                            <li>
+                                <a href="javascript:" class="smooth" data-tag="{{ .tag }}">
+                                    <i class="{{ .icon }}"></i>
+                                    <span class="title">{{ .name }}</span>
+                                </a>
+                            </li>
+                            {{ end }}
+                        </ul>
+                    </li>
+                    {{ else if .tag }}
+                    <li>
+                        <a href="javascript:" class="smooth" data-tag="{{ .tag }}">
+                            <i class="{{ .icon }}"></i>
+                            <span class="title">{{ .name }}</span>
+                        </a>
+                    </li>
+                    {{ else }}
+                    <li>
+                        <a href="{{ .link }}"{{ with .target }} target="{{ . }}"{{ end }}>
+                            <i class="{{ .icon }}"></i>
+                            <span class="title">{{ .name }}</span>
+                        </a>
+                    </li>
+                    {{ end }}
+                    {{ end }}
+                </ul>
+            </div>
+        </div>
+        <div class="main-content">
+
+<nav class="navbar user-info-navbar" role="navigation">
+    <ul class="user-info-menu left-links list-inline list-unstyled">
+        <li class="hidden-sm hidden-xs">
+            <a href="javascript:void 0;" data-toggle="sidebar">
+                <i class="icon-bar"></i>
+            </a>
+        </li>
+    </ul>
+</nav>
+
+            <br>
+
+            <div class="search-container">
+                <input type="text" id="searchInput" class="form-control" placeholder="搜索名称、描述...">
+            </div>
+
+            <div id="searchResults" style="display: none;">
+                <h4 class="text-gray"><i class="icon-search"></i> 搜索结果</h4>
+                <div class="row" id="searchResultsContainer"></div>
+                <br/>
+            </div>
+
+            <div id="originalContent">
+
+                <div id="recordALL">
+                    <h4 class="text-gray"><i class="icon-fire" style="margin-right: 7px;" id="最近使用"></i>最近使用
+                    </h4>
+                    <div class="row">
+                        <div id="recordItems"></div>
+                    </div>
+                </div>
+                <br/>
+
+            {{ range .Site.Data.links }}
+
+            <h4 class="text-gray"><i class="{{ .icon }}" style="margin-right: 7px;" id="{{ .id }}"></i>{{ .name }}
+            {{ if .has_filter }}
+            <span id="cate-filter-bar" style="margin-top:10px;display:block;line-height:4rem;"></span>
+            {{ end }}
+            </h4>
+            <div class="sub-content" data-subid="{{ .id }}">
+            <div class="row">
+                {{ range .entries }}
+                {{ if eq .style "card-style" }}
+                <div class="col-sm-3">
+                    <div class="xe-widget xe-conversations card-style label-info box2" {{ with .url }}onclick="window.open('{{ . }}', '_blank')"{{ end }} data-toggle="tooltip" data-placement="bottom" title="" data-original-title="{{ with .tooltip }}{{ . }}{{ else }}{{ .url }}{{ end }}" {{ with .categories }}data-cate='{{ jsonify . }}'{{ end }}>
+                        <div class="card-image">
+                            <img data-src="{{ .logo }}" class="lozad card-preview" alt="{{ .name }}">
+                            {{ with .categories }}
+                            {{ $cats := . }}
+                            <div class="cate-badges cate-badges-left">
+                                {{ range $cats }}
+                                {{ if or (eq . "syds") (eq . "txjh") (eq . "tjgl") (eq . "zhsj") (eq . "houke") (eq . "xiti") (eq . "other") }}
+                                <span class="cate-chip">{{ if eq . "syds" }}数与代数{{ else if eq . "txjh" }}图形与几何{{ else if eq . "tjgl" }}统计与概率{{ else if eq . "zhsj" }}综合与实践{{ else if eq . "houke" }}候课{{ else if eq . "xiti" }}习题{{ else if eq . "other" }}其它{{ end }}</span>
+                                {{ end }}
+                                {{ end }}
+                            </div>
+                            <div class="cate-badges cate-badges-right">
+                                {{ range $cats }}
+                                {{ if or (eq . "1a") (eq . "1b") (eq . "2a") (eq . "2b") (eq . "3a") (eq . "3b") (eq . "4a") (eq . "4b") (eq . "5a") (eq . "5b") (eq . "6a") (eq . "6b") }}
+                                <span class="cate-chip">{{ if eq . "1a" }}一上{{ else if eq . "1b" }}一下{{ else if eq . "2a" }}二上{{ else if eq . "2b" }}二下{{ else if eq . "3a" }}三上{{ else if eq . "3b" }}三下{{ else if eq . "4a" }}四上{{ else if eq . "4b" }}四下{{ else if eq . "5a" }}五上{{ else if eq . "5b" }}五下{{ else if eq . "6a" }}六上{{ else if eq . "6b" }}六下{{ end }}</span>
+                                {{ end }}
+                                {{ end }}
+                            </div>
+                            {{ end }}
+                        </div>
+                        <div class="card-content">
+                            <div class="card-header">
+                                <div class="card-title">
+                                    <strong class="overflowClip_1">{{ .name }}</strong>
+                                </div>
+                            </div>
+                            <p class="card-description overflowClip_1">{{ .description }}</p>
+                        </div>
+                    </div>
+                </div>
+                {{ else }}
+                <div class="col-sm-3">
+                    {{ if .tooltip }}
+                    <div class="xe-widget xe-conversations box2 label-info" data-toggle="tooltip" data-placement="bottom" title="" data-original-title="{{ .tooltip }}">
+                    {{ else }}
+                    <div class="xe-widget xe-conversations box2 label-info" {{ with .url }}onclick="window.open('{{ . }}', '_blank')"{{ end }} data-toggle="tooltip" data-placement="bottom" title="" data-original-title="{{ .url }}">
+                    {{ end }}
+                        <div class="xe-comment-entry">
+                            <a class="xe-user-img">
+                                {{ if .logo }}
+                                    <img data-src="{{ .logo }}" class="lozad img-circle" width="40" height="40">
+                                {{ else }}
+                                    <img avatar="{{ .name }}" class="lozad img-circle" width="40" height="40">
+                                {{ end }}
+                            </a>
+                            <div class="xe-comment">
+                                <a href="javascript:void 0;" class="xe-user-name overflowClip_1">
+                                    <strong>{{ .name }}</strong>
+                                </a>
+                                <p class="overflowClip_2">{{ .description }}</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                {{ end }}
+                {{ end }}
+            </div>
+            </div>
+            <br />
+
+            {{ end }}
+
+            </div>
+
+
+            <footer class="main-footer sticky footer-type-1">
+                <div class="footer-inner">
+
+                    <div class="footer-text">
+                        <span>宁波市创新互动教学名师工作室</span>
+                        <br>
+                        ©2020-2026 Edui123.com
+                    </div>
+                    <div class="go-up">
+                        <a href="javascript:void 0;" rel="go-top">
+                            <i class="icon-up"></i>
+                        </a>
+                    </div>
+                </div>
+            </footer>
+        </div>
+    </div>
+
+
+
+<script src="{{ "js/app.js" | relURL }}"></script>
+<script src="{{ "js/LetterAvatar.js" | relURL }}"></script>
+
+<script type="text/javascript">
+(function(){
+  'use strict';
+
+
+  var searchData = [];
+  var linksData = null;
+  var myStorage = 'webstack-' + window.location.hostname.replace(/\./g, '-');
+
+  function loadLinksData(callback) {
+    var xhr = new XMLHttpRequest();
+    xhr.open('GET', '{{ "data/links.json" | relURL }}', true);
+    xhr.onload = function() {
+      if (xhr.status >= 200 && xhr.status < 400) {
+        var data = JSON.parse(xhr.responseText);
+        linksData = data;
+        searchData = [];
+        if (data.list) {
+          data.list.forEach(function(category) {
+            if (category.sub) {
+              category.sub.forEach(function(subCategory) {
+                if (subCategory.item) {
+                  subCategory.item.forEach(function(item) {
+                    searchData.push({
+                      siteName: item.siteName || '',
+                      description: item.description || '',
+                      siteLink: item.siteLink || '',
+                      siteLogo: item.siteLogo || '',
+                      siteImage: item.siteImage || '',
+                      siteSnip: item.siteSnip || ''
+                    });
+                  });
+                }
+              });
+            } else if (category.item) {
+              category.item.forEach(function(item) {
+                searchData.push({
+                  siteName: item.siteName || '',
+                  description: item.description || '',
+                  siteLink: item.siteLink || '',
+                  siteLogo: item.siteLogo || '',
+                  siteImage: item.siteImage || '',
+                  siteSnip: item.siteSnip || ''
+                });
+              });
+            }
+          });
+        }
+        if (callback) callback();
+      }
+    };
+    xhr.onerror = function() { console.error('无法加载链接数据'); };
+    xhr.send();
+  }
+
+  function performSearch(query) {
+    var searchResults = document.getElementById('searchResults');
+    var originalContent = document.getElementById('originalContent');
+    if (!query || query.trim() === '') {
+      searchResults.style.display = 'none';
+      originalContent.style.display = '';
+      return;
+    }
+    query = query.toLowerCase();
+    var results = searchData.filter(function(item) {
+      return item.siteName.toLowerCase().includes(query) ||
+             item.description.toLowerCase().includes(query);
+    });
+    displaySearchResults(results);
+  }
+
+  function displaySearchResults(results) {
+    var container = document.getElementById('searchResultsContainer');
+    container.innerHTML = '';
+
+    if (results.length === 0) {
+      container.innerHTML = '<div class="col-sm-12"><p class="text-muted">未找到匹配的结果</p></div>';
+    } else {
+      var cardItems = results.filter(function(item) { return item.siteSnip; });
+      var normalItems = results.filter(function(item) { return !item.siteSnip; });
+
+      if (cardItems.length > 0) {
+        var cardRow = document.createElement('div');
+        cardRow.className = 'row';
+        cardItems.forEach(function(item) {
+          var html = '<div class="col-sm-3">';
+          html += '<div class="xe-widget xe-conversations card-style label-info box2" onclick="window.open(\'' + item.siteLink + '\', \'_blank\')" data-toggle="tooltip" data-placement="bottom" data-original-title="' + item.siteLink + '">';
+          html += '<div class="card-image"><img data-src="' + item.siteSnip + '" class="lozad card-preview" alt="' + item.siteName + '"></div>';
+          html += '<div class="card-content"><div class="card-header"><div class="card-title"><strong class="overflowClip_1">' + item.siteName + '</strong></div></div>';
+          html += '<p class="card-description overflowClip_1">' + item.description + '</p></div></div></div>';
+          cardRow.insertAdjacentHTML('beforeend', html);
+        });
+        container.appendChild(cardRow);
+      }
+
+      if (normalItems.length > 0) {
+        if (cardItems.length > 0) {
+          container.insertAdjacentHTML('beforeend', '<div class="col-sm-12"><h5 class="text-muted">其他项目</h5></div>');
+        }
+        var normalRow = document.createElement('div');
+        normalRow.className = 'row';
+        normalItems.forEach(function(item) {
+          var html = '<div class="col-sm-3">';
+          if (item.siteImage) {
+            html += '<div class="xe-widget xe-conversations box2 label-info" data-toggle="tooltip" data-placement="bottom" data-original-title="<img src=\'' + item.siteImage + '\' width=\'148\'>">';
+          } else {
+            html += '<div class="xe-widget xe-conversations box2 label-info" onclick="window.open(\'' + item.siteLink + '\', \'_blank\')" data-toggle="tooltip" data-placement="bottom" data-original-title="' + item.siteLink + '">';
+          }
+          html += '<div class="xe-comment-entry"><a class="xe-user-img">';
+          if (item.siteLogo) {
+            html += '<img data-src="' + item.siteLogo + '" class="lozad img-circle" width="40" height="40">';
+          } else {
+            html += '<img avatar="' + item.siteName + '" class="img-circle" width="40" height="40">';
+          }
+          html += '</a><div class="xe-comment"><a href="javascript:void 0;" class="xe-user-name overflowClip_1"><strong>' + item.siteName + '</strong></a>';
+          html += '<p class="overflowClip_2">' + item.description + '</p></div></div></div></div>';
+          normalRow.insertAdjacentHTML('beforeend', html);
+        });
+        container.appendChild(normalRow);
+      }
+    }
+
+    document.getElementById('originalContent').style.display = 'none';
+    document.getElementById('searchResults').style.display = '';
+
+
+    var obs = lozad(); obs.observe();
+
+    if (typeof LetterAvatar !== 'undefined') { LetterAvatar.transform(); }
+
+
+    container.querySelectorAll('.xe-widget').forEach(function(widget) {
+      widget.addEventListener('click', function() {
+        var itemclick = this.getAttribute('data-original-title');
+        if (itemclick && !itemclick.startsWith('<img')) {
+          saveToHistory(itemclick);
+        }
+      });
+    });
+  }
+
+  function clearSearch() {
+    document.getElementById('searchInput').value = '';
+    document.getElementById('searchResults').style.display = 'none';
+    document.getElementById('originalContent').style.display = '';
+  }
+  window.clearSearch = clearSearch;
+
+
+  function saveToHistory(url) {
+    var dataClick = JSON.parse(localStorage.getItem(myStorage)) || [];
+    var indexNum = dataClick.indexOf(url);
+    if (indexNum >= 0) dataClick.splice(indexNum, 1);
+    if (dataClick.length == 8) dataClick.shift();
+    dataClick.push(url);
+    localStorage.setItem(myStorage, JSON.stringify(dataClick));
+  }
+
+  function initBrowsingHistory() {
+    var myStorageData = JSON.parse(localStorage.getItem(myStorage)) || [];
+    if (myStorageData.length == 0) {
+      localStorage.setItem(myStorage, '[]');
+    } else if (myStorageData.length > 0) {
+      var recordALL = document.getElementById('recordALL');
+      var recordItems = document.getElementById('recordItems');
+      if (recordALL) recordALL.style.display = 'block';
+      myStorageData.forEach(function(value) {
+        var source = document.querySelector('[data-original-title="' + value + '"]');
+        if (source) {
+          var clone = source.cloneNode(true);
+
+          clone.querySelectorAll('img[data-src]').forEach(function(img) {
+            img.src = img.getAttribute('data-src');
+            img.setAttribute('data-loaded', 'true');
+          });
+          var wrapper = document.createElement('div');
+          wrapper.className = 'col-sm-3';
+          wrapper.appendChild(clone);
+          recordItems.insertBefore(wrapper, recordItems.firstChild);
+        }
+      });
+    }
+
+
+    document.addEventListener('click', function(ev) {
+      var widget = ev.target.closest('.xe-widget');
+      if (!widget) return;
+      var itemclick = widget.getAttribute('data-original-title');
+      if (itemclick && !itemclick.startsWith('<img')) {
+        saveToHistory(itemclick);
+      }
+    });
+  }
+
+
+  function initSmoothScroll() {
+    document.addEventListener('click', function(ev) {
+      var link = ev.target.closest('a.smooth');
+      if (!link) return;
+      ev.preventDefault();
+
+
+      var mainMenu = public_vars.$mainMenu;
+      var sidebarProfile = public_vars.$sidebarProfile;
+      if (mainMenu) mainMenu.classList.toggle('mobile-is-visible');
+      if (sidebarProfile) sidebarProfile.classList.toggle('mobile-is-visible');
+
+
+      var tag = link.getAttribute('data-tag');
+      var target = document.querySelector(tag);
+      if (target) {
+        var top = target.getBoundingClientRect().top + window.pageYOffset - 30;
+        window.scrollTo({ top: top, behavior: 'smooth' });
+      }
+
+
+      document.querySelectorAll('#main-menu li').forEach(function(li) { li.classList.remove('active'); });
+      if (link.parentElement) link.parentElement.classList.add('active');
+    });
+  }
+
+
+  function parseCats(str) {
+    var out = [];
+    try {
+      var parsed = JSON.parse(str);
+      if (Array.isArray(parsed)) {
+        for (var i = 0; i < parsed.length; i++) { out.push(String(parsed[i])); }
+        return out;
+      } else if (typeof parsed === 'string') {
+        return [parsed];
+      }
+    } catch (e) {}
+    var arr = (str || '').split(',');
+    for (var i = 0; i < arr.length; i++) { var s = arr[i].trim(); if (s) out.push(s); }
+    return out;
+  }
+
+  function buildFilters() {
+    var container = document.querySelector('.sub-content[data-subid="课中互动"]');
+    if (!container) return;
+    var cards = container.querySelectorAll('.col-sm-3');
+    var total = cards.length;
+    var counts = {};
+    cards.forEach(function(card) {
+      var widget = card.querySelector('.xe-widget');
+      if (!widget) return;
+      var c = widget.getAttribute('data-cate');
+      var categories = parseCats(c);
+      for (var i = 0; i < categories.length; i++) {
+        var k = String(categories[i]);
+        counts[k] = (counts[k] || 0) + 1;
+      }
+    });
+    var labels = {
+      all:'全部', syds:'数与代数', txjh:'图形与几何', tjgl:'统计与概率', zhsj:'综合与实践', houke:'候课', xiti:'习题', other:'其它',
+      '1a':'一上','1b':'一下','2a':'二上','2b':'二下','3a':'三上','3b':'三下','4a':'四上','4b':'四下','5a':'五上','5b':'五下','6a':'六上','6b':'六下'
+    };
+    var group1 = ['all','syds','txjh','tjgl','zhsj','houke','xiti','other'];
+    var group2 = ['1a','1b','2a','2b','3a','3b','4a','4b','5a','5b','6a','6b'];
+    var html = '';
+    for (var i = 0; i < group1.length; i++) {
+      var k = group1[i];
+      var n = (k === 'all' ? total : (counts[k] || 0));
+      var text = labels[k] || k;
+      html += '<a href="javascript:" class="cate-filter' + (k === 'all' ? ' active' : '') + '" data-cate="' + k + '">' + text + '（' + n + '）</a>';
+    }
+    html += '<br/>';
+    for (var j = 0; j < group2.length; j++) {
+      var g = group2[j];
+      var gn = counts[g] || 0;
+      var gt = labels[g] || g;
+      html += '<a href="javascript:" class="cate-filter" data-cate="' + g + '">' + gt + '（' + gn + '）</a>';
+    }
+    var filterBar = document.getElementById('cate-filter-bar');
+    if (filterBar) filterBar.innerHTML = html;
+  }
+
+  function applyFilter() {
+    var container = document.querySelector('.sub-content[data-subid="课中互动"]');
+    if (!container) return;
+    var activeBtn = document.querySelector('.cate-filter.active');
+    var activeCate = activeBtn ? activeBtn.getAttribute('data-cate') : 'all';
+    if (!activeCate || activeCate === 'all') {
+      container.querySelectorAll('.col-sm-3').forEach(function(card) { card.style.display = ''; });
+      return;
+    }
+    container.querySelectorAll('.col-sm-3').forEach(function(card) {
+      var widget = card.querySelector('.xe-widget');
+      if (!widget) return;
+      var c = widget.getAttribute('data-cate');
+      var categories = parseCats(c);
+      card.style.display = categories.indexOf(String(activeCate)) !== -1 ? '' : 'none';
+    });
+  }
+
+
+  document.addEventListener('DOMContentLoaded', function() {
+
+    var obs = lozad(); obs.observe();
+
+
+    loadLinksData(function() {
+      var searchInput = document.getElementById('searchInput');
+      if (searchInput) {
+        searchInput.addEventListener('input', function() { performSearch(this.value); });
+        searchInput.addEventListener('keypress', function(e) {
+          if (e.keyCode === 13) { e.preventDefault(); performSearch(this.value); }
+        });
+      }
+    });
+
+
+    initSmoothScroll();
+
+
+    initBrowsingHistory();
+
+
+    buildFilters();
+    applyFilter();
+    document.addEventListener('click', function(ev) {
+      var btn = ev.target.closest('.cate-filter');
+      if (!btn) return;
+      ev.preventDefault();
+      document.querySelectorAll('.cate-filter').forEach(function(b) { b.classList.remove('active'); });
+      btn.classList.add('active');
+      applyFilter();
+    });
+  });
+
+})();
+</script>
+
+</body>
+</html>

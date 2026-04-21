@@ -1,0 +1,9 @@
+baseURL = "https://javioustlj.github.io/edui123/"
+languageCode = "zh"
+title = "一对·Edui123 ｜ 教学工具导航 | 让教学简单一点点"
+
+[params]
+  description = "让教学简单一点点"
+  siteURL = "https://javioustlj.github.io/edui123/"
+
+disableKinds = ["taxonomy", "term", "RSS", "sitemap", "robotsTXT", "404"]

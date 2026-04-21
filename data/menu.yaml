@@ -1,0 +1,100 @@
+- icon: icon-lightbulb
+  link: tsc/
+  name: 提示词库
+  target: _blank
+- icon: icon-beaker
+  name: 赋能教学
+  sub:
+  - icon: icon-tag
+    name: 课前准备
+    tag: '#课前准备'
+  - icon: icon-tag
+    name: 课中互动
+    tag: '#课中互动'
+  - icon: icon-tag
+    name: 课后深思
+    tag: '#课后深思'
+  - icon: icon-tag
+    name: 案例优选
+    tag: '#案例优选'
+  - icon: icon-tag
+    name: 公号推荐
+    tag: '#公号推荐'
+  - icon: icon-tag
+    name: 更多收录
+    tag: '#更多收录'
+  - icon: icon-tag
+    name: 备用留存
+    tag: '#备用留存'
+- icon: icon-graduation-cap
+  name: 学科专区
+  sub:
+  - icon: icon-tag
+    name: 语言文学
+    tag: '#语言文学'
+  - icon: icon-tag
+    name: 数学思维
+    tag: '#数学思维'
+  - icon: icon-tag
+    name: 信息科技
+    tag: '#信息科技'
+  - icon: icon-tag
+    name: 艺术历史
+    tag: '#艺术历史'
+  - icon: icon-lightbulb
+    name: 综合百科
+    tag: '#综合百科'
+  - icon: icon-beaker
+    name: 趣味互动
+    tag: '#趣味互动'
+- icon: icon-star
+  name: 教学专区
+  sub:
+  - icon: icon-pencil
+    name: 课堂管理
+    tag: '#课堂管理'
+  - icon: icon-pencil
+    name: 综合资源
+    tag: '#综合资源'
+  - icon: icon-mobile
+    name: 移动在线
+    tag: '#移动在线'
+  - icon: icon-graduation-cap
+    name: 线上课程
+    tag: '#线上课程'
+- icon: icon-desktop
+  name: 办公专区
+  sub:
+  - icon: icon-pencil
+    name: 文字编辑
+    tag: '#文字编辑'
+  - icon: icon-photo
+    name: 图片处理
+    tag: '#图片处理'
+  - icon: icon-inbox
+    name: 文档转换
+    tag: '#文档转换'
+  - icon: icon-music
+    name: 影音解析
+    tag: '#影音解析'
+  - icon: icon-attach
+    name: 网盘分享
+    tag: '#网盘分享'
+  - icon: icon-cog
+    name: 实用软件
+    tag: '#实用软件'
+- icon: icon-cd
+  name: 影音频道
+  sub:
+  - icon: icon-videocam
+    name: 影视媒体
+    tag: '#影视媒体'
+  - icon: icon-music
+    name: 音乐阅读
+    tag: '#音乐阅读'
+- icon: icon-database
+  name: 更多导航
+  tag: '#更多导航'
+- icon: icon-search
+  link: https://doubao.com/bot/sTvq8rQq
+  name: 搜索本站
